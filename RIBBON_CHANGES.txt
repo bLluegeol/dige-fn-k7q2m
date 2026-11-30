@@ -253,3 +253,12 @@ DiGe DS ribbon layout (built on DiGe_latest_step3_aw, without the design-terms c
 
 160. Geotechnical Log: Standard | Keypad mode switch on top of the Log tab; Keypad opens the keypad entry screen with a Standard button in place of Back. Read printed form path unchanged. Version 4.1.66.
 161. Oxidation / Weathering tiles restyled in the app palette (accent shades instead of traffic-light colours). Display only. Version 4.1.67.
+162. Top bar active tab: Core Checkers schedule view marks the Schedule tab (was Survey). Version 4.1.68.
+163. Update shift mid-shift keeps the Viber start (RP.vbFrom) instead of moving it later, so ongoing runs stay in the Viber update. Version 4.1.69.
+164. Auto fracture spacing extends from the last spacing defect to the end of the logged RQD (no defects = unbroken core). Version 4.1.70.
+165. Geotech Visual > PDF compact toolbar; duplicate RMR checker button hidden on PDF page; a4pg content-visibility:auto to cut lag. Version 4.1.71.
+166. Geotech Visual > PDF: thin toolbar + rollable Page range line (state in gl_a4o_rng). Version 4.1.72.
+167. Geotech Visual view switch + PDF action row slimmed to 32 px, one-line labels. Version 4.1.73.
+168. Geotech Visual icons + Page range chips (from the user's mockup). Zoom option label 'Fit width' shortened to 'Fit'. Version 4.1.74.
+169. Performance audit: RMR per-hole row cache (dkRCQ), hole list cache, qaAct scoped chip decorators, content-visibility on #tbl .rc, sub-tab centring without scrollIntoView. Version 4.1.75.
+170. Geotech Log type guard: geoSync/geoMode deferred while a field has focus; parent Training/Form sync skips while typing; depth warning debounce 1100 ms. Version 4.1.76.
