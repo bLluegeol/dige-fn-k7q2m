@@ -267,3 +267,6 @@ DiGe DS ribbon layout (built on DiGe_latest_step3_aw, without the design-terms c
 173. Fix: Form mode's FSW scratch map overwrote the fracture word table (FSW), so Fracture never appeared in the log line/comment. Renamed to FFSW (FSWFIX). Version 4.1.79.
 174. Short 'Show comments' line lists per-tab notes too (SHORTNOTES). Notes verified in plain, labels and saved-comment views. Version 4.1.80.
 175. Phone access to Emergency backups (EMBK): chip in the Backup file group + button on the 'main app storage is full' banner. Version 4.1.81.
+176. Emergency backups retention (ASKEEP2: newest 5 + 4 fullest + fullest per day for 7 days) and older browser-storage copy row with Restore/Download (OLDCOPY). Version 4.1.82.
+177. Hole keep (HOLEKEEP/HDPUTWARN): startup hole-sync skips Geological when it has an unsaved entry on another hole; hdSwap parks any non-empty entry (except a just-deleted hole); hdPut failure warns and keeps the entry in memory. Version 4.1.83.
+178. Audit + multi-task simulation (two rigs, tab/hole switching, reload mid-entry, packet export/import, two windows). Fixes: no old 5 MB red banner in IndexedDB mode (NOOLDWARN); runs logged in another open window are merged instead of overwritten (XWIN). Version 4.1.85.

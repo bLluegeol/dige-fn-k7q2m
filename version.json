@@ -1,7 +1,10 @@
 {
- "build": "4.1.81",
+ "build": "4.1.85",
  "date": "2026-11-30",
  "fn": [
+  "4.1.85 – Two open windows of the app (browser tab plus installed app) no longer overwrite each other's new runs; runs logged in one window now appear in the other. The old red 5 MB storage warning no longer shows when the app already uses IndexedDB. Audit and multi-task simulation (two rigs, tab/hole switching, closing and reopening mid-entry, packet export and import) found no other data loss.",
+  "Geological: reopening the app no longer jumps to the last hole used in another tab when you have an unsaved entry on your hole. Switching holes always keeps the unsaved entry under its own hole, and if the phone storage refuses to save it, the app now warns you and keeps it while open instead of dropping it silently.",
+  "Emergency backups: no longer keeps only the last 5 (a few minutes of saves after a loss pushed out every good copy). Now keeps the newest 5, the 4 fullest ever and the fullest of each of the last 7 days. The list also shows the older browser-storage copy from before the move to IndexedDB, with Restore (adds missing runs) and Download.",
   "Recovery: 'Emergency backups' (automatic copies saved every 2 minutes) is now reachable on the phone, in the Backup file group of the Log menu and from the 'storage is full' warning. Restore adds missing runs without overwriting what is there.",
   "Geological log: 'Show comments' line now includes the per-tab notes (Rock, Color, Oxidation, Texture, Alteration, Mineralization, Structures) as well as the end note. The other views and the saved comment already did.",
   "Geological log: the Fracture choice (Slightly / Moderately / Highly fractured, Massive) was not showing in the summary line or the comment. Form mode was overwriting its word table; fixed. The line now reads e.g. '..., slightly fractured, ...'.",
