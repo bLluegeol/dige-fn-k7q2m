@@ -1,7 +1,9 @@
 {
- "build": "4.1.65",
+ "build": "4.1.67",
  "date": "2026-11-30",
  "fn": [
+  "Geological Log > Oxidation: the Oxidation and Weathering tiles now use the app's own colours. The red / orange / green traffic-light stripes are replaced by one soft stripe that gets darker as the grade increases, thin outlines, rounded corners and quieter descriptor text. The chosen tile fills with the app accent and shows a tick. The scale bar uses the same colours. Same codes, same logging.",
+  "Geotechnical Log: new Standard | Keypad switch at the top of the Log tab. Tap Keypad to enter defects, weathering, strength and alteration with the number keypad and code chips; Review rows then checks and adds them, the same as before. Tap Standard (top left) to go back to the normal Log. Read printed form (photo) is still there and still reaches Keypad entry.",
   "Geological Log: the Back / Next buttons under each tab no longer float. They are part of the page, after the last card (and at the bottom of the screen on short tabs), so nothing sits on top of the cards while you scroll. The Next button on the Setup tab is removed (open Rock from the bottom bar, swipe, or the Log tab).",
   "Viber update: downhole survey shots taken in the current shift now appear in the update even if you have not started a shift on the hole. Before, they were left out unless a shift was started. Each survey card (Downhole Survey > Visual) also has an In Viber / Not in Viber switch, so you can include or leave out a depth yourself.",
   "Downhole Survey: fixed a false 'Out of tolerance' on dip. A survey dip written negative (-45.6, hole going down) was compared with a planned dip written positive (45), giving a 90 degree difference. The check now compares the size of the dip, so -45.6 against a plan of 45 is 0.6 degrees off. Azimuth, tolerance settings and everything else are unchanged.",

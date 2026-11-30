@@ -250,3 +250,6 @@ DiGe DS ribbon layout (built on DiGe_latest_step3_aw, without the design-terms c
 157. Survey shots from the current shift reach the Viber update without a started shift; In Viber switch on survey cards.
 158. Log tab Back/Next buttons pinned to the bottom; Setup Next button hidden.
 159. Log tab Back/Next buttons are static at the end of the page, not floating or sticky.
+
+160. Geotechnical Log: Standard | Keypad mode switch on top of the Log tab; Keypad opens the keypad entry screen with a Standard button in place of Back. Read printed form path unchanged. Version 4.1.66.
+161. Oxidation / Weathering tiles restyled in the app palette (accent shades instead of traffic-light colours). Display only. Version 4.1.67.
