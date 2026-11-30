@@ -1,7 +1,8 @@
 {
- "build": "4.1.77",
+ "build": "4.1.78",
  "date": "2026-11-30",
  "fn": [
+  "Geological log bar: the summary line above From/To (hole, depths, rock description) was cut to one line with '...'. It now wraps to 3 readable lines and expands fully when tapped.",
   "Visual RMR: runs after the last fracture-spacing defect no longer show 'No fracture spacing / no RMR'. Spacing now runs from the last defect to the end of the logged RQD (unbroken core), same as the Geotechnical page. Condition still carries from the nearest defect.",
   "Geotechnical Log: guard against the form flickering, jumping, or the keyboard closing while you type. While a field is being typed in, the page no longer rebuilds itself when the Geological tab pushes a change (hole details, Training / Form mode); the change is applied after you leave the field. The depth warning under From / To / Depth now waits a little longer after you stop typing, so the form does not shift under your finger.",
   "Speed: an audit found the slow spots and the first fixes are in. The Geotechnical PDF page build is about 4 times lighter (RMR was re-reading every row of the hole for every metre; same numbers, checked identical on 10 holes). The Geological Visual list no longer draws cards that are off screen. The hole-picker check that runs every 1.5 s now reuses its list, tile decorations only scan the tab you are on, and switching log tabs no longer scrolls the whole page. Nothing removed.",
