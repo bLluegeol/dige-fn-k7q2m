@@ -1,0 +1,113 @@
+Full bundle: your Nov 18 files, with index.html replaced by the redesigned build (step 2 + review fixes + step 3).
+Only index.html changed. version.json / sw.js untouched: run your release script to bump the build so the in-app "Update now" offers it.
+Step 3 contents: Attribute table toolbar (Find | Rows | Checks | Display), Rules registry More menu, titles (HOLE STATUS, DRILLING DATABASE, RULES REGISTRY),
+page history (#ds/<page>) for back/forward, QA/QC <-> Assay database links, duplicate in-page titles hidden on Operations pages.
+Source mirror for tools/parts: see part6.js / part6.css in DiGe_step3_c.zip.
+
+Final pass additions:
+- FN top bar buttons: 44 px minimum touch height on touch devices, 44 px minimum width under 600 px (were 28-40 px wide and 36 px tall). Verified at 360/390/600/768 px on the Geological, Plan map and Rig schedule modes: no horizontal scroll, no clipped buttons.
+- Mirror into tools/parts/ui2.css: @media (pointer:coarse){#navbar button{min-height:44px}#navbar{min-height:52px}} @media (max-width:599px){#navbar button{min-width:44px}}
+
+Cross-section: new "Snap surface to collar" button directly under "Slice along hole" in the section toolbar.
+- Same switch as the 3D view's "Snap surface to collar" (DKS.snapsf), so the setting is shared and saved. Collar RL is not changed.
+- Shown only on the Cross-section page and only when a 3D map (surface) is loaded; highlighted when on; aria-pressed + tooltip.
+- Mirror into tools/parts/ui2.css: .fs-zm button[hidden]{display:none}.fs-zm button.on{...}. The button itself lives in the app's own section toolbar code (not ui2).
+
+Spatial / Quality one-home cleanup:
+- Plan | Section | 3D switch inside the viewer is hidden on Cross-section and 3D view (page tabs switch pages); shown on Plan map and in Focus mode.
+- Page-bar tools: Data checks, QA/QC, Hole completeness now show Print + Refresh only (page-bar Copy did nothing there; CSV/Excel exported the whole dataset, still available on the Data pages and Reports > Export). The working in-pane Copy buttons stay.
+- Cross-section and 3D view: Leapfrog, QGIS, Save image only (CSV/Excel/Copy/Print/Refresh removed; the viewer has its own Print).
+- Mirror: PT map in ui2.js and the hide rule for .fs-seg/.fs-vs in ui2.css.
+
+Next step (page tools + QA/QC):
+- Page-bar tools verified by clicking each: Print works everywhere; Copy works only on Attribute table; CSV/Excel/Leapfrog/QGIS export the whole dataset on every page (they live on Reports > Export and the Data / Spatial pages).
+  Now: Attribute table = CSV, Excel, Copy, Print, Refresh | Assay database = Print, Refresh (it has its own Export) | Rules registry = none (own Save layout)
+  | Graphic logs, Charts = Save image, Print (they keep their own Export) | Drilling database, Rig status = Print.
+- QA/QC: the settings (element, ID prefixes, tolerance, standards) sit in a "Check settings" accordion with a one-line summary; open when no element is chosen, remembers open/closed (dg_acc_qaqc).
+- Cross-link wording corrected to what is verified: QA/QC = standards, blanks, duplicates; Assay database = master workbook import + 18 validation checks.
+- Mirror: PT map + UI2.qbar in ui2.js, details.ui2-acc rules in ui2.css.
+
+3D view: new hole look "Continuous colour (Leapfrog style)" (now the default; saved choice in dg_d3look is respected).
+- One opaque shaded gradient tube per interval; neighbouring intervals overlap underneath each other, so no seams, no outlines, no random banding lines. Lithology colours unchanged.
+- Old "Core (shaded, banded)" and "Lines (flat colour)" remain in the Hole look menu. If your browser already saved "core", pick the new look once in 3D view > Style > Hole look.
+
+FN phone top bar: Survey, Plan map, Summary and Rig geo schedule are back in the swipeable mode pill (step 2 had hidden them into More). Pill keeps its fade hint; every button is 44 px tall. More still holds Viber, Save and restore, Buzz and screen lock, Frosted surfaces.
+Verified in Geotechnical mode at 360 and 390 px: no horizontal scroll, no JavaScript errors.
+Mirror: remove "#navbar #m_dsv,#m_pm,#m_sm,#m_sch :not([aria-selected=true])" from the (max-width:599px) display:none rule in ui2.css.
+
+FN phone layout restored to the old positions: Viber is back in the bottom bar (Setup, Log, Visual, Viber, Look up); Save and settings icons are back in the top bar next to the mode pill (Geological, Geotechnical, Survey, plan map, summary, schedule). The search and More buttons moved into the settings popover (Search, More). More now holds only Frosted surfaces and related options. Verified in Geological mode at 360 and 390 px: no horizontal scroll, no JS errors.
+Mirror: remove "#bnav button[data-i=3]{display:none}" and the #nsave/#nset/#lmode hide rule from ui2.css; hide #ui2-fs/#ui2-mb at (max-width:599px).
+
+BACK GESTURE AND BACK BUTTON (FN)
+New inline script id="dg-backnav" at the end of index.html. Nothing else in the file was changed. Backup of the previous file: index_BACKUP_before_backnav.html.
+- One history entry per page change (home, mode, Geotechnical, Survey, Plan map, Summary, Schedule, Study list, study page, log tab) and per open overlay (every dialog, the settings popover, the copy box, the Learn and play screens). URL never changes.
+- Back restores the previous view by clicking the app's own controls, closes only the top overlay, restores scroll of the log and study panes.
+- Any route to Home returns to the first entry with history.go(-n), so the next back minimizes the app. At Home there are no extra entries and no exit trap.
+- Overlay closed by X, Esc, Save or outside tap removes its own entry only if nothing was pushed after it. A leftover overlay entry is skipped automatically.
+- Back on a dialog: dispatches cancel, then clicks its Cancel/Close/No button (the app's own confirmation stays in charge). A dialog with no such button stays open and back is absorbed.
+- In-app back to the view you came from (for example the Study back arrow) calls history.back().
+- PIN lock and update dialogs get no entry; PIN code untouched. Reload resets: first entry is Home, the current view is entry 1; old entries from earlier loads are skipped.
+- Inactive in DiGe-DS, which keeps its own #ds/ history.
+Not covered: screens inside the Geotechnical logger iframe, nested Learn and play screens (back closes the whole Learn and play screen), the Study cards detail panels.
+
+No "Leave site?" prompt when leaving from the Home screen (the log save on unload still runs). Other screens keep the prompt.
+
+Exit prompt: back from the Home screen shows "Exit DiGe? No / Yes". No stays on Home; Yes closes the app. Implemented with one guard entry under Home. Back while the prompt is open keeps it open.
+
+Mode icons (style 7): Geological (rock layers), Geotechnical (drill rod) and Survey (crosshair) are icons in the top-bar pill. The selected mode shows its name; unselected modes, including plan map, summary and schedule, sit on small tiles. Added as style id="dg-modeicons" and script id="dg-modeicons-js" at the end of index.html. Button text stays for screen readers.
+
+Top bar is one scrolling strip: logo, all mode icons, learn, save and settings scroll together with edge fades (script id="dg-topstrip-js", CSS in id="dg-modeicons"). Buttons keep their ids and handlers; the save and settings popovers stay outside the strip so they are not clipped.
+
+One design for all six mode buttons: Geological, Geotechnical, Survey, Plan map, Summary, Schedule use the same tile, 22 px icon and stroke; the active one shows its name (Plan map, Summary and Schedule now do too). The active button is marked with data-act by script from the app state.
+
+Tools bubble: the Form/Training toggle, Save and Settings now sit in a second bubble with the same tile, 22 px icon and active style as the mode bubble. The toggle always shows its current mode (Form or Training); Save and Settings show their name while their panel is open. Same ids and handlers; built by script id="dg-topstrip-js".
+
+One bubble: the six mode icons, Save and Settings share a single bubble. The Form/Training toggle left the top bar: it is an icon tile on the right of the Geological Log (Form tab) heading, and a mirror icon tile at the top of the Geotechnical logger Log tab. Same button and state (id lmode); the mirror just clicks it.
+
+Fixes: (1) Form/Training icon now shows on the Log tab in every state, including Training steps (it used to depend on the sub-tab, which is "Rock" etc. in Training). It is re-attached to the step bar if ever detached. (2) Top bar scroll: #mode kept its own scroll rules and swallowed drags that started on a button; it no longer scrolls, scroll snapping is off, and the top bar is marked data-noswipe so a drag there never switches tabs.
+
+Fix: the service worker registration is wrapped in try/catch, so previews that block service workers (for example opening index.html inside a chat app) no longer show "Something went wrong". The only app-code change in this step.
+
+Home footer: stacked, centered tagline; equal pill buttons (Check for updates / Install app / Storage); "v4.0.1 · beta" meta line. All data attributes kept.
+Home footer made thinner (compact paddings, 28px buttons, 10-12px text).
+Geotechnical icon replaced by auger-flight icon (mode tile + Home button).
+Viber moved to its own top-strip tile (m_vb, paper-plane). Opens the same Viber tab; bottom-bar Viber tab hidden (still in DOM); Geological tile returns to the previous tab.
+Viber tile moved to sit right after Geotechnical.
+Fix: Geotechnical->Viber no longer flashes through the Geological tile (pending-active flag).
+Visual page: slim header — single scrolling row of view pills, 2x2 compact duplicate options (descriptions as tooltips). All buttons/ids unchanged.
+Duplicate-option tiles now inside the Visual collapsible (hidden when collapsed).
+FN Summary (Hole status): compact controls, key tiles first (progress full-width + 2x2 tiles; 5-across on wide), Plan vs actual / Hole performance / Downtime as collapsible cards (default collapsed, state saved: dg_sm_c), 2-column on tablet/landscape, borders unified. Rig status untouched.
+
+[ab] FN Summary v2 (matches mockup): progress ring, ⋯ menu (Save image / View), short labels, per-row summaries, Formulas & info row; Rig status/Baseline unchanged.
+
+[ac] Settings popover redesigned (wider, 2-column, roomy); Settings/Save tile stays fully visible when opened. Filter runs bar = same thin 32px as Log bar. Top-strip order: Geological, Geotechnical, Survey, Viber. Summary scripts no longer re-trigger themselves (~24x/sec) and pause while a date/field is focused (date picker fix). Rig status redesigned like Hole status (hero Metres run + 2x2 tiles, collapsible Charts/Overall/KPI/Inputs/Daily/Rigs/Board/Insights cards with summaries).
+
+[ad] Graphic logs: own "Holes" selector in its toolbar (Select all / Unselect all / Invert / filter), independent of the Holes panel and Browser. Eye-hidden holes stay hidden.
+
+[ae] Spatial: removed the duplicate Plan/Section/3D switch inside the map (tabs above already switch; hole chips kept).
+
+[af] 3D hole width: slider steps now 1/2/3.5/6/10 px (was 3-15), DS slider 0.5-16 px, render floor lowered to 0.6 px in the 3D panel so thin holes are honoured.
+
+[ag] Geological graphical log redesign: new layout (lithology fills+patterns, alteration type x intensity in mineral colours, mineralization, wrapped description, logger), compact legend listing only what is on each page, Page layout popover: page size A4/A3/Letter/Legal/Tabloid, portrait/landscape, Paged or Continuous, per page Auto fit / fixed metres / fixed intervals / fit on one page. Print uses the chosen paper size. PNG save and tooltips keep working.
+
+[ah] Graphic logs toolbar wraps onto a second row instead of overflowing into the right panel (RMR checker no longer overlaps Identify).
+
+[ai] View popover redesigned: one card, labelled Log type / Layout groups, tile buttons with check mark + aria-pressed, 38px targets, focus ring, sentence-case labels, hint text, Print / Save PDF inside.
+
+[aj] Map colour mode (Status / Lithology / Recovery / Assay) moved out of the bottom bar into the View tab ("Colour holes by"); bottom bar now only holds legend and Details. Panel stays open when choosing.
+
+[ak] Assay bars in Cross-section and 3D view: grade bars beside the hole trace coloured by class (blue to red), View tab > Assay bars: side, element, bar length, class breaks (Au default 0.2/0.75/1.5/2.5/3.5), depth ticks (section); legend in section and 3D.
+
+[al] Geological log depth column: one number per boundary (the To value is only printed at the last row of a page or where there is a gap).
+
+[am] Geological log depth numbers sit on the boundary lines (centred on the line, white halo), one per boundary.
+[an] Geological graphical log: cleaner look - lighter row/column lines, softer header and empty cells, white lithology outlines.
+[ao] Geological graphical log: new Structure column (quartz-vein %, faults, gouge, slickensides, veinlets, fractures, contacts with depths from the description); toggleable in the standalone viewer.
+[ap] Geological log header: every column has a title and a subtitle on shared baselines, centred in its column.
+[aq] Geological log: distinct column dividers (Depth to Logger), clearer row lines and outer border.
+[ar] Geological log: no horizontal row lines in the Depth column; depth numbers centred in the column.
+[as] Geological log: Header option in Page layout - First page only (default) or Every page; later pages get a slim line and the rows use the freed space. Applies to screen, print, PDF and PNG.
+[at] Operations Control Center (Operations > Overview): one module with eight screens (Operations Overview, Rig Fleet, Drillhole Register, Daily Reports, Performance & Analytics, Forecast & Scheduling, Historical Records, Project Setup). Everything is calculated from the existing records (Run Recovery, Rig Activities, hole list, Project setup). New storage key gl_rigreg (rig registry with dated status history, rig assignments, target revisions, audit trail, formula versions, formula settings, operations remarks), added to the backup list. Nothing in the geological, geotechnical, survey or PIN records is written. Rollback: restore the previous zip, or delete the gl_rigreg key; the original tabs are unchanged.
+[au] Operations Control Center, limitations addressed: (1) Daily Reports can be finalized per day (who, when, fingerprint of the rows); later edits in Rig Activities are flagged as "amended after finalizing" with re-finalize or reopen (reason required), all in the audit trail. The Rig Activities database itself is not blocked. (2) Hole detail panel and Bulk edit can now change collar E/N/RL, azimuth, dip, target depth and start date through the existing Hole register save (same path as Project setup), each change audited. (3) Recent activities and the report coverage grid follow the last drilling day / chosen report day. (4) Edge cases tested: no target, no start date, no plan.
+[av] Operations Overview rebuilt to follow the supplied mockup: six KPI cards with icons (progress ring, active/standby dots, change vs last period), rig cards with photo (upload per rig, default rig drawing) and hours in the date range, weekly actual-vs-planned bars with 7D/1M/3M, progress trend in % with last-point label, Forecast & Required Pace (remaining, required pace, backlog), hole donut, recent-activity timeline, hole register with search, Filters, Columns, Export and Add Drillhole, Planned start column, and a project picture card (upload). Numbers use one decimal with thousands separators. All values still come from the project data.
+[aw] Operations suite: Performance & Analytics rebuilt after the Coreplan/Corva references (KPI tiles, depth by period and by hole, 100% time-utilisation breakdown, non-productive time donut, rig time by shift, rig rankings); every other Operations screen now opens with the same icon KPI strip as the Overview.

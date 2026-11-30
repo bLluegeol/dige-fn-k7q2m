@@ -1,0 +1,252 @@
+DiGe DS ribbon layout (built on DiGe_latest_step3_aw, without the design-terms copy layer)
+
+1. DS bars: Ribbon is the default. Section tabs in row 1 have colour icons; row 2 is the ribbon: Pages group (large colour icons) and Page tools group (Leapfrog, QGIS, Save image, CSV, Excel, Copy, Print, Refresh, Controls, Legend, Info). The existing buttons are decorated, not rebuilt, so all handlers, shortcuts and exports are unchanged.
+2. Classic: View menu > "Switch to classic bars" (or Ctrl+K > "Bars: switch to classic"). Saved in dg_ribbon ("0" = classic).
+3. Explorer and Properties: the Holes / Browser / Filters panel (left) and Identify / Statistics panel (right) now also show on the Operations overview when the window is 1800 px wide or more (ribbon mode). Narrower windows keep the full-width Operations screens. Toggle with View > Toggle left/right panels.
+4. Light is the default theme. The colour palette picker (Slate, Claude, ...) is removed from the home screen; the Auto / Light / Dark switch stays. Stored dg_pal is ignored (always Slate). One-time migration key dg_lightdef.
+5. Checks: control inventory (all data-a, data-t, data-m, data-v in DS across all 20 pages and 6 menus) identical to the previous build; Operations suites o4 and o6 pass; no horizontal scroll at 1024-1900 px.
+
+6. Rig icon: drawn from the Jinshi YN-1000 photo (crawler tracks, orange hood and control cabinet, slanted mast with top drive). Colour version in the ribbon (Rig status), two-tone in the Operations rig cards and KPI tiles (takes each rig's colour), solid silhouette in the section nav, Operations left menu and command palette. Standalone files: DiGe_rig_icon.svg / .png.
+7. View > Show screen regions: dashed outlines with numbered labels on app bar, ribbon, Explorer, documents, Properties and status bar.
+8. Light/Dark button in the DS app bar (next to View); same as Ctrl+K > Theme.
+9. Explorer tables (Holes, Survey, Survey QC, Logging intervals, Geotechnical) have colour icons.
+
+10. Operations program skin (OPSPRO): flat panels with title bars, square corners, Operations navigator panel, toolbar strip, instrument readout strip with monospace numerals and hatched progress, dense zebra data grids. CSS only, no behaviour change.
+
+11. Registry Hub (Data > Rules registry, toolbar unchanged). Secondary tabs: Overview, Geological, Alteration, Mineral, Structural, Drilling rigs, Geotechnical, Rules & lookups. List tabs read and write the same stores the loggers use (dg_lk for lithology/alteration/mineral lists, dg_reg_gt for added geotechnical dropdown values, dg_csst colours); the original Rules registry (rig dropdown, activities, causes, lithology rules, colour scheme, graph view) is unchanged under "Rules & lookups" (190 controls verified identical). Built-in entries are locked in the Hub; custom entries can be added and removed.
+12. Drilling rigs tab: Project rigs (physical rigs with their own Rig ID, contractor, assigned hole, status, history; edit, assign, status, history reuse the Operations dialogs), Model catalogue (master models, separate from physical rigs, with profiles), Icon library (nine families). Store gl_rigmodels (added to backups). A rig links to a model through rig.mid in gl_rigreg, or by name prefix, or by its type text.
+13. Catalogue specifications are NOT invented: manufacturer/model/classification are seeded, everything else shows "Not recorded" until you fill it. Models whose family is not confirmed are tagged "Classification unverified" and use the Specialized icon until you set the family.
+14. Rig icon library: nine families (Manual, Portable, Geotechnical, Diamond Core, Reverse Circulation, Underground, Sonic, Rotary/DTH, Specialized), one colour per family, readable at 16-64 px in light and dark. Used in Operations rig cards, the Hub and the rig dropdown chips. Status is a separate chip and never changes the icon. Rig ID shows on registered rigs' Operations cards.
+15. Limits: the phone notebook's embedded geotechnical logger keeps its own lists; Hub geotechnical additions affect the desktop logger only.
+16. Ribbon group labels (Pages, Page tools) moved from the bottom to the top of each group.
+17. Removed the Beta chip from the 3D view tab.
+18. Ribbon is more compact: smaller labels (11 px) and icons, shorter row (about 84 px instead of 104 px), Controls/Legend/Info aligned with the other tools.
+19. Keyboard layer (DS). Every shortcut clicks the app's own button, so it does what the mouse does. App: ? cheat sheet (also Help > Keyboard shortcuts and Ctrl+K), G then D/Q/S/A/L/O/T/R go to section, Alt+PageUp/PageDown previous/next page, Ctrl+S save packet, Shift+F focus mode, Ctrl+Shift+L light/dark. Page tools: C Controls, L Legend, I Info, R Refresh, Ctrl+Shift+C copy, Ctrl+Shift+S save image, / search, Ctrl+Shift+F reset Explorer filters. Map/section/3D: + - zoom, 0 extents, N north, Left/Right previous/next hole. Operations: J/K previous/next day, T today, N add rig, Alt+Shift+1-8 screens. All earlier shortcuts are unchanged. Letter shortcuts never fire while typing or with a dialog/menu open and can be switched off in the cheat sheet (dg_keys). Tooltips show the key. Not added: Ctrl+G, F2, Ctrl+Enter in loggers, arrow-key map pan (the table already has fill down, cut, copy, paste, delete).
+20. Editor / Viewer mode. The app's own pill (View only / Editor) now has a lock / unlock icon, amber for View only and green for Editor, with an accessible label. Ctrl+Shift+M runs the same switch as clicking it (PIN check and reload are the app's own, untouched). In View only the Logging section shows a lock and a tooltip. Not added: an idle countdown, because the app keeps Editor mode until you switch back or close it (there is no idle timer to show).
+21. The Editor / Viewer pill now sits at the right end of the ribbon row (classic bars keep it in the top bar).
+22. Project name: the DS bar and home pill show the name set in Project settings (for example Siana UGP) instead of the placeholder 'My Project' / 'My project', and follow a rename within 2 seconds.
+
+23. App-bar dropdowns (Help, View, Workspace, Logging) now open next to their button (right-aligned when near the edge).
+24. Section order is now My Project, Data, Logging, Quality, Spatial, Analysis, Operations, Team, Reports. Only the order changed.
+
+25. Installed-app look: manifest display_override window-controls-overlay; app bar fills the title-bar strip (CSS only in that display mode). Reinstall the PWA to pick it up.
+
+26. Operations: the left "Operations navigator" is now part of the ribbon, grouped Monitor (Overview, Hole status, Rig status) / Registers (Drillhole register, Rig fleet, Drilling database) / Reporting (Daily reports, Performance & analytics, Historical records) / Plan & setup (Forecast & scheduling, Project setup). No screen removed; Alt+Shift+1-8 still work.
+
+27. Operations ribbon tabs unified: same height, centred icon over a one-line label, same weight.
+
+28. Operations header strip compacted to one row (about 40 px instead of about 100). Page tabs scroll in their own strip so the View only / Editor pill no longer covers a tab.
+
+29. Table toolbar (Attribute table and the other table pages) restyled: one 26 px control height, one border style, a single row, slimmer Shift-day bar. Same buttons, same actions.
+
+30. Left panel: quick-filter chips (All / Ongoing / Terminated / Ticked only / rig), selection summary (holes, metres, rigs), drilled-depth bar on every hole row, "Only" button, Alt+click isolate, Shift+click range, Browser counts shown as "shown / total", active-filter badge with removable chips. Panel scrolls when space is short.
+
+31. Left panel: the Filters section (dates, depth, logger, shift) is hidden because it is not used. Its inputs stay in the page and any filter left over from before is reset once on load.
+
+32. Left panel decluttered: one row of chips (All / Ongoing / Terminated) with a ... button for Ticked only and rig; one-line summary; progress shown as a thin tint under the row; taller hole list.
+
+33. Operations tabs merged where they show the same data (11 tabs -> 8): Overview = Live status + Production & forecast (old Hole status) + KPI sheet (old Drilling database); Rigs = Fleet + Performance (old Rig status); Drillhole register renamed Drillholes. Sub-pages appear as a strip at the top of the page; the last sub-page is remembered (dg_opsfam). Old buttons and panes stay in the page, hidden.
+
+34. The plan-and-actual Drillhole register moved from the KPI sheet to Monitor > Drillholes as a second page ("Plan & actual") beside the operations Register. Same table, same functions (Plan ID, azimuth, dip, collar RL, plan and end depth, dates, days, columns, status filter, plan-hole add, CSV/copy). The KPI sheet now shows only the KPI tables and project sections.
+
+35. Merged Drillhole register: Monitor > Drillholes > Register now carries the plan-and-actual master columns (Plan ID, azimuth, dip, plan depth, depth at end, % complete, drill start/complete, days complete/ongoing, planned and collar E/N/RL, area) and lists plan-only holes as Planned; + Plan hole, search by Plan ID, CSV/Excel include all columns. The second page is now "Edit plan & collars" (inline editing, unchanged).
+
+36. One blocky date selector everywhere in DS: every date input uses the Operations date-range look (28 px, 1 px border, 2 px corners, calendar icon, clear focus ring; 24 px inside table cells) and the Day/Week/Month/Custom and 7D/1M/3M groups are squared joined blocks. Structure and behaviour unchanged.
+
+37. Team (Overview, Geologist schedule, Core checkers schedule): the schedule app's own left bar is hidden (kept in the page, not deleted); the ribbon Pages group is the only navigation and the content uses the full width.
+
+38. Operations borders aligned and symmetrical: KPI strip and card rows use equal columns (6 / 2 / 4 / 3), the selected KPI tile and rig card use one consistent marker instead of a heavy outline, and every card title bar has the same height.
+
+39. The grey divider line between the side panels and the page is no longer drawn (the drag handle still works and shows an accent line on hover).
+
+40. The horizontal line under the ribbon is removed on every tab.
+
+41. Operations edges aligned: the sub-page strip now uses the same 12 px side gutters as the date strip, title, KPI strip and cards.
+
+42. Operations ribbon: the open page has the same highlighted box as the other sections. Register cells no longer wrap (the table scrolls sideways).
+43. DS design language: every control (buttons, selects, inputs, tabs, chips, segmented, view bar, page tools, menus, cards) now uses one edgy style: 2px corners, 1px lines, 26px control height, no shadows; active = tint + accent border; primary = filled accent. Circles (info dots, swatches) unchanged. Embedded Team schedule app keeps its own styling.
+44. Design language v2: sub-page tabs (Assay, Charts) are flat text tabs with an accent underline; quick-plot chips are light fills (accent border when active); filter selects/inputs/buttons share one 26px height; field labels muted 11px.
+45. Reverted the square design language (items 43-44): controls, tabs and chips are back to the previous rounded look. All other changes kept.
+46. Phase 1 (steps 1-2): every saved record in runs, tally, hole details, rig activity, assay and geotechnical data now carries a hidden change stamp (when, from which device, and a content check). Existing rows are stamped once after an automatic safety backup. Packets now report the real app version. Merge behaviour is unchanged. Storage key list added as KEYS.txt.
+47. Viber update (Daily update): the Geotechnical update (logged range, RQD runs, average RQD and RMR, counts for the active shift) is added under each hole, with a Geotechnical update switch above Rebuild from my logs. The Geotechnical Summary tab and its own copy button are unchanged.
+48. Geotechnical Summary and the Viber geotechnical update: a run with a blank or non-numeric From or To no longer makes the logged range show NaNm.
+49. Visual tab: runs are now listed newest first by default (hole groups with the latest run first), with an Order switch (Newest first / Oldest first) in the Filter runs sheet; the choice is remembered. Filter runs sheet redesigned as one clean column: search with icon, Order, Show (Previous shift, Imported as tick chips), Logged by and Date logged, Shift chips, Depth from to, and a footer with the count and Clear filter. All filters, saved settings and the Attribute table keep working.
+50. FN consistency: every phone tab now has the same page header (56 px high, 17 px bold title, 16 px side gutter, small grey detail text on the right) on Setup, Form, Visual, Look up, Viber update, Downhole Survey, Geotechnical, Summary and Schedule. Page content uses the same 16 px side gutter, 12 px top and bottom padding and 12 px gap between cards (Geotechnical cards now use the same 12 px radius and padding). Geotechnical gained a title in its header. Phone portrait only; desktop and landscape layouts are unchanged.
+
+51. FN design system, foundation (build ck): one control radius (10 px), one card radius (12 px, 12/14 padding, 12 px gap), 44 px controls, one label style and one empty-state style, applied to the main app and the Geotechnical page (accordion summary shadow removed). No fields, storage keys or logic touched.
+
+52. FN Home redesign (build cl): smaller hero title, 48 px primary buttons, toolkits as one list of equal rows with icon, name and one-line description. Same buttons and actions.
+
+53. FN logging dock compact (build cm): log bar about 75 px shorter on phones; Log bar toggle is now a small arrow in the hole banner corner; hole line, message and warning take one or two lines; Observation box 44 px. Same buttons, fields and handlers.
+
+54. FN Geotechnical consistency (build cn): Look up lists and Core photos now use the same accordion row as every other section (name, count, Options/Hide), instead of a bare triangle. Control and card styles already match the rest of FN. No data or logic changed.
+
+55. FN Survey (build co): card title 15 px like other sections, 44 px buttons, even spacing. Same fields and actions.
+
+56. FN Summary (build cp): Hole status sections use the same "Options / Hide" cue as the other accordions; long titles wrap instead of running under it. Maps left as they are (skipped by request).
+
+57. FN Schedule and Save menu (build cq): Schedule tabs (Geologist / Core Checkers) use the same segmented control as Summary; Save menu sections show the Options / Hide cue. Checked at 390 px and 820 px wide: nothing broken.
+
+58. Reverted the reference-style look (build cr) at the user's request. App is back to the build cq look (item 57).
+
+59. Hide "Copy hole data / Paste hole data here" buttons (Setup and Survey) and the Geotechnical "Summary" tab (build ct). Both are only hidden; the code and functions stay. The geotechnical summary now lives in the Viber update (Geotechnical Update section, switch on/off), which you can edit and copy there.
+
+60. Bottom bar (Setup / Log / Visual / Look up) hidden on the Viber update page only (build cu). It comes back on the other Geological pages. Top tabs still navigate.
+
+61. Viber update tabs re-ordered: "Daily update" is now first and is always the tab that opens when you open Viber update from the top tab (build cv). Shift update and the other tabs are unchanged and one tap away.
+
+62. Depth typo guard (build cw). (a) While typing From / To in the Geological Log, and From / To / Depth in the Geotechnical entry form, an amber warning appears (nothing is blocked) when a depth is more than 20 m beyond the hole's EOH, To is less than From, a run is longer than 30 m, or From leaves a gap of more than 20 m after the last logged depth. A "Use 332.8" button fixes the value when the likely intended number is clear. (b) Settings menu > "Depth checks (n)" lists suspicious depths already saved (Geological log and all Geotechnical tabs). It only reports; fix the value on its own tab.
+
+63. Survey out-of-tolerance remark (build cx). When a survey shot is more than 3 degrees from the planned azimuth or dip, the warning now includes a ready "Drilling Remarks" text you can edit and copy (planned value, tolerance, last reading and depth, contractor from the hole record). Optional: the depth the downhole survey was requested at, and a tick for "still waiting for the survey tool until end of shift". The same text is available any time from the new "Copy out-of-tolerance remark" button on the Survey page. Nothing is added to the Viber update automatically.
+
+64. Survey remark adapts to the numbers (build cy). The copy-ready Drilling Remarks text now: says steeper/flatter and by how many degrees for dip, clockwise/anticlockwise for azimuth; adds the trend against the previous surveyed depth (increased/decreased/unchanged); adds a severity word only when you set the cut-offs; and switches to a "back within tolerance" text when a deeper shot is in tolerance again. New "Remark settings" (in the remark box): separate dip and azimuth tolerance (default 3 each, as before) and optional significant / severe cut-offs (empty = off). The tolerances also drive the survey warning, the survey summary and the desktop survey line. Stored in gl_svtol.
+
+65. Survey remark: Full / Short / Shortest switch (build cz). Short is the default and keeps every number (planned value, tolerance, reading, depth, steeper/flatter or clockwise/anticlockwise, trend, severity, survey depth, waiting). Shortest is one line. Full is the previous long wording. The choice is remembered (gl_svtol). The back-within-tolerance text also has short and shortest forms.
+
+66. Rock hint helper (build da). While you log, the closest rocks are tinted: green = closest, pale green = next two, with a match % in the tooltip. Works on the chip tabs (Rock chips tinted) and on the Form (a row of three buttons under Rock 1 type; tapping one fills Rock 1 type). It reads colour, texture, oxidation, weathering, matrix, roundness, clasts, lithic fragments, alteration, minerals, occurrence, structures chips/selects and the words typed in the Observation note (rock names typed in the note, e.g. "volcaniclastics", also count). It never selects a rock by itself, stays quiet until you have picked something, and disappears once Rock 1 is chosen. Switch it off in Settings > Rock hints. Weights were learned from 1,413 logged intervals (15 holes). VC and volcaniclastics are the same. Checked on holes the model had not seen: closest = right rock in about 49%, right rock among the three in about 75%. Rocks with fewer than 8 logged examples (e.g. SHR, AND, HBX, VCB, OSW) are not suggested yet. Weights are fixed in this build; to refresh them with new logs, send the new packets.
+67. Structure hints (build db): while you pick a rock type (FLT, FBX, SHR, QVN/CVN/VN, SWX, FZ) or type note words (fault, gouge, shear, vein, fracture, joint, bedding, foliation, contact, slickenside, crush, dike), the likely Structure types are tinted green (closest) and pale green (next two) on the Structures chips; in Form mode a row of "+ Fault / + Fault gouge ..." buttons appears under Structures and adds the name to the text. It only suggests. Settings > "Structure hints: On/Off". Rules checked against 654 logged intervals plus the MDH-26-076 template convention (fault gouge = Fault, SHR = Sheared zone).
+68. Info-cards switch (build dc): a new round "i" button sits next to the mode button in the Log header. On (filled) = tapping a chip opens the info card as before; Off (struck through) = no card opens and an open card closes. Chips still select normally. Remembered per device (gl_cards). Nothing removed.
+69. Top bar frozen (build dd): the logo + section bar (Geological, Geotechnical ...) can no longer scroll off the top of the screen. If the browser scrolls the page (keyboard opening, rubber-band, focus jump) the page is put back at the top and the bar follows the visible area. Sticky bar in every tab including the full-screen ones. Nothing removed.
+70. "Step N of 8" text hidden (build de) in the Log header. Only hidden (CSS); the progress bar under the title and all step logic are unchanged.
+71. Info cards learn from your logs (build df): rock cards and structure cards get a new last-but-one row "In your logs": how many intervals it was seen in, usual colours, textures, alteration, minerals, structures, sulfides and companion rocks (rock cards), or usual rocks, alteration and infill (structure cards). Counted from all uploaded packets plus the MDH-26-076/077 templates; shown only when a rock has 8+ intervals or a structure 5+ (structures under 15 are marked as a rough guide). Static numbers built into this version. Existing card text unchanged.
+72. Info card footer reads "DiGe-FN" only (build dg); "Siana" removed from that label. Site names inside the card texts are unchanged.
+73. Rock textures (build dh): one small texture per rock family (mudstone laminae, sandstone grains, conglomerate pebbles, breccia fragments, fault slip lines, shear waves, tuff shards, limestone bricks, basalt vesicles, andesite crystals, veins, stockwork, etc.), original line drawings so look-alike colours can be told apart. Shown in: FN Rock tiles (16 px left strip with the DS colour, replaces the 7 px colour bar; tiles without a DS colour get a grey strip), DS tables (Graphic Log column of the Geological logging intervals and Leapfrog lithology tables; rock-name cells stay colour only), DS Graphic logs strips (Rock track and legend) and the A4 graphic log sheets (replaces the 8 old basic patterns when on; Lookup symbols still win). Settings > "Rock textures: On/Off" (gl_rtex). Colours still come from the DS colour table.
+74. Rock tiles tinted (build di): the blank part of each FN Rock tile now takes a soft (24%) tint of its DS colour, next to the textured strip. Hint highlights (green / pale green) and selection still show on top. Part of the Rock textures switch.
+75. Texture, Fragment roundness and Matrix tiles now carry a small drawn picture (grain size, porphyritic, vesicular, vitric, equigranular, pegmatitic, angular to rounded, clast vs matrix supported). The info card shows the picture as its banner plus "What it looks like" and "Do not confuse with" rows. Optional "Add my photo" button on the card stores your own photo (key gl_phs, resized, local only). Pictures are drawings, a guide, not photos. Off with Settings > Rock textures (gl_rtex). Nothing removed.
+76. Structure info cards (Vein, Fault, Fault gouge, Fault breccia, Sheared zone, Shear, Crushed zone, Fractured zone, Joint, Clay seam, Dyke, Contact, Bedding) now have identification rows: Look for, Typical shapes, Quick tests (vein), How to log, Do not confuse with. Plain textbook wording, not site-specific. Existing text, "In your logs" row and Drilling induced rows unchanged. Cards-off switch still hides them.
+77. Structure info-card pictures redrawn as drill core seen side-on (axis left to right) with a caption, so each defect looks like it does in the core tray: vein (white crystal band), fault (offset layers, polished plane), gouge (soft dark band), breccia, sheared zone, shear (grooved surface), crushed zone, fractured zone, joint (stained crack), clay seam, dyke, contact, bedding, bedding shear, drilling induced (fresh breaks square to core). Drawings, a guide, not photos; "Add my photo" works on these cards too (gl_phs). Off with Settings > Rock textures.
+78. Structure card pictures given a realistic core look: grainy rock surface with relief lighting, colour mottling, rounded core shading, wavy (not ruler-straight) cracks and band edges, textured crystal vein, clasts in breccia and crushed zone, stained crack/clay seam. Still rendered drawings, not photos; use "Add my photo" for real core photos. Off with Settings > Rock textures.
+79. Phase 1 (steps 3-4), recording only; merge behaviour is unchanged. (3) Deleted-record markers, key dg_tomb: when a save no longer has a row that the previous save had (runs, tally, hole details, rig activity, assay, geotechnical rows) a marker is written with the time and device; if the row returns the marker is removed; markers older than 365 days are dropped. Nothing reads them yet. (4) Packets (shift packets and the compiled file) now carry a small manifest "m" (device, time, counts of runs, tally, geotechnical, rig and assay rows); older apps ignore it. Every packet import is logged (key dg_pklog, last 200): time, files, holes, counts, source device. Settings > Import log shows the log and the number of deletion markers. Step 5 (new merge rules) is not started.
+80. Phase 1 (step 5): new merge rules for packet imports, using the change stamps. For runs, rod tally, assay, rig activity and geotechnical rows: identical rows are left alone and no longer counted as "updated"; a copy that was edited from the other one replaces it; when the same row was edited on two devices the newer edit wins and the other copy is set aside (key dg_pkconf, Settings > Import log > Copy them). Packets now carry the deletion markers of their hole: a row deleted on another device is removed here unless it was edited here after the deletion (removed rows are also set aside); a row deleted earlier is not brought back by an older packet. Marker recording pauses during an import and a backup restore, so a restore or a replace-import does not spread as deletions. Packets from older apps (no stamps) use the old rules. Hole details keep their field-by-field rules; overlapping runs are still skipped as before.
+81. Daily (Viber) update starts clean after a packet import. For every hole in the imported file: the shift advance is blank until you log a new run or type your depth; drilling remarks, downhole survey results and the geotechnical update leave out everything that was there at the moment of import, so only what you add in your own shift appears; runs switched on for Viber earlier are switched off. Nothing is deleted: the old remarks and surveys stay in the hole details and can be switched back on. Hole name, location, total advance and target depth still show.
+82. DS hole list: the progress bars under the hole names are removed (hidden; the depth figures stay).
+83. DS Data pages (Attribute table, Assay database, Rules registry): Left panel and Right panel buttons in Page tools, same action as the [ and ] keys; a dimmed button means that panel is hidden.
+84. DS Operations: every Operations page shows a faint "Ongoing revision" watermark in the empty space of the page bar.
+85. Dark mode fix: the shaded-row colour picked in Display > Row colours is now kept separately for light and dark mode. A light colour is never used in dark mode (and a dark one never in light mode), so alternate rows stay readable when you switch themes.
+86. Attribute table filter boxes: every text column whose values form a list (up to 150 different values) gets a drop-down of those values with row counts. Typing still filters as before (including >, < for numbers).
+87. Version raised to 4.1.0 (app, home screen and version.json with new release notes), so installed phones are offered "Update now".
+88. DS Spatial pages (Plan map, Cross-section, 3D view): one "Hole & Logging Control" sidebar on the left, next to the tool rail, replaces the right-hand Hole overview panel. Top: Hole Selector (current hole, status, drilled / planned depth, progress bar; search-as-you-type list; previous / next buttons) and Start / Update / End shift (they run the same Log Details shift code, including the end-of-shift check; Start needs a hole and a Geo Logger as before). Middle: the hole list moved here from the Explore left panel with its tick boxes, eye, status chips, Select all / Unselect all / Invert and filter, the current hole highlighted; clicking a hole name makes it the current hole. Bottom: the detail tabs (Details, View, Layers, Callouts / Inset / Slice). The pad overview no longer repeats the hole list or progress bar. A panel button at the top of the tool rail hides or shows the sidebar (remembered; hidden by default under 1150 px wide). Left panel / Right panel buttons now also appear in Page tools on the Spatial pages. Phone Section/Plan map layout is unchanged. Nothing removed; the hole list returns to the Explore left panel on other pages.
+89. Version raised to 4.1.1 (app, home screen, version.json with release note).
+90. Hole & Logging Control: the narrow tool rail now comes first (far left), then the sidebar, then the map. The Start / Update / End shift buttons and the shift line are removed from this sidebar (shift is still managed in Log Details); the hole list gets the freed height. Version 4.1.2.
+91. Hole panel (Plan, Section, 3D): the "Hole & Logging Control" title row is removed; the panel starts with the Hole Selector. The tabs now mirror the tool rail: Details, View, then one tab per rail panel tool (Layers, Markers [Plan], Callouts / Inset, Slice [3D], Trends, Charts, Images). Clicking a rail icon opens that tab and highlights it; clicking a tab highlights its rail icon. The strip scrolls sideways and keeps the active tab in view; Details is hidden while a rail panel is open. Version 4.1.3.
+92. Focus / map-only mode (M key, View > Focus): the Plan | Section | 3D switch now shows at the left of the map's top bar (it is still hidden in the normal view, where the page tabs do the same). Clicking it changes the page exactly like the page tabs and the active type is highlighted; Esc leaves the mode as before. Version 4.1.4.
+93. Hole panel (Plan, Section, 3D): the separate Hole Selector box (selector, previous / next, pad status and progress) is removed as redundant. The hole chips (All 10, 017, 018 ...) move from the top row to the top of the sidebar, wrapping onto rows; same buttons and behaviour. When the sidebar is hidden (rail button) the chips return to the top row, and they return there when you leave the Spatial pages. The "Slice (linked to 3D)" rail icon is hidden in Plan view (still shown in Section and 3D). Version 4.1.5.
+94. Map panel (Plan, Section, 3D): the Holes list (tick boxes, eye, status chips, Select all / Unselect all / Invert, filter) is no longer shown inside the map sidebar; the hole chips do the switching. The list stays in the Explore left panel exactly as before, so every tick / hide / filter function is still there. The sidebar is now the hole chips plus the tabs, and the tab panels use the full height. Version 4.1.6.
+95. Spatial pages reorganised so every control has one home. Sidebar (left, after the tool rail) = Search hole or coordinate (moved from the top bar), hole chips, then tabs that mirror the rail. The map top bar (search, chips, View) is hidden while the sidebar is open, so the map starts at the top; it returns when the sidebar is hidden (rail button) and, in Focus / map-only mode, shows the Plan | Section | 3D switch and the exit button. Hidden as repeats: the bottom-bar Details button (= Details tab), the Section page hint line, and the Open Section / View in 3D buttons in the pad overview (= page tabs / Focus switch). Details tab is now a pad summary: progress, drilled / planned, number of holes per status, open data checks; with a hole selected it shows that hole's detail with its name and status. The bottom bar still shows the selected hole's depth. Nothing removed: search, chips, View options, hole list and filters all remain reachable. Version 4.1.7.
+
+96. Spatial sidebar: the tool rail is the navigation. Clicking a rail icon (View, Layers, Markers, Callouts, Trends, Charts, Images, Slice) shows only that tool's panel in the big column, with a title bar and close (X / Esc / click the icon again); default is search + hole chips + Details. The tab strip is hidden (it repeated the rail). View options get a rail icon. Panel root class renamed dgsbp to avoid collisions with existing .hc/.hcp classes. Nothing removed. Version 4.1.8.
+
+97. Spatial tool rail hierarchy: labelled groups Tool / View / Mark / Data with dividers; old single divider removed. Version 4.1.9.
+
+98. Spatial rail spacing: uniform gaps, consistent group dividers/labels, bottom actions pinned; missing Save image icon added. Version 4.1.10.
+
+99. Section view: inset map hidden by default; Show/Hide inset map button on the map (same setting as the Inset panel checkbox, DKS.pins). Version 4.1.11.
+
+100. Inset map show/hide moved to a rail icon (Mark group, Section view only); on-map button hidden. Version 4.1.12.
+
+101. Phone: collapsed Log bar shows a labelled full-width Show handle; info card (#det) raised above the sticky top bar (z-index 400) and capped to the visible height. Version 4.1.13.
+
+102. Phone top bar: app icon (#nhome) sticky at the left of the scrolling strip. Version 4.1.14.
+
+103. Phone: Info cards toggle (#lcards) visible only on Geological > Log tab. Version 4.1.15.
+
+104. Phone Log: colour swatches on the Color tiles (14 colours). Version 4.1.16.
+
+105. Colour tiles filled with the colour instead of a circle swatch; auto contrast text. Version 4.1.17.
+
+106. Visual tab: Filter runs dock merged into the top Options popup (controls moved, same ids/handlers); active-filter dot on Options. Version 4.1.18.
+
+107. Visual tab: Options strip replaced by an icon button in the top bar (right side); same panel, filter-active dot. Version 4.1.19.
+
+108. Phone top bar: bubble fixed, tabs scroll inside it; app icon outside the scroller. Version 4.1.20.
+
+109. Geotechnical header matches Geological (title left, mode button right, bars full width below). Version 4.1.21.
+
+110. Oxidation step UI: one-question-at-a-time quick check (Show all keeps the old view), hint styling, selected-state fill + tick, colour tiles for Q5, 2-column ladder tiles with stripe + scale bar for Oxidation/Weathering, sticky Back/Next, bolder summary line, heading padding. No data/logic change. Version 4.1.22.
+
+111. Oxidation tiles: readable descriptors (14px, full-contrast ink, bold lead word, duplicate number prefix visually hidden, textContent unchanged). Version 4.1.23.
+
+112. Phone Setup page: one container per section (no box inside a box). Each row is a single card with an icon tile, title, one-line summary and a chevron; opened content sits directly on the card. Display only, same fields and handlers. Version 4.1.24.
+
+113. Phone Setup and Color steps: the Back/Next bar no longer floats over the content; it sits at the end of the step like before. Only the Oxidation/Weathering step keeps the sticky bar. Version 4.1.25.
+
+114. Phone Setup: "Delete this hole" moved inside the Hole details section (hidden while it is collapsed) so it cannot be pressed by accident. Same button and handler. Version 4.1.26.
+
+115. Phone home screen in the Desktop Studio look: dark ground with contour lines, wordmark with divider, filled Geological log + outlined Geotechnical log buttons, Toolkits in one panel with hairline rows and chevrons. FN icons and mascot kept; all actions unchanged. Desktop home unchanged. Version 4.1.27.
+
+116. Phone home: dark Desktop Studio look now also applies when the window is stretched wide (follows the app phone layout, content centred); Geological log button uses the same layers icon as the Geological tab (Geotechnical already matched). Accordion rows (Setup, Lithology, Alteration, Breccia, Mineralization...) are thinner everywhere. Version 4.1.28.
+
+117. Phone home now follows the theme setting (Auto / Light / Dark): a true light version (light ground, soft contour lines, slate filled button, white panel) and the dark Desktop Studio version. Version 4.1.29.
+
+118. Colour palettes are back in the palette menu (Slate, Claude, Sage, Dusk, Mono) with Auto/Light/Dark, bigger swatches with a ring on the chosen one, and the choice is remembered. The palette button has a new artist-palette icon with colour dots. The phone home screen follows the chosen palette in light and dark. Version 4.1.30.
+
+119. Desktop ribbon: every tab (Data, Quality, Spatial, Analysis, Operations, Team, Reports) now has the same divider line on the left of the Pages group. Phone home: palette button is now a rounded square with four colour tiles, and the palette swatches are rounded tiles instead of circles. Version 4.1.31.
+
+120. Phone Log > Rock: "How do the rocks occur?" tiles now show a small drawn picture (IB interbedded, IC intercalated, GR gradational, LM laminated, TLM thinly laminated, VTB very thinly bedded, TBD thinly bedded) and the Not sure tile shows a question mark. Display only; follows the Rock textures switch. Version 4.1.32.
+
+121. Phone: the title bar under the top tabs (Setup, Form/Rock steps, Visual, Look up) is now one slim height on every tab (39 px, 57 px with the step bar): smaller title, 30 px buttons, thin step bar. Version 4.1.33.
+
+122. Phone/desktop-browser FN: equal space left and right of the cards when a scroll bar is shown (scroll bar gutter reserved on both sides). No change on phones with overlay scroll bars. Version 4.1.34.
+
+123. Phone Log > Color: the Shade tiles are filled with a light, medium and dark shade of the chosen dominant colour (grey until a colour is picked) and the lt/md/dk code is hidden; the word (Light, Medium, Dark) stays. Logged text unchanged. Version 4.1.35.
+
+124. Phone Log > Alteration: a picks strip at the top (PY 3, CB ?, PH 4); alteration types grouped (UA, Porphyry, Argillic, Silica and skarn, Weathering and sulphide) with a colour stripe on each tile; shorter "How are the minerals related?" tiles (Py-Cal-Qtz + one word); intensity rows are one compact line (1-5 buttons) with the description underneath. Display only; logged text unchanged. Group and stripe colours are a suggestion, change on request. Version 4.1.36.
+
+125. Phone Log: the "Same as last run" bar is hidden (the feature stays in the app and can be shown again). Version 4.1.37.
+
+126. Phone Log > Notes: Magnetism, Fracture, Core condition, HCl and Descriptors tiles hide the code symbol (NM, FRI, LAM...) and show the written word in bold. Estimated hardness and Soil strength keep their codes. Logged text unchanged. Version 4.1.38.
+
+127. Phone home: my next shift card takes the same width as the log buttons and Toolkits panel. Version 4.1.39.
+
+128. Phone Visual: Highlight duplicates and Highlight overlapping meterage are on by default (a saved off choice is kept). Version 4.1.40.
+
+129. Phone Log: Training mode is the default mode, and Start shift returns the Geological log to Training mode (Form mode stays one tap away). Version 4.1.41.
+
+130. Phone Log > Alteration: intensity rows show the complete alteration or mineral name instead of the code. Version 4.1.42.
+
+131. Phone Geotechnical Log: RQD, Defects, Fractures, Weathering, Alteration, Strength, Testing, Water and Lithology use the Geological Setup row design (icon tile, title, one-line summary, chevron). Version 4.1.42.
+
+132. Phone Log > Mineralization: mineral tiles carry a colour band (typical hand-specimen colour, sheen on metallic minerals) with the chemical formula (PY FeS2, CPY CuFeS2, GAL PbS, MAL Cu2CO3(OH)2 ...). How it occurs tiles carry a drawn core strip of each habit (specks, disseminated, blebs, patches, clusters, hairlines, veinlets, stringers, veins, stockwork, banded, crustiform, colloform, massive, vug, breccia matrix, replacement, coating, boxwork, selvage) drawn in the colour of the first chosen mineral. Follows the Rock textures switch. Logged codes unchanged. Version 4.1.43.
+
+133. Phone Log > Mineralization: the relation box is compact (one row of short buttons, long examples hidden). New sign row: with two or more minerals picked, each sign between them can be tapped (+ → ± → -), so mixes such as Qtz+Gal ± Py are logged. Choosing a relation button resets the signs to it. Each logged mineral keeps its own sign. Version 4.1.44.
+
+134. Phone Log > Mineralization sign row: mineral and sign boxes are the same size (44 x 32 px), signs smaller. Version 4.1.45.
+
+135. Phone Log > Mineralization: formula text on the mineral tiles scales with its length (short 11.5 px down to 7.6 px for jarosite) and stays on one line. Tile names no longer split mid-word without a hyphen. Version 4.1.46.
+
+136. Phone Log > Mineralization: mineral colour bands and occurrence drawings use softer, muted tones that match the app's slate palette, with only a faint sheen on metallic minerals. Version 4.1.47.
+
+137. Desktop Studio left panel: a collapsed Holes panel rolls up to its header (its 300 px minimum height now applies only when open), so the Browser fills the space. Version 4.1.48.
+
+138. Phone Geotechnical Log: 'Read printed form (photo)'. (a) Photo of form: take or pick a photo, kept on the phone with the hole (IndexedDB, not in backups or exports). (b) Read form: the photo is read by Claude (needs internet and your own API key, stored on the phone only), values appear in a check screen with the photo; red cells = value not in your lists, amber = reader unsure, rows already logged are unticked; only ticked rows are added. Supports the Defect sheet (Depth, Defect Type, Alpha, Beta, Shape, Aperture -> Infill thickness, Infill Type -> Major/Minor infill, Roughness, Surface Weathering, Persistence, Core Size) and the Weathering | Strength | Alteration sheet. The page's connection rule now also allows https://api.anthropic.com (only that host). Version 4.1.49.
+
+139. Phone home: light/dark switch is a soft pill with a sun/moon knob (mini in the top bar, large in the colour panel with a 'Follow phone setting' button for Auto). It presses the existing Light/Dark/Auto buttons, so the saved setting and palettes are unchanged. Version 4.1.50.
+
+140. Geotechnical Log > Read printed form: new 'No internet needed' card with Keypad entry, Scan a printed sheet, Print scan sheets and Upload CSV. All four end in the existing check screen (red = not in your lists, duplicates unticked, nothing added until you confirm). Rows are saved in the same shape as the Geotechnical form. Version 4.1.51.
+
+141. Keypad entry: pick hole and table (Defects, Weathering, Strength, Alteration); type depth/alpha/beta/aperture and tap big code buttons; Add row, Copy last row, Remove. Intervals start From at the last To. Entered rows stay on the phone (key dige_kp) until you add or clear them.
+
+142. Print scan sheets / Scan a printed sheet: the app prints A4 landscape sheets (Defects 14 rows, Weathering|Strength|Alteration 24 rows) with four corner squares and bubbles for every code in your lists. The camera finds the corners, fixes tilt or rotation, and reads which bubbles are filled, on the phone with no internet. Depth, alpha, beta, aperture, From and To are written in boxes and typed in the check screen (not read). Doubtful bubbles show amber.
+
+143. Upload CSV: choose a CSV (comma, semicolon or tab) made from a photo with any online tool; choose the table; columns are matched by name and can be changed; a Hole column keeps only rows for the chosen hole; template CSVs can be saved. Aperture goes to Infill thickness, 'QZ+SU' splits into Infill 1 and 2, R03 becomes Ro3.
+
+144. Phone home top bar: light/dark switch and the palette button merged into one rounded capsule; the square palette button box is removed (same button, same handlers). Version 4.1.52.
+
+145. Home top bar capsule: built on load (it used to appear only after the palette was opened once); tapping the knob switches light/dark without opening the palette. Flat style: thin outline, no raised or sunken shading, in the large switch too. Version 4.1.53.
+
+146. Eye-care palettes: Slate, Claude, Sage, Dusk and Mono recoloured in place (same hues): light surfaces about 4% less bright with a touch of warmth, text and dark surfaces slightly softer, dark-mode text dimmed, accents slightly less saturated. Secondary text and link colours checked at 4.8:1 or better, main text 8:1 or better. The warn / ok colours are unchanged. Version 4.1.54.
+
+147. Geotechnical swipe order: the swipe between main tabs is built from the buttons that are shown in the bottom bar, so it skips the hidden Summary tab (Visual to Look up). If a hidden tab is open, the old order is used so nothing gets stuck. Geological swipe already followed the current tabs. Version 4.1.55.
+
+148. One 10 px gutter: left and right space around cards equals the top space on every FN screen (Geological tabs, Geotechnical, Daily update, Schedules, guide frames). Card inner padding 12 px, gap between cards 10 px.
+149. Geological swipe skips tabs hidden from the bottom bar (Viber update): Notes > Visual > Look up.
+150. Color tab: 'Separate' option (blue and brown, not bluish brown) and a 'Color in your own words' box that replaces the color words in the geological comment; color codes unchanged; rock name not repeated if your words name it.
+151. Geotechnical Look up restyled to match Geological Look up (display only).
+152. Visual list cards: rise-in animation removed (lag when switching Log to Visual).
+153. Geological Import CSV: check-and-edit screen before rows are added (edit any column, untick rows, warnings for missing hole and bad depths).
+154. Geological CSV check screen rebuilt as a spreadsheet grid (tap a cell to edit, problem cells highlighted, Show problems only). Geotech form check table restyled as the same grid.
+155. Check grids: skipped rows no longer show columns through the sticky tick column.
+156. Survey tolerance: dip deviation compares magnitudes (negative survey dip vs positive planned dip no longer reads as ~90 deg off).
+157. Survey shots from the current shift reach the Viber update without a started shift; In Viber switch on survey cards.
+158. Log tab Back/Next buttons pinned to the bottom; Setup Next button hidden.
+159. Log tab Back/Next buttons are static at the end of the page, not floating or sticky.
