@@ -262,3 +262,4 @@ DiGe DS ribbon layout (built on DiGe_latest_step3_aw, without the design-terms c
 168. Geotech Visual icons + Page range chips (from the user's mockup). Zoom option label 'Fit width' shortened to 'Fit'. Version 4.1.74.
 169. Performance audit: RMR per-hole row cache (dkRCQ), hole list cache, qaAct scoped chip decorators, content-visibility on #tbl .rc, sub-tab centring without scrollIntoView. Version 4.1.75.
 170. Geotech Log type guard: geoSync/geoMode deferred while a field has focus; parent Training/Form sync skips while typing; depth warning debounce 1100 ms. Version 4.1.76.
+171. Visual RMR card/bars (dkRMRFrac) now use the same automatic spacing tail as the Geotech page: last defect to end of logged RQD (DKSPEND). Fixes 'No fracture spacing' after the last defect. Version 4.1.77.

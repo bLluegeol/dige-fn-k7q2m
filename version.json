@@ -1,7 +1,8 @@
 {
- "build": "4.1.76",
+ "build": "4.1.77",
  "date": "2026-11-30",
  "fn": [
+  "Visual RMR: runs after the last fracture-spacing defect no longer show 'No fracture spacing / no RMR'. Spacing now runs from the last defect to the end of the logged RQD (unbroken core), same as the Geotechnical page. Condition still carries from the nearest defect.",
   "Geotechnical Log: guard against the form flickering, jumping, or the keyboard closing while you type. While a field is being typed in, the page no longer rebuilds itself when the Geological tab pushes a change (hole details, Training / Form mode); the change is applied after you leave the field. The depth warning under From / To / Depth now waits a little longer after you stop typing, so the form does not shift under your finger.",
   "Speed: an audit found the slow spots and the first fixes are in. The Geotechnical PDF page build is about 4 times lighter (RMR was re-reading every row of the hole for every metre; same numbers, checked identical on 10 holes). The Geological Visual list no longer draws cards that are off screen. The hole-picker check that runs every 1.5 s now reuses its list, tile decorations only scan the tab you are on, and switching log tabs no longer scrolls the whole page. Nothing removed.",
   "Geotechnical Visual: new look from your mockup. Icons on the view tabs (Log, PDF, Attribute Table, Stereonet) and on Save PDF, Save PNG, RMR checker and zoom; the zoom box shows Fit / 200% / 300%. The Page range line shows three chips: metres per page, range (Whole hole or from-to) and number of pages; tap it to open the fields. Display only; same buttons, same logic.",
@@ -31,7 +32,7 @@
   "Geotechnical Log > Read printed form now has four ways to enter data without the Claude reader: Keypad entry (type numbers, tap codes), Print scan sheets + Scan a printed sheet (the camera reads filled bubbles on the phone, no internet; you type the numbers), and Upload CSV (match the columns, check, add). All end in the same check screen.",
   "Home: light / dark is now a soft pill switch with a sun and moon knob (small one in the top bar, large one in the colour panel, plus 'Follow phone setting'). Palettes unchanged.",
   "Geotechnical Log: new 'Read printed form (photo)' button. Take or choose a photo of the Defect sheet or the Weathering | Strength | Alteration sheet; the photo is kept with the hole. Read form sends it to Claude (needs internet and your API key), shows the values next to the photo, and adds only the rows you confirm. Aperture goes to Infill thickness.",
-  "Log > Mineralization: the How are the minerals related box is smaller. After picking two or more minerals, tap the sign between them (+, \u00b1, -) to log a mix such as Qtz+Gal \u00b1 Py.",
+  "Log > Mineralization: the How are the minerals related box is smaller. After picking two or more minerals, tap the sign between them (+, ±, -) to log a mix such as Qtz+Gal ± Py.",
   "Log > Mineralization: mineral tiles show the mineral's typical colour (with a metallic sheen on metallic minerals) and its chemical formula; How it occurs tiles show a small drawing of each habit in the colour of the chosen mineral. Drawings are a guide. Logged codes unchanged.",
   "Phone Log: Training mode is the default, and Start shift switches the Geological log to Training mode. Alteration and mineral intensity rows show the complete name. Geotechnical Log sections use the same icon, title, summary and chevron rows as Geological Setup.",
   "Duplicate and overlapping-meterage highlights in the Visual list are now on by default. Tap the buttons to turn them off; your choice is remembered.",
