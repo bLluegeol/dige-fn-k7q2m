@@ -264,3 +264,6 @@ DiGe DS ribbon layout (built on DiGe_latest_step3_aw, without the design-terms c
 170. Geotech Log type guard: geoSync/geoMode deferred while a field has focus; parent Training/Form sync skips while typing; depth warning debounce 1100 ms. Version 4.1.76.
 171. Visual RMR card/bars (dkRMRFrac) now use the same automatic spacing tail as the Geotech page: last defect to end of logged RQD (DKSPEND). Fixes 'No fracture spacing' after the last defect. Version 4.1.77.
 172. Geological log bar: #line summary wraps to 3 lines (tap to expand) instead of one ellipsised line (LINEWRAP). Version 4.1.78.
+173. Fix: Form mode's FSW scratch map overwrote the fracture word table (FSW), so Fracture never appeared in the log line/comment. Renamed to FFSW (FSWFIX). Version 4.1.79.
+174. Short 'Show comments' line lists per-tab notes too (SHORTNOTES). Notes verified in plain, labels and saved-comment views. Version 4.1.80.
+175. Phone access to Emergency backups (EMBK): chip in the Backup file group + button on the 'main app storage is full' banner. Version 4.1.81.

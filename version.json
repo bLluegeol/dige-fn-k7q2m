@@ -1,7 +1,10 @@
 {
- "build": "4.1.78",
+ "build": "4.1.81",
  "date": "2026-11-30",
  "fn": [
+  "Recovery: 'Emergency backups' (automatic copies saved every 2 minutes) is now reachable on the phone, in the Backup file group of the Log menu and from the 'storage is full' warning. Restore adds missing runs without overwriting what is there.",
+  "Geological log: 'Show comments' line now includes the per-tab notes (Rock, Color, Oxidation, Texture, Alteration, Mineralization, Structures) as well as the end note. The other views and the saved comment already did.",
+  "Geological log: the Fracture choice (Slightly / Moderately / Highly fractured, Massive) was not showing in the summary line or the comment. Form mode was overwriting its word table; fixed. The line now reads e.g. '..., slightly fractured, ...'.",
   "Geological log bar: the summary line above From/To (hole, depths, rock description) was cut to one line with '...'. It now wraps to 3 readable lines and expands fully when tapped.",
   "Visual RMR: runs after the last fracture-spacing defect no longer show 'No fracture spacing / no RMR'. Spacing now runs from the last defect to the end of the logged RQD (unbroken core), same as the Geotechnical page. Condition still carries from the nearest defect.",
   "Geotechnical Log: guard against the form flickering, jumping, or the keyboard closing while you type. While a field is being typed in, the page no longer rebuilds itself when the Geological tab pushes a change (hole details, Training / Form mode); the change is applied after you leave the field. The depth warning under From / To / Depth now waits a little longer after you stop typing, so the form does not shift under your finger.",
