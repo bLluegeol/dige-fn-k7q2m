@@ -15119,8 +15119,8 @@ document.addEventListener("click",function(e){var t=e.target.closest&&e.target.c
  if(navigator.onLine===false){say("Offline - connect first");rst();return}
  if(location.protocol==="file:"){say("Reloading…");location.reload();return}
  check(true).then(function(r){if(r==="asked"){say("Update available");setTimeout(function(){var b=document.querySelectorAll(".hm-updb");for(var i=0;i<b.length;i++){b[i].textContent="Check for updates";b[i].disabled=false}},1500)}else if(r==="current"){say("Up to date");rst()}else{say("Check failed - try again");rst()}})});
-setTimeout(function(){check(false)},6000);setInterval(function(){if(!document.hidden)check(false)},6*3600*1000);
-document.addEventListener("visibilitychange",function(){if(!document.hidden){var l=+LSG("dg_upd_last")||0;if(Date.now()-l>3600000){LSS("dg_upd_last",String(Date.now()));check(false)}}});
+/*UPD-MANUAL: no automatic update checks; only the Check for updates button on the home page*/
+/*UPD-MANUAL visibility check removed*/
 })();
 })();
 </script>
@@ -17395,7 +17395,7 @@ document.addEventListener("keydown",function(e){if(e.key==="Escape"&&!mp.hidden)
  function unmount(host,id){var o=host.getElementById?host.getElementById(id):null;if(o)o.remove()}
  function tick(){
   try{
-   var nb=document.getElementById("bnav"),logOn=!!(nb&&nb.querySelectorAll("button")[1]&&nb.querySelectorAll("button")[1].classList.contains("on"));
+   var nb=document.getElementById("bnav"),logOn=!!(document.getElementById("logwrap")&&document.getElementById("logwrap").classList.contains("on"));
    var geo=document.body.classList.contains("geoton");
    var lw=document.getElementById("logwrap");
    // Geological Log
@@ -17408,7 +17408,7 @@ document.addEventListener("keydown",function(e){if(e.key==="Escape"&&!mp.hidden)
    // Geotechnical Log (inside its frame)
    var f=gtFrame();
    if(f&&f.contentDocument&&f.contentDocument.body){
-    var d=f.contentDocument,gh=curHole(),gotLog=geo&&logOn;
+    var d=f.contentDocument,gh=curHole(),gv="";try{gv=String(f.contentWindow.eval("vm")||"")}catch(e){}var gotLog=geo&&!/^(a4|attr|stereo)$/.test(gv);
     var hd=d.getElementById("hd"),needOn=gotLog&&!!gh&&!shiftOn(gh);
     if(needOn){if(!d.getElementById("shl-gt")){var o2=d.createElement("div");o2.id="shl-gt";o2.className="shl";o2.style.top=(hd?hd.getBoundingClientRect().height:0)+"px";o2.innerHTML=html(d);d.body.appendChild(o2);if(!d.getElementById("shl-css")){var s2=d.createElement("style");s2.id="shl-css";s2.textContent=CSS;d.head.appendChild(s2)};o2.querySelector(".shl-go").onclick=function(e){e.stopPropagation();goSetup()}}}
     else{var z=d.getElementById("shl-gt");if(z)z.remove()}
