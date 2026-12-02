@@ -1,7 +1,8 @@
 {
- "build": "4.1.114",
- "date": "2026-11-30",
+ "build": "4.1.115",
+ "date": "2026-12-02",
  "fn": [
+  "4.1.115 – Shift lock only on the Log tab (Geological and Geotechnical); Start shift can be tapped and opens Log Details; bottom navigation stays visible under the lock; lock shows a faint background icon; glow removed from the Save button; updates are checked only when you press Check for updates on the home page.",
   "4.1.114 – Log tab locked until a shift starts (Geological and Geotechnical). Fix: Settings panel was always visible after the 4.1.110 style change; it now stays closed until opened and closes on outside tap, Esc, × or scroll.",
   "4.1.112 – Alteration tab: 'How are the minerals related?' choices use the same tile look as Mineralization (title shown, same padding)",
   "4.1.111 – Viber: Update shift keeps the Viber start while a shift is running, so intervals already logged stay in Viber",
