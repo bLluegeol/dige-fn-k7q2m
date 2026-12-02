@@ -4022,7 +4022,7 @@ body:has(#s_setup.on) #stepnav,body:has(#s_setup.on) #stepnav.on{display:none!im
 #s_alt button.chip[data-rel]:has(.rel-s)>span{display:block!important}
 #s_alt button.chip[data-rel]:has(.rel-s)>.rel-s{display:none!important}
 #s_alt button.chip[data-rel]:has(.rel-s)>span{display:none!important}
-/*NSETHIDDEN 4.1.124: the Settings panel obeys the hidden attribute again (it was forced visible by display:flex!important)*/
+/*NSETHIDDEN 4.1.125: the Settings panel obeys the hidden attribute again (it was forced visible by display:flex!important)*/
 #nsetp[hidden]{display:none!important}
 
 /*HUB css*/
@@ -4083,7 +4083,7 @@ body:has(#s_setup.on) #stepnav,body:has(#s_setup.on) #stepnav.on{display:none!im
 </style>
 <script>try{if(screen.orientation&&screen.orientation.lock)screen.orientation.lock("portrait").catch(function(){})}catch(e){}</script>
 <style id="fixtools">#navbar #dg-tools{display:flex!important;flex-direction:row!important;flex-wrap:nowrap!important;align-items:center;gap:6px;width:max-content!important;min-width:max-content!important;flex:none!important;position:static!important}#navbar #dg-tools>#nsave,#navbar #dg-tools>#nset{flex:none!important;display:grid!important;place-items:center;width:38px!important;height:34px!important;margin:0!important;position:relative}</style>
-<style id="cc-night">/*CCNIGHT: night-mode contrast for the Core Checkers schedule*/body[data-theme="dark"] .sch-c.ccsp-ds,body[data-theme="dark"] .sch-c.ccsp-ns,body.dark .sch-c.ccsp-ds,body.dark .sch-c.ccsp-ns,:root[data-theme="dark"] .sch-c.ccsp-ds,:root[data-theme="dark"] .sch-c.ccsp-ns{color:#14202a!important}body[data-theme="dark"] .sch-c.ccsp-rd,body.dark .sch-c.ccsp-rd,:root[data-theme="dark"] .sch-c.ccsp-rd{color:#d8f2e0!important}body[data-theme="dark"] .sch-t th.sun,body.dark .sch-t th.sun,:root[data-theme="dark"] .sch-t th.sun{color:#ff8f82!important}@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .sch-c.ccsp-ds,:root:not([data-theme="light"]) .sch-c.ccsp-ns{color:#14202a!important}:root:not([data-theme="light"]) .sch-t th.sun{color:#ff8f82!important}}</style><style id="nomo">/*NOMO: no animations or transitions anywhere, instant tab switching. The Map keeps its own zoom.*/*,*::before,*::after{animation-duration:0s!important;animation-delay:0s!important;transition-duration:0s!important;transition-delay:0s!important;scroll-behavior:auto!important}html,body{touch-action:manipulation}#pm,#pm *{touch-action:none}</style><style id="nset3">/*NSETCSS3 4.1.124: Settings panel, smaller buttons, clearer hierarchy, icons. Buttons follow the colour palette (accent), never a fixed green.*/
+<style id="cc-night">/*CCNIGHT: night-mode contrast for the Core Checkers schedule*/body[data-theme="dark"] .sch-c.ccsp-ds,body[data-theme="dark"] .sch-c.ccsp-ns,body.dark .sch-c.ccsp-ds,body.dark .sch-c.ccsp-ns,:root[data-theme="dark"] .sch-c.ccsp-ds,:root[data-theme="dark"] .sch-c.ccsp-ns{color:#14202a!important}body[data-theme="dark"] .sch-c.ccsp-rd,body.dark .sch-c.ccsp-rd,:root[data-theme="dark"] .sch-c.ccsp-rd{color:#d8f2e0!important}body[data-theme="dark"] .sch-t th.sun,body.dark .sch-t th.sun,:root[data-theme="dark"] .sch-t th.sun{color:#ff8f82!important}@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .sch-c.ccsp-ds,:root:not([data-theme="light"]) .sch-c.ccsp-ns{color:#14202a!important}:root:not([data-theme="light"]) .sch-t th.sun{color:#ff8f82!important}}</style><style id="nomo">/*NOMO: no animations or transitions anywhere, instant tab switching. The Map keeps its own zoom.*/*,*::before,*::after{animation-duration:0s!important;animation-delay:0s!important;transition-duration:0s!important;transition-delay:0s!important;scroll-behavior:auto!important}html,body{touch-action:manipulation}#pm,#pm *{touch-action:none}</style><style id="nset3">/*NSETCSS3 4.1.125: Settings panel, smaller buttons, clearer hierarchy, icons. Buttons follow the colour palette (accent), never a fixed green.*/
 #navbar{z-index:2147482500!important}
 #nsetp{z-index:2147483200!important;width:min(320px,calc(100vw - 16px))!important;padding:8px 8px 10px!important;border-radius:14px!important}
 #nsetp .nsg-top{padding:0 2px 4px!important}
@@ -4134,7 +4134,7 @@ body:has(#s_setup.on) #stepnav,body:has(#s_setup.on) #stepnav.on{display:none!im
  </div></div><aside class="hm-mods" aria-label="Modules"><div class="hm-modh">Modules</div><button type="button" class="hm-md" data-open="dk:table"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v12c0 1.7 3.1 3 7 3s7-1.3 7-3V6M5 12c0 1.7 3.1 3 7 3s7-1.3 7-3"/></svg><span><b>Database</b><small>Every table, filter and export</small></span></button><button type="button" class="hm-md" data-open="dk:map"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2z"/><path d="M9 4v14M15 6v14"/></svg><span><b>Plan map</b><small>Collars and hole status</small></span></button><button type="button" class="hm-md" data-open="dk:sec"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17l5-6 4 3 5-8 4 5"/><path d="M3 21h18"/></svg><span><b>Section map</b><small>Lithology, assay, callouts</small></span></button><button type="button" class="hm-md" data-open="dk:d3"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z"/><path d="M12 12l8-4.5M12 12L4 7.5M12 12v9"/></svg><span><b>3D view</b><small>Topography, slice, clip</small></span></button><button type="button" class="hm-md" data-open="dk:strip"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V4M4 20h16"/><path d="M8 16l4-5 3 3 5-7"/></svg><span><b>Logs and charts</b><small>Strip logs, plots, histograms</small></span></button><button type="button" class="hm-md" data-open="dk:qa"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12l3 3 5-6"/></svg><span><b>Data checks</b><small>Gaps, overlaps, coordinates</small></span></button></aside></div>
  <div class="hm-dbot">
   <div class="hm-dlinks"><button type="button" data-open="dk:table">Attribute table</button><button type="button" data-open="dk:map">Plan map</button><button type="button" data-open="dk:strip">Strip logs</button><button type="button" data-open="dk:cross">Cross plot</button><button type="button" data-open="dk:hist">Histogram</button></div>
-  <span class="hm-dver">v4.1.124</span>
+  <span class="hm-dver">v4.1.125</span>
   <button type="button" class="hm-updb" data-upd="1">Check for updates</button>
   <button type="button" class="hm-stob" data-sto="1">Storage</button>
   <button type="button" class="hm-ppcb" data-sheet="hm-s-ppc">Pre-release build by PPC</button>
@@ -4167,7 +4167,7 @@ body:has(#s_setup.on) #stepnav,body:has(#s_setup.on) #stepnav.on{display:none!im
 </main>
 
 <footer class="hm-foot"><b>Drill core logging and data capture tool</b><br><span>Data correlation: every log, survey and photo seen as one hole</span></footer>
-<div class="hm-ver" id="hm-ver"><div class="hm-vact"><button type="button" class="hm-updb" data-upd="1">Check for updates</button><button type="button" class="hm-stob hm-inst" data-inst="1" hidden>Install app</button><button type="button" class="hm-stob" data-sto="1">Storage</button></div><div class="hm-vmeta"><span>v4.1.124</span><i aria-hidden="true">·</i><button type="button" class="hm-ppcb" data-sheet="hm-s-ppc">beta</button></div></div>
+<div class="hm-ver" id="hm-ver"><div class="hm-vact"><button type="button" class="hm-updb" data-upd="1">Check for updates</button><button type="button" class="hm-stob hm-inst" data-inst="1" hidden>Install app</button><button type="button" class="hm-stob" data-sto="1">Storage</button></div><div class="hm-vmeta"><span>v4.1.125</span><i aria-hidden="true">·</i><button type="button" class="hm-ppcb" data-sheet="hm-s-ppc">beta</button></div></div>
 
 <style>
 #hm-s-ppc{background:transparent;border:0;padding:0;max-width:none;width:auto;overflow:visible;color:#241c14;box-shadow:none;inset:0;margin:auto;max-height:none;border-radius:0}
@@ -4281,7 +4281,7 @@ html[data-dev="desktop"] .hm-d9l .hm-dc h1::after{content:"";display:block;width
  <div class="ppc-r"><span>Off duty</span><p>Kailan?</p></div>
  <div class="ppc-r"><span>Motto</span><p>Be kind.</p></div>
   <div class="ppc-r"><span>Full name</span><p>Patrick Paul Odiamar Celso</p></div>
- <div class="ppc-ft"><span>#001</span><span>Pre-release build v4.1.124</span><span>DiGe-FN</span></div>
+ <div class="ppc-ft"><span>#001</span><span>Pre-release build v4.1.125</span><span>DiGe-FN</span></div>
  <div class="ppc-hint">Tap to flip back</div>
 </div></div>
 </div></div>
@@ -7887,7 +7887,7 @@ function pkOrdTxt(n){return["1st","2nd","3rd"][n-1]||"1st"}
  runs.forEach(function(r){sp(r.IN.from,r.IN.to)});Object.keys(gt.rows).forEach(function(t){gt.rows[t].forEach(function(r){if(r.from!==undefined)sp(r.from,r.to);else sp(r.depth,r.depth)})});
  if(hi2<0){pkStop(ALL?"Nothing logged yet":"Nothing in this shift",ALL?("No runs or geotechnical rows are saved for "+hole+" yet."):("No runs for "+hole+" match the date "+day+" and shift "+n+" set in Setup \u203a Log Details. Check the date and shift there, or use <b>Save shift packet (all interval)</b> instead."));return null}
  /*PKALLDATA: a packet carries every Desktop Studio browser table for the hole (runs incl. Leapfrog codes, hole details and survey, geotech, rod tally, assay, rig activities, rig lookups).*/var tl=TALLY.filter(function(x){return hk(x.hole)===k});delete hi.rem;
- return window.dgPkM({app:"DiGe-FN",kind:"shift-packet",schema:1,scope:IMP?"allimp":ALL?"all":"shift",ver:(window.DG_BUILD||"4.1.124"),exported:new Date().toISOString(),date:day,shift:n,logger:lg,hole:hole,from:lo,to:hi2,hi:hi,runs:runs,tally:tl,geotech:gt,rigact:raForHole(k),riglk:raLkCopy(),assay:pkAssay(k),asel:pkAsel(),lfrules:LFR})}
+ return window.dgPkM({app:"DiGe-FN",kind:"shift-packet",schema:1,scope:IMP?"allimp":ALL?"all":"shift",ver:(window.DG_BUILD||"4.1.125"),exported:new Date().toISOString(),date:day,shift:n,logger:lg,hole:hole,from:lo,to:hi2,hi:hi,runs:runs,tally:tl,geotech:gt,rigact:raForHole(k),riglk:raLkCopy(),assay:pkAssay(k),asel:pkAsel(),lfrules:LFR})}
 function pkAssay(k){try{return ASSAY.filter(function(x){return hk(x.hole)===k}).map(function(x){return JSON.parse(JSON.stringify(x))})}catch(e){return[]}}
 function pkAsel(){try{return JSON.parse(JSON.stringify(ASEL||[]))}catch(e){return[]}}
 /*ESCHK*/
@@ -15122,7 +15122,7 @@ window.geotReset=function(){if(box){var f=box.querySelector("iframe");if(f)f.src
 var md=document.getElementById("mode");if(md)md.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest("button");if(!b)return;if(b.id==="m_geot")window.geotSet(true);else if(b.id==="m_field")window.geotSet(false)},true);
 var hm=document.getElementById("home");if(hm)hm.addEventListener("click",function(e){var x=e.target.closest&&e.target.closest("[data-open]");if(x)window.geotSet(x.getAttribute("data-open")==="geot")},true);
 
-/*DBSYNC0*/window.addEventListener("load",function(){setTimeout(function(){try{dgDbSync()}catch(e){}},1500)});/*UPDCHK*/(function(){var BUILD="4.1.124";window.DG_BUILD=BUILD;
+/*DBSYNC0*/window.addEventListener("load",function(){setTimeout(function(){try{dgDbSync()}catch(e){}},1500)});/*UPDCHK*/(function(){var BUILD="4.1.125";window.DG_BUILD=BUILD;
 var LSG=function(k){try{return localStorage.getItem(k)}catch(e){return null}},LSS=function(k,v){try{localStorage.setItem(k,v)}catch(e){}};
 function say(m){var b=document.querySelectorAll(".hm-updb");for(var i=0;i<b.length;i++){b[i].textContent=m}}
 function rst(){setTimeout(function(){var b=document.querySelectorAll(".hm-updb");for(var i=0;i<b.length;i++){b[i].textContent="Check for updates";b[i].disabled=false}},3000)}
@@ -17381,7 +17381,7 @@ document.addEventListener("keydown",function(e){if(e.key==="Escape"&&!mp.hidden)
  setInterval(function(){try{arrange()}catch(e){}},400);
  tools();
 })();
-/*NSET2 4.1.124: Settings panel can always be dismissed: outside tap (touch or mouse), Esc, the × button, or scrolling the page. It is anchored just under the toolbar.*/
+/*NSET2 4.1.125: Settings panel can always be dismissed: outside tap (touch or mouse), Esc, the × button, or scrolling the page. It is anchored just under the toolbar.*/
 (function(){
  function anchor(){var p=document.getElementById("nsetp"),nb=document.getElementById("navbar");if(!p||!nb)return;var r=nb.getBoundingClientRect();p.style.position="fixed";p.style.top=Math.round(r.bottom+4)+"px";p.style.right="6px";p.style.left="auto";p.style.maxHeight="calc(100dvh - "+Math.round(r.bottom+12)+"px)";p.style.overflowY="auto"}
  function close(){var p=document.getElementById("nsetp");if(!p||p.hidden)return;p.hidden=true;var s=document.getElementById("nset");if(s)s.setAttribute("aria-expanded","false")}
@@ -17394,7 +17394,7 @@ document.addEventListener("keydown",function(e){if(e.key==="Escape"&&!mp.hidden)
  setInterval(function(){var p=document.getElementById("nsetp");if(p&&!p.hidden)anchor()},300);
 })();
 
-/*LOCK 4.1.124: Log tab (Geological and Geotechnical) is locked until a shift starts. Shows the app icon, a shield and "Start shift first" with a Start shift button that opens Setup. Unlocks by itself when a shift starts. Visual, Look up and Setup are never locked.*/
+/*LOCK 4.1.125: Log tab (Geological and Geotechnical) is locked until a shift starts. Shows the app icon, a shield and "Start shift first" with a Start shift button that opens Setup. Unlocks by itself when a shift starts. Visual, Look up and Setup are never locked.*/
 (function(){
  var SHIELD='<svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.2-7 10-4-1.8-7-5.5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg>';
  var CSS='.shl{position:absolute;inset:0;z-index:50;display:flex;align-items:center;justify-content:center;padding:16px;background:var(--bg);box-sizing:border-box}'+
@@ -18089,4 +18089,5 @@ document.addEventListener("wheel",function(e){if(e.ctrlKey&&!inMap(e.target))e.p
  function start(){var lw=document.getElementById("logwrap");if(!lw){setTimeout(start,400);return}
   new MutationObserver(sched).observe(lw,{childList:true,subtree:true,attributes:true,attributeFilter:["hidden","style","class"]});run()}
  start()})();
-</script></body></html>
+</script><style id="bnavonly">body.hm-on #bnav,body.dvon #bnav,body.pmon #bnav,body.smon #bnav,body.schon #bnav,body.vbon #bnav,body.stdon #bnav{display:none!important}</style>
+</body></html>

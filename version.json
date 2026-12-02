@@ -1,8 +1,8 @@
 {
- "build": "4.1.124",
+ "build": "4.1.125",
  "date": "2026-12-02",
  "fn": [
-  "4.1.124 \u2013 RQD/interval From now always fills from the last To (blank rows ignored); rock groups black; faster Geotech first open. Rock type in the Geological Log is now grouped under headings: Sedimentary, Interbedded, Volcaniclastic / pyroclastic, Igneous, Breccias, Metamorphic / replacement, Veins and mineralisation, Structures and voids, Evaporites / carbonates / coal, Surficial and workings. Previous: clear tab strip edge; palette-following buttons; Settings menu redesign; angry mascot lock screen; Attribute Table newest first.",
+  "4.1.125 \u2013 Bottom bar (Setup/Log/Visual/Look up) now only shows in the Geological and Geotechnical logs, hidden on Home, Plan map, Summary, Schedule, Survey, Study. 4.1.124 \u2013 RQD/interval From now always fills from the last To (blank rows ignored); rock groups black; faster Geotech first open. Rock type in the Geological Log is now grouped under headings: Sedimentary, Interbedded, Volcaniclastic / pyroclastic, Igneous, Breccias, Metamorphic / replacement, Veins and mineralisation, Structures and voids, Evaporites / carbonates / coal, Surficial and workings. Previous: clear tab strip edge; palette-following buttons; Settings menu redesign; angry mascot lock screen; Attribute Table newest first.",
   "4.1.114 \u2013 Log tab locked until a shift starts (Geological and Geotechnical). Fix: Settings panel was always visible after the 4.1.110 style change; it now stays closed until opened and closes on outside tap, Esc, \u00d7 or scroll.",
   "4.1.112 \u2013 Alteration tab: 'How are the minerals related?' choices use the same tile look as Mineralization (title shown, same padding)",
   "4.1.111 \u2013 Viber: Update shift keeps the Viber start while a shift is running, so intervals already logged stay in Viber",
