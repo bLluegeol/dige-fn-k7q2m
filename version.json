@@ -1,7 +1,8 @@
 {
- "build": "4.1.150",
+ "build": "4.1.151",
  "date": "2026-12-14",
  "fn": [
+  "4.1.151 – Fix: \"ssHas is not defined\" error (index.html:7761) introduced in 4.1.148; the shift helpers now sit next to the main shift data so every screen can use them.",
   "4.1.150 – Emergency backups: limit is 20. When a 21st is saved, the oldest one is deleted first. Still saved every 2 minutes only when something changed.",
   "4.1.149 – Emergency backups: saved every 2 minutes only when something changed; everything since the current shift started is kept, and the latest 10 are always kept. Older backups are cleared only when a new shift starts.",
   "4.1.148 – Fix: a running shift no longer looks ended when you change the Hole ID. The shift stays active, End shift stays visible, and a new hole can be added to the running shift (button: Add this hole to shift; it uses the same Geo Logger). Viber, survey lines and the logging lock now include every hole in the shift.",
