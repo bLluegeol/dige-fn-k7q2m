@@ -181,6 +181,18 @@ html,body{overscroll-behavior:none;height:100%;margin:0;background:var(--bg);col
 .hm-foot{margin-top:auto;padding-top:16px;font:400 11.5px/1.6 system-ui,sans-serif;color:#7d8fa0}
 .app-home{margin-left:auto;min-height:34px;padding:0 12px;border-radius:999px;cursor:pointer;
  border:1px solid var(--line);background:var(--card);color:var(--ink);font:600 12.5px/1 system-ui,sans-serif}
+
+/*SHIFTTONE: soft colours by time of day (morning, afternoon/evening, night) in the Person view*/
+:root{--tm-bg:#F6F0DC;--tm-ac:#D8BC6A;--ta-bg:#F6E7DC;--ta-ac:#DDA987;--tn-bg:#E4E8F4;--tn-ac:#97A4D4}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--tm-bg:#39372C;--tm-ac:#B79F55;--ta-bg:#3C3431;--ta-ac:#BC8F72;--tn-bg:#2D3348;--tn-ac:#7F8CC2}}
+:root[data-theme="dark"]{--tm-bg:#39372C;--tm-ac:#B79F55;--ta-bg:#3C3431;--ta-ac:#BC8F72;--tn-bg:#2D3348;--tn-ac:#7F8CC2}
+.t-m{--tone-bg:var(--tm-bg);--tone-ac:var(--tm-ac)}.t-a{--tone-bg:var(--ta-bg);--tone-ac:var(--ta-ac)}.t-n{--tone-bg:var(--tn-bg);--tone-ac:var(--tn-ac)}
+.sch-pl .sch-pr{background:var(--tone-bg);border-left:5px solid var(--tone-ac)}
+.sch-pl .sch-pr.today{background:var(--tone-bg);outline:2px solid var(--acc-fill);outline-offset:-2px}
+.sch-pl .sch-ps b::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--tone-ac);margin-right:6px;vertical-align:1px}
+.sch-tl{display:flex;flex-wrap:wrap;gap:6px}
+.sch-tk{display:inline-flex;align-items:center;gap:6px;padding:5px 10px;border-radius:999px;background:var(--tone-bg);border:1px solid var(--tone-ac);font-size:12px;font-weight:600;color:var(--ink)}
+.sch-tk i{width:8px;height:8px;border-radius:50%;background:var(--tone-ac)}.sch-tk small{font-weight:500;color:var(--mut);font-size:11px}
 </style>
 </head>
 <body>
@@ -256,6 +268,12 @@ function schMin(t){var m=/^(\d{1,2}):(\d{2})/.exec(String(t||""));return m?(+m[1
 function sch12(t){var x=schMin(t);if(x==null)return"";var h=Math.floor(x/60)%24,mi=x%60;return(h%12||12)+(mi?":"+(mi<10?"0":"")+mi:"")+" "+(h<12?"AM":"PM")}
 function schSpan(s){var a=sch12(s.tf),b=sch12(s.tt);return a&&b?a+"–"+b:""}
 function schRigL(r){return r.n+(r.site?" ("+r.site+")":"")}
+function schTone(s,i){s=s||{};var t=/^\s*(\d{1,2})(?::(\d{2}))?\s*([ap])?/i.exec(String(s.tf||""));
+ if(t){var hr=+t[1];if(t[3]){var pm=/p/i.test(t[3]);hr=hr%12+(pm?12:0)}hr=hr%24;return hr>=4&&hr<11?"m":hr>=11&&hr<19?"a":"n"}
+ var n=String(s.n||s.id||"").toLowerCase();
+ if(/night|grave|3rd|third|nights/.test(n))return"n";if(/swing|aft|even|2nd|second|pm/.test(n))return"a";if(/day|morn|1st|first|am/.test(n))return"m";
+ return["m","a","n"][(+i||0)%3]}
+function schToneLegend(M){var sh=(M&&M.shifts)||[];if(!sh.length)return"";return'<div class="sch-tl" aria-label="Shift colours">'+sh.map(function(s,k){return'<span class="sch-tk t-'+schTone(s,k)+'"><i></i>'+dkE(schShort(s))+(schSpan(s)?' <small>'+dkE(schSpan(s))+'</small>':'')+'</span>'}).join("")+'</div>'}
 function schShort(s){return String(s.n||"").replace(/\s*shift$/i,"")}
 function schFirst(p){return p&&p.n?String(p.n).split(/\s+/)[0]:""}
 function schAsg(M){var out=[],days=schDays(M.month),off=M.off||{};(M.rigs||[]).forEach(function(r){(M.shifts||[]).forEach(function(s){var a=schMin(s.tf),b=schMin(s.tt),len=(a!=null&&b!=null)?((b-a+1440)%1440||1440):480;
@@ -300,7 +318,7 @@ function schViewHTML(M){var me=schMeCode(M),meP=schWho(M,me),v=SCHV.v,now=Date.n
   if(!who)h+='<p class="sch-empty">Pick a name or code to see their shifts.</p>';else{var L=A.filter(function(a){return a.c===who}),nx=null,on=null;L.forEach(function(a){if(a.st<=now&&a.en>now)on=a;else if(a.st>now&&!nx)nx=a});var cnt={};L.forEach(function(a){cnt[a.s.id]=(cnt[a.s.id]||0)+1});
    h+='<div class="sch-pc"><div class="sch-pch">'+schChip(M,who)+'<b>'+dkE(P?P.n:"Not in roster")+'</b><span class="sch-mut">'+dkE(SCHG[schGrp(M,who)]||"")+'</span></div>'+(on?'<p class="sch-now"><b>On duty</b> · '+dkE(schAsgL(on))+'</p>':'')+(nx?'<p class="sch-nx"><span>Next shift</span><b>'+dkE(schAsgL(nx))+'</b></p>':(!on?'<p class="sch-mut">No more shifts in '+dkE(schMonLbl(M.month))+'.</p>':''))+
     '<p class="sch-cnt">'+L.length+' shift'+(L.length===1?"":"s")+' in '+dkE(schMonLbl(M.month))+(L.length?' · '+(M.shifts||[]).filter(function(s){return cnt[s.id]}).map(function(s){return dkE(schShort(s))+" "+cnt[s.id]}).join(" · "):'')+'</p></div>';
-   h+=L.length?'<div class="sch-pl">'+L.map(function(a){var cl=a.en<=now?" past":a.D.iso===td?" today":"";if(on===a)cl+=" now";return'<div class="sch-pr'+cl+'"><span class="sch-pd"><b>'+a.D.n+'</b><i>'+SCHWL[a.D.w]+'</i></span><span class="sch-ps"><b>'+dkE(a.s.n)+'</b><i>'+dkE(schSpan(a.s))+'</i></span><span class="sch-pg">'+dkE(schRigL(a.r))+'</span></div>'}).join("")+'</div>':'<p class="sch-empty">'+dkE(P?P.n:who)+' has no shifts in '+dkE(schMonLbl(M.month))+'.</p>'}}
+   h+=L.length?schToneLegend(M)+'<div class="sch-pl">'+L.map(function(a){var cl=a.en<=now?" past":a.D.iso===td?" today":"";if(on===a)cl+=" now";return'<div class="sch-pr t-'+schTone(a.s,(M.shifts||[]).indexOf(a.s))+cl+'"><span class="sch-pd"><b>'+a.D.n+'</b><i>'+SCHWL[a.D.w]+'</i></span><span class="sch-ps"><b>'+dkE(a.s.n)+'</b><i>'+dkE(schSpan(a.s))+'</i></span><span class="sch-pg">'+dkE(schRigL(a.r))+'</span></div>'}).join("")+'</div>':'<p class="sch-empty">'+dkE(P?P.n:who)+' has no shifts in '+dkE(schMonLbl(M.month))+'.</p>'}}
  else if(v==="rig"){var rid=SCHV.rig&&(M.rigs||[]).some(function(r){return r.id===SCHV.rig})?SCHV.rig:((M.rigs||[])[0]||{}).id,R0=(M.rigs||[]).filter(function(r){return r.id===rid})[0];
   h+='<div class="sch-chips">'+(M.rigs||[]).map(function(r){return'<button type="button" data-sv="rig" data-v="'+dkE(r.id)+'" class="'+(r.id===rid?"on":"")+'">'+dkE(schRigL(r))+'</button>'}).join("")+'</div>'+(R0&&R0.note?'<p class="sch-mut sch-note">'+dkE(R0.note)+'</p>':'');
   if(R0)h+='<div class="sch-rl">'+schDays(M.month).map(function(D){if((M.off||{})[D.d])return'<div class="sch-rr off"><span class="sch-pd"><b>'+D.n+'</b><i>'+SCHWL[D.w]+'</i></span><span class="sch-mut">No schedule</span></div>';
