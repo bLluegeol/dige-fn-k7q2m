@@ -1,7 +1,8 @@
 {
- "build": "4.1.151",
+ "build": "4.1.152",
  "date": "2026-12-14",
  "fn": [
+  "4.1.152 – Fix: the rock type chips no longer flash into an ungrouped layout for a split second when you tap one; they are regrouped before the screen redraws.",
   "4.1.151 – Fix: \"ssHas is not defined\" error (index.html:7761) introduced in 4.1.148; the shift helpers now sit next to the main shift data so every screen can use them.",
   "4.1.150 – Emergency backups: limit is 20. When a 21st is saved, the oldest one is deleted first. Still saved every 2 minutes only when something changed.",
   "4.1.149 – Emergency backups: saved every 2 minutes only when something changed; everything since the current shift started is kept, and the latest 10 are always kept. Older backups are cleared only when a new shift starts.",

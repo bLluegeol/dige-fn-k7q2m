@@ -4134,7 +4134,7 @@ body:has(#s_setup.on) #stepnav,body:has(#s_setup.on) #stepnav.on{display:none!im
  </div></div><aside class="hm-mods" aria-label="Modules"><div class="hm-modh">Modules</div><button type="button" class="hm-md" data-open="dk:table"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v12c0 1.7 3.1 3 7 3s7-1.3 7-3V6M5 12c0 1.7 3.1 3 7 3s7-1.3 7-3"/></svg><span><b>Database</b><small>Every table, filter and export</small></span></button><button type="button" class="hm-md" data-open="dk:map"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2z"/><path d="M9 4v14M15 6v14"/></svg><span><b>Plan map</b><small>Collars and hole status</small></span></button><button type="button" class="hm-md" data-open="dk:sec"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17l5-6 4 3 5-8 4 5"/><path d="M3 21h18"/></svg><span><b>Section map</b><small>Lithology, assay, callouts</small></span></button><button type="button" class="hm-md" data-open="dk:d3"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z"/><path d="M12 12l8-4.5M12 12L4 7.5M12 12v9"/></svg><span><b>3D view</b><small>Topography, slice, clip</small></span></button><button type="button" class="hm-md" data-open="dk:strip"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V4M4 20h16"/><path d="M8 16l4-5 3 3 5-7"/></svg><span><b>Logs and charts</b><small>Strip logs, plots, histograms</small></span></button><button type="button" class="hm-md" data-open="dk:qa"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12l3 3 5-6"/></svg><span><b>Data checks</b><small>Gaps, overlaps, coordinates</small></span></button></aside></div>
  <div class="hm-dbot">
   <div class="hm-dlinks"><button type="button" data-open="dk:table">Attribute table</button><button type="button" data-open="dk:map">Plan map</button><button type="button" data-open="dk:strip">Strip logs</button><button type="button" data-open="dk:cross">Cross plot</button><button type="button" data-open="dk:hist">Histogram</button></div>
-  <span class="hm-dver">v4.1.151</span>
+  <span class="hm-dver">v4.1.152</span>
   <button type="button" class="hm-updb" data-upd="1">Check for updates</button>
   <button type="button" class="hm-stob" data-sto="1">Storage</button>
   <button type="button" class="hm-ppcb" data-sheet="hm-s-ppc">Pre-release build by PPC</button>
@@ -4167,7 +4167,7 @@ body:has(#s_setup.on) #stepnav,body:has(#s_setup.on) #stepnav.on{display:none!im
 </main>
 
 <footer class="hm-foot"><b>Drill core logging and data capture tool</b><br><span>Data correlation: every log, survey and photo seen as one hole</span></footer>
-<div class="hm-ver" id="hm-ver"><div class="hm-vact"><button type="button" class="hm-updb" data-upd="1">Check for updates</button><button type="button" class="hm-stob hm-inst" data-inst="1" hidden>Install app</button><button type="button" class="hm-stob" data-sto="1">Storage</button></div><div class="hm-vmeta"><span>v4.1.151</span><i aria-hidden="true">·</i><button type="button" class="hm-ppcb" data-sheet="hm-s-ppc">beta</button></div></div>
+<div class="hm-ver" id="hm-ver"><div class="hm-vact"><button type="button" class="hm-updb" data-upd="1">Check for updates</button><button type="button" class="hm-stob hm-inst" data-inst="1" hidden>Install app</button><button type="button" class="hm-stob" data-sto="1">Storage</button></div><div class="hm-vmeta"><span>v4.1.152</span><i aria-hidden="true">·</i><button type="button" class="hm-ppcb" data-sheet="hm-s-ppc">beta</button></div></div>
 
 <style>
 #hm-s-ppc{background:transparent;border:0;padding:0;max-width:none;width:auto;overflow:visible;color:#241c14;box-shadow:none;inset:0;margin:auto;max-height:none;border-radius:0}
@@ -4281,7 +4281,7 @@ html[data-dev="desktop"] .hm-d9l .hm-dc h1::after{content:"";display:block;width
  <div class="ppc-r"><span>Off duty</span><p>Kailan?</p></div>
  <div class="ppc-r"><span>Motto</span><p>Be kind.</p></div>
   <div class="ppc-r"><span>Full name</span><p>Patrick Paul Odiamar Celso</p></div>
- <div class="ppc-ft"><span>#001</span><span>Pre-release build v4.1.151</span><span>DiGe-FN</span></div>
+ <div class="ppc-ft"><span>#001</span><span>Pre-release build v4.1.152</span><span>DiGe-FN</span></div>
  <div class="ppc-hint">Tap to flip back</div>
 </div></div>
 </div></div>
@@ -7927,7 +7927,7 @@ function pkOrdTxt(n){return["1st","2nd","3rd"][n-1]||"1st"}
  runs.forEach(function(r){sp(r.IN.from,r.IN.to)});Object.keys(gt.rows).forEach(function(t){gt.rows[t].forEach(function(r){if(r.from!==undefined)sp(r.from,r.to);else sp(r.depth,r.depth)})});
  if(hi2<0){pkStop(ALL?"Nothing logged yet":"Nothing in this shift",ALL?("No runs or geotechnical rows are saved for "+hole+" yet."):("No runs for "+hole+" match the date "+day+" and shift "+n+" set in Setup \u203a Log Details. Check the date and shift there, or use <b>Save shift packet (all interval)</b> instead."));return null}
  /*PKALLDATA: a packet carries every Desktop Studio browser table for the hole (runs incl. Leapfrog codes, hole details and survey, geotech, rod tally, assay, rig activities, rig lookups).*/var tl=TALLY.filter(function(x){return hk(x.hole)===k});delete hi.rem;
- return window.dgPkM({app:"DiGe-FN",kind:"shift-packet",schema:1,scope:IMP?"allimp":ALL?"all":"shift",ver:(window.DG_BUILD||"4.1.151"),exported:new Date().toISOString(),date:day,shift:n,logger:lg,hole:hole,from:lo,to:hi2,hi:hi,runs:runs,tally:tl,geotech:gt,rigact:raForHole(k),riglk:raLkCopy(),assay:pkAssay(k),asel:pkAsel(),lfrules:LFR})}
+ return window.dgPkM({app:"DiGe-FN",kind:"shift-packet",schema:1,scope:IMP?"allimp":ALL?"all":"shift",ver:(window.DG_BUILD||"4.1.152"),exported:new Date().toISOString(),date:day,shift:n,logger:lg,hole:hole,from:lo,to:hi2,hi:hi,runs:runs,tally:tl,geotech:gt,rigact:raForHole(k),riglk:raLkCopy(),assay:pkAssay(k),asel:pkAsel(),lfrules:LFR})}
 function pkAssay(k){try{return ASSAY.filter(function(x){return hk(x.hole)===k}).map(function(x){return JSON.parse(JSON.stringify(x))})}catch(e){return[]}}
 function pkAsel(){try{return JSON.parse(JSON.stringify(ASEL||[]))}catch(e){return[]}}
 /*ESCHK*/
@@ -15207,7 +15207,7 @@ window.geotReset=function(){if(box){var f=box.querySelector("iframe");if(f)f.src
 var md=document.getElementById("mode");if(md)md.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest("button");if(!b)return;if(b.id==="m_geot")window.geotSet(true);else if(b.id==="m_field")window.geotSet(false)},true);
 var hm=document.getElementById("home");if(hm)hm.addEventListener("click",function(e){var x=e.target.closest&&e.target.closest("[data-open]");if(x)window.geotSet(x.getAttribute("data-open")==="geot")},true);
 
-/*DBSYNC0*/window.addEventListener("load",function(){setTimeout(function(){try{dgDbSync()}catch(e){}},1500)});/*UPDCHK*/(function(){var BUILD="4.1.151";window.DG_BUILD=BUILD;
+/*DBSYNC0*/window.addEventListener("load",function(){setTimeout(function(){try{dgDbSync()}catch(e){}},1500)});/*UPDCHK*/(function(){var BUILD="4.1.152";window.DG_BUILD=BUILD;
 var LSG=function(k){try{return localStorage.getItem(k)}catch(e){return null}},LSS=function(k,v){try{localStorage.setItem(k,v)}catch(e){}};
 function say(m){var b=document.querySelectorAll(".hm-updb");for(var i=0;i<b.length;i++){b[i].textContent=m}}
 function rst(){setTimeout(function(){var b=document.querySelectorAll(".hm-updb");for(var i=0;i<b.length;i++){b[i].textContent="Check for updates";b[i].disabled=false}},3000)}
@@ -18210,7 +18210,7 @@ document.addEventListener("wheel",function(e){if(e.ctrlKey&&!inMap(e.target))e.p
  function vis(box){var hs=box.querySelectorAll(":scope>.rkg-h"),res=[],i;/*PERF: read everything first, then write, so the browser lays out once*/for(i=0;i<hs.length;i++){var h=hs[i],n=0,e=h.nextElementSibling;while(e&&!e.classList.contains("rkg-h")){if(e.getAttribute("data-k")==="rt"&&e.offsetParent!==null)n++;e=e.nextElementSibling}res.push(n>0)}
    for(i=0;i<hs.length;i++){if(hs[i].hidden===res[i])hs[i].hidden=!res[i]}}
  var t=null;function run(){t=null;if(busy)return;var lw=document.getElementById("logwrap");if(!lw)return;var cs=lw.querySelectorAll(".chips");for(var i=0;i<cs.length;i++)if(cs[i].querySelector(':scope>[data-k="rt"]'))fix(cs[i])}
- /*PERF: group the chips once per burst of changes, not on every single change*/function sched(){if(busy||t)return;t=setTimeout(run,100)}
+ /*PERF: group the chips once per burst of changes, not on every single change*/function sched(){if(busy||t)return;/*NOFLASH: regroup before the next paint (was a 100 ms wait, which let the ungrouped chips show for a moment)*/t=requestAnimationFrame(function(){run()})}
  function start(){var lw=document.getElementById("logwrap");if(!lw){setTimeout(start,400);return}
   new MutationObserver(sched).observe(lw,{childList:true,subtree:true,attributes:true,attributeFilter:["hidden","style","class"]});run()}
  start()})();
