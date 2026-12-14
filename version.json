@@ -1,7 +1,9 @@
 {
- "build": "4.1.152",
- "date": "2026-12-14",
+ "build": "4.1.154",
+ "date": "2026-12-15",
  "fn": [
+  "4.1.154 – Fix: importing a packet no longer removes rows, or leaves out rows marked as deleted, without asking. You now choose to bring them back or keep them.",
+  "4.1.153 – Fix: after switching holes, Log run stayed locked while the shield was hidden. The shield now follows the same rule as Log run and lets you confirm the hole in one tap. A Geo Logger saved as a full name now matches the same logger saved as initials.",
   "4.1.152 – Fix: the rock type chips no longer flash into an ungrouped layout for a split second when you tap one; they are regrouped before the screen redraws.",
   "4.1.151 – Fix: \"ssHas is not defined\" error (index.html:7761) introduced in 4.1.148; the shift helpers now sit next to the main shift data so every screen can use them.",
   "4.1.150 – Emergency backups: limit is 20. When a 21st is saved, the oldest one is deleted first. Still saved every 2 minutes only when something changed.",
