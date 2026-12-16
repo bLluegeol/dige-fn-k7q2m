@@ -1,7 +1,9 @@
 {
- "build": "4.1.234",
+ "build": "4.1.236",
  "date": "2026-12-16",
  "fn": [
+  "Home (phone): the Geotechnical Log button now has the same colour as Geological Log, and the schedule card sits right above Toolkits. Schedule: Today (and the 'today' label) now means the current duty day, which changes at 7 AM, so at 3 AM on Dec 16 Today shows Dec 15 with the 11 PM-7 AM shift. Schedule (Person and Rig views, Geologist and Core Checkers): days that are already over are folded into an 'Earlier days' bar, closed by default; tap it to open",
+  "Graphic log: the legend (Lithology, Structures, RMR) always fits on the page, however many symbols there are, because the plot area shrinks to make room. Pinch with two fingers on the graphic log (Visual, A4 page view) to zoom only the log from 100% to 400%; the rest of the screen does not zoom, and the log scrolls inside its own frame while zoomed",
   "New installed app icon: the same logo as the homepage (the smiling field notebook character with pickaxe and sparkle) on the homepage background colour. If your phone still shows the old icon, remove the installed app and install it again",
   "Geotechnical RQD tab: the Last run card is about one third thinner, and the logged-runs table headers (From-To, Run, Recovery, RQD) now line up with their values",
   "Geotechnical log tabs are now in this order: RQD, Defects, Weathering, Strength, Alteration, Fracture, Lithology, Water, Testing. Display only: swipe, step counter and tap order follow it, saved logs, the shift packet, the Visual and Excel are unchanged",
