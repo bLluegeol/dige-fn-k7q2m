@@ -1,7 +1,8 @@
 {
- "build": "4.1.246",
+ "build": "4.1.247",
  "date": "2026-12-16",
  "fn": [
+  "Schedule screen restyled to the new reference design: heading with divider, segmented Overview / Geologist / Core Checkers tabs, compact date and time bar, Duty Day card with accent bar and big on-duty count, tappable double-booking banner, team cards with staff rows and expandable Up next / Earlier today rows. Rest days (RD, RD2, R/D, Rest) are never counted as double-bookings. Navigation bars are unchanged.",
   "Schedule Overview redesigned with a clear hierarchy. Top: the duty day, big count of people on duty now. Then one card per team (Geologist, Core Checkers) showing only the shift on duty now, grouped by shift and then rig, with your own shift marked. Earlier shifts, Up next and Rest day are tucked into collapsible rows, closed by default (open state is remembered). Other days list that day's shifts only. Double-bookings show only when there is one.",
   "Report Update typing: less lag. Typing no longer takes a full copy of all your data for Undo after each pause (one copy is taken when you leave the box), and the report text is saved half a second after you stop typing, and straight away when you leave the box or switch apps. Keyboard gap: if the empty keyboard space stays after you close the keyboard, the screen now corrects itself within a second.",
   "Geotechnical keypad: the Save run button is one fifth thinner (52 to 42 px), and the right function column (minus, Hide, Delete, Next) is one third narrower, so the number keys are wider (84 to 93 px on a 360 px phone).",
