@@ -1,7 +1,9 @@
 {
- "build": "4.1.367",
+ "build": "4.1.369",
  "date": "2026-12-18",
  "fn": [
+  "Log bar menu now has a Paste button. Paste a log comment and it picks the matching tiles, and puts words it cannot match into the note.",
+  "Section: legend under the scale bar; hole chooser scrolls and lists every setup hole (no-coordinate ones tagged); 3D: Save area / Saved areas (open, export, import .dige3d)",
   "Rock strength R0-R5 UCS ranges now follow the company table (R0 0.7-1.5 ... R5 >80 MPa)",
   "Info cards with the company reference wording (Definition rows) and diagrams for weathering, alteration, strength, roughness, shape, defect type and infill",
   "Alteration and Mineralization: 'Where does it occur?' now has 41 options in 5 groups (spread, veins and fractures, open space and matrix, replacing or coating, layers and contacts) covering igneous, volcanic, sedimentary, carbonate, metamorphic and structural settings. Earlier choices are unchanged",
