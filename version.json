@@ -1,7 +1,8 @@
 {
- "build": "4.1.369",
+ "build": "4.1.370",
  "date": "2026-12-18",
  "fn": [
+  "Mono palette: the brownish warning colours are now black (white in dark mode).",
   "Log bar menu now has a Paste button. Paste a log comment and it picks the matching tiles, and puts words it cannot match into the note.",
   "Section: legend under the scale bar; hole chooser scrolls and lists every setup hole (no-coordinate ones tagged); 3D: Save area / Saved areas (open, export, import .dige3d)",
   "Rock strength R0-R5 UCS ranges now follow the company table (R0 0.7-1.5 ... R5 >80 MPa)",
