@@ -1,7 +1,14 @@
 {
- "build": "4.1.360",
+ "build": "4.1.367",
  "date": "2026-12-18",
  "fn": [
+  "Rock strength R0-R5 UCS ranges now follow the company table (R0 0.7-1.5 ... R5 >80 MPa)",
+  "Info cards with the company reference wording (Definition rows) and diagrams for weathering, alteration, strength, roughness, shape, defect type and infill",
+  "Alteration and Mineralization: 'Where does it occur?' now has 41 options in 5 groups (spread, veins and fractures, open space and matrix, replacing or coating, layers and contacts) covering igneous, volcanic, sedimentary, carbonate, metamorphic and structural settings. Earlier choices are unchanged",
+  "Calcite (CA) and carbonate (CB) now count as Hard infill by default, so CSV upload fills their consistency as H. A Softness list saved earlier is switched for CA and CB once; change them in Lists if you want otherwise",
+  "CSV and photo upload of Defects: a blank Infill consistency is now filled from the infill type using the Softness list (KL = NI, soft types = S, hard types = H). Values already in the file are kept, and nothing is guessed when the infill is blank or unknown",
+  "Spatial Section: holes with no coordinates now appear in the hole chooser (tagged no coordinates) and draw alone in the Section. Plan and 3D are unchanged",
+  "Survey Visual: edit or delete logged survey data. Edit button on each Cards item and on each Tries row opens a sheet to retype depth, Azi and Dip, delete a try, add a try, or delete the depth. Tries view numbers now show 2 decimals",
   "Log bar: the depth gap warning no longer pushes the To box off screen; it now sits on its own line below From and To",
   "Spatial section: new shortcut button on the map rail to snap or unsnap the surface to the collar",
   "Spatial section: choosing holes no longer blanks the view, depth number controls moved to the Display dropdown, RL and depth bubbles removed",
