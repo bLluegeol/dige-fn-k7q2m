@@ -1,5 +1,5 @@
 {
- "build": "4.1.472",
+ "build": "4.1.473",
  "date": "2026-12-26",
  "fn": [
   "FN: Setup main screen redesigned. The hole card shows status, rig, logged depth, EOH and progress with a Continue logging button. The sections are in two groups and show what is already filled in.",
@@ -326,6 +326,12 @@
   "All phones and Desktop Studio should update together, and keep the phone on automatic date and time."
  ],
  "ds": [
+  "Team schedule: full screen for the calendar. Click Full screen or press F, Esc to leave. The whole month fits without scrolling sideways.",
+  "Schedule problems are now one line with a count for each kind. Click a kind to see only that one in the calendar.",
+  "Each kind has its own colour and mark: double booked is red (2×), on leave is purple (L), no rest is orange (R), half day is blue (½). A slot with two problems shows both.",
+  "The long list is grouped by person, with days in a row joined together. Click a line to open that slot, or Find reliever for one person.",
+  "A code that stands for any reliever, such as Explo Reliever, is no longer counted as one person booked twice. You can change this per code in the list.",
+  "The editing tools are shorter and the calendar sits higher while editing.",
   "Setup page on the phone, new design: clear input boxes, hole details grouped into Collar, Drilling plan and Rig, and a mark on each section that shows what is complete or missing.",
   "Recent holes and New hole are one tap away when no hole is chosen.",
   "Log Details follows the order of work: logger, date and shift, depths, then report wording.",
