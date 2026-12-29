@@ -1,5 +1,5 @@
 {
- "build": "4.1.454",
+ "build": "4.1.458",
  "date": "2026-12-26",
  "fn": [
   "FN: Setup main screen redesigned. The hole card shows status, rig, logged depth, EOH and progress with a Continue logging button. The sections are in two groups and show what is already filled in.",
@@ -326,6 +326,24 @@
   "All phones and Desktop Studio should update together, and keep the phone on automatic date and time."
  ],
  "ds": [
+  "New rows take what is filtered: the date, hole, rig, shift, status, activity and other single values. DateUpdated stays today.",
+  "A day in Rig Activities is complete at 6 AM: Enter no longer adds an extra row with the wrong date.",
+  "Attribute tables: the Row menu now has Add row above and Add row below.",
+  "Attribute tables: typing, Enter and the arrow keys are now about as quick as in Excel, also with thousands of rows.",
+  "Enter on the last row on the screen always shows the next row.",
+  "After a time that passes midnight, Enter goes to the empty To box below the 1:00 AM row.",
+  "Drag the small square at the corner of a cell to copy it down, up, left or right.",
+  "Press a row number to select the whole row; hold and drag to select many.",
+  "Rows typed under a filter stay while you type and leave when you change the date, hole or filter.",
+  "The row after the night shift (6:00 AM) takes the next day's date.",
+  "The filter box stays open and its rows stay in place while you switch values on and off.",
+  "Changing the activity sets the status.",
+  "Left and right arrows stay inside the text while you edit a cell.",
+  "The row count is at the bottom left and shows only the rows in view.",
+  "Attribute table: hold and drag past an edge and the table follows the mouse, up, down, left and right, like Excel. It scrolls faster the further the mouse goes and the longer you hold.",
+  "The same works when you drag over the row numbers, and the mouse wheel works while you hold.",
+  "Shift and the arrow keys now keep the end of the selection in view.",
+  "Scrolling long tables is lighter, and Average, Count and Sum follow the selection without slowing it.",
   "Replace all: a table heading that was typed over in Excel is recognised, so Rig Activities is read in full. The window names the cell to correct.",
   "A sheet that cannot be read is never passed over: the window says NOT IMPORTED and why.",
   "Replace all can also delete the holes that are not in the workbook, with their logs and assays. Tick it if you want it. Undo the import brings them back.",
