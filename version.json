@@ -1,5 +1,5 @@
 {
- "build": "4.1.452",
+ "build": "4.1.454",
  "date": "2026-12-26",
  "fn": [
   "FN: Setup main screen redesigned. The hole card shows status, rig, logged depth, EOH and progress with a Continue logging button. The sections are in two groups and show what is already filled in.",
@@ -326,6 +326,14 @@
   "All phones and Desktop Studio should update together, and keep the phone on automatic date and time."
  ],
  "ds": [
+  "Replace all: a table heading that was typed over in Excel is recognised, so Rig Activities is read in full. The window names the cell to correct.",
+  "A sheet that cannot be read is never passed over: the window says NOT IMPORTED and why.",
+  "Replace all can also delete the holes that are not in the workbook, with their logs and assays. Tick it if you want it. Undo the import brings them back.",
+  "A hole with a typing slip in its coordinates keeps the collar it had until the workbook is corrected.",
+  "Workbook import reads every Rig Activities and Run Recovery row, also when they sit in more than one sheet or one cell has a bad character. Before, these rows could be left out without a message.",
+  "After a workbook import every hole and date is shown again, and a new window shows, hole by hole, the rows in the workbook and in the app.",
+  "An empty table now says what hides its rows. One button, Show all rows, brings them back.",
+  "The shift packet import window is redesigned: totals, one row per hole, things to check, and details folded away.",
   "Twelve view designs in Desktop Studio. Open Spatial, then 3D view or Cross-section, and press Designs.",
   "3D view: Cut block, Paper pit, Rock fence, Levels pulled apart, One colour, Ore glow. Quick while turning, then sharpens when still.",
   "Cross-section: Field notebook, Grade shape, Side-by-side logs, Depth story, Sure and unsure, Three linked windows.",
