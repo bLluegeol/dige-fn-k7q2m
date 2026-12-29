@@ -1,5 +1,5 @@
 {
- "build": "4.1.465",
+ "build": "4.1.466",
  "date": "2026-12-26",
  "fn": [
   "FN: Setup main screen redesigned. The hole card shows status, rig, logged depth, EOH and progress with a Continue logging button. The sections are in two groups and show what is already filled in.",
@@ -326,6 +326,11 @@
   "All phones and Desktop Studio should update together, and keep the phone on automatic date and time."
  ],
  "ds": [
+  "Report, daily accomplishment: each rig is Active or Not active, stays in the list, and can have a remark.",
+  "Remarks are kept from day to day while a rig is not drilling, and earlier remarks can be picked from a list.",
+  "Type the To depth or only the metres drilled. The next day starts from the last To.",
+  "Paste update fills every rig's metres and remarks from a message copied from the chat.",
+  "Format: symbols, separators, wording of each line, and three ready styles.",
   "Importing a packet now fills empty ground anywhere in the hole, on the phone and in Desktop Studio. Rows higher up than the last logged depth, or deleted earlier, are no longer left out.",
   "Assay database arranged again: tabs with icons, one filter line for every tab, and it opens on the holes of this project.",
   "New Grade viewer: samples by depth with grade bars, intercepts and a strip of the whole hole, or all holes side by side.",

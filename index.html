@@ -4936,7 +4936,7 @@ return{DEF:DEF,KS:KS,DP:DP,X:X,STD:STD,RULES:RULES,RF:RF,ENE:ENE,rule:rule,setRu
  </div></div><aside class="hm-mods" aria-label="Modules"><div class="hm-modh">Modules</div><button type="button" class="hm-md" data-open="dk:table"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v12c0 1.7 3.1 3 7 3s7-1.3 7-3V6M5 12c0 1.7 3.1 3 7 3s7-1.3 7-3"/></svg><span><b>Database</b><small>Every table, filter and export</small></span></button><button type="button" class="hm-md" data-open="dk:map"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2z"/><path d="M9 4v14M15 6v14"/></svg><span><b>Plan map</b><small>Collars and hole status</small></span></button><button type="button" class="hm-md" data-open="dk:sec"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17l5-6 4 3 5-8 4 5"/><path d="M3 21h18"/></svg><span><b>Section map</b><small>Lithology, assay, callouts</small></span></button><button type="button" class="hm-md" data-open="dk:d3"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z"/><path d="M12 12l8-4.5M12 12L4 7.5M12 12v9"/></svg><span><b>3D view</b><small>Topography, slice, clip</small></span></button><button type="button" class="hm-md" data-open="dk:strip"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V4M4 20h16"/><path d="M8 16l4-5 3 3 5-7"/></svg><span><b>Logs and charts</b><small>Strip logs, plots, histograms</small></span></button><button type="button" class="hm-md" data-open="dk:qa"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12l3 3 5-6"/></svg><span><b>Data checks</b><small>Gaps, overlaps, coordinates</small></span></button></aside></div>
  <div class="hm-dbot">
   <div class="hm-dlinks"><button type="button" data-open="dk:table">Attribute table</button><button type="button" data-open="dk:map">Plan map</button><button type="button" data-open="dk:strip">Strip logs</button><button type="button" data-open="dk:cross">Cross plot</button><button type="button" data-open="dk:hist">Histogram</button></div>
-  <span class="hm-dver">v4.1.465</span>
+  <span class="hm-dver">v4.1.466</span>
   <button type="button" class="hm-updb" data-upd="1">Check for updates</button>
   <button type="button" class="hm-stob" data-sto="1">Storage</button>
   <button type="button" class="hm-ppcb" data-sheet="hm-s-ppc">Pre-release build by PPC</button>
@@ -4969,7 +4969,7 @@ return{DEF:DEF,KS:KS,DP:DP,X:X,STD:STD,RULES:RULES,RF:RF,ENE:ENE,rule:rule,setRu
 </main>
 
 <footer class="hm-foot"><b>Drill core logging and data capture tool</b><br><span>Data correlation: every log, survey and photo seen as one hole</span></footer>
-<div class="hm-ver" id="hm-ver"><div class="hm-vact"><button type="button" class="hm-updb" data-upd="1">Check for updates</button><button type="button" class="hm-stob hm-inst" data-inst="1" hidden>Install app</button><button type="button" class="hm-stob" data-sto="1">Storage</button></div><div class="hm-vmeta"><span>v4.1.465</span><i aria-hidden="true">·</i><button type="button" class="hm-ppcb" data-sheet="hm-s-ppc">beta</button></div></div>
+<div class="hm-ver" id="hm-ver"><div class="hm-vact"><button type="button" class="hm-updb" data-upd="1">Check for updates</button><button type="button" class="hm-stob hm-inst" data-inst="1" hidden>Install app</button><button type="button" class="hm-stob" data-sto="1">Storage</button></div><div class="hm-vmeta"><span>v4.1.466</span><i aria-hidden="true">·</i><button type="button" class="hm-ppcb" data-sheet="hm-s-ppc">beta</button></div></div>
 
 <style>
 #hm-s-ppc{background:transparent;border:0;padding:0;max-width:none;width:auto;overflow:visible;color:#241c14;box-shadow:none;inset:0;margin:auto;max-height:none;border-radius:0}
@@ -5083,7 +5083,7 @@ html[data-dev="desktop"] .hm-d9l .hm-dc h1::after{content:"";display:block;width
  <div class="ppc-r"><span>Off duty</span><p>Kailan?</p></div>
  <div class="ppc-r"><span>Motto</span><p>Be kind.</p></div>
   <div class="ppc-r"><span>Full name</span><p>Patrick Paul Odiamar Celso</p></div>
- <div class="ppc-ft"><span>#001</span><span>Pre-release build v4.1.465</span><span>DiGe-FN</span></div>
+ <div class="ppc-ft"><span>#001</span><span>Pre-release build v4.1.466</span><span>DiGe-FN</span></div>
  <div class="ppc-hint">Tap to flip back</div>
 </div></div>
 </div></div>
@@ -10754,7 +10754,7 @@ function pkOrdTxt(n){return["1st","2nd","3rd"][n-1]||"1st"}
  runs.forEach(function(r){sp(r.IN.from,r.IN.to)});Object.keys(gt.rows).forEach(function(t){gt.rows[t].forEach(function(r){if(r.from!==undefined)sp(r.from,r.to);else sp(r.depth,r.depth)})});
  if(hi2<0){pkStop(ALL?"Nothing logged yet":"Nothing in this shift",ALL?("No runs or geotechnical rows are saved for "+hole+" yet."):("No runs for "+hole+" match the date "+day+" and shift "+n+" set in Setup \u203a Log Details. Check the date and shift there, or use <b>Save shift packet (all interval)</b> instead."));return null}
  /*PKALLDATA: a packet carries every Desktop Studio browser table for the hole (runs incl. Leapfrog codes, hole details and survey, geotech, rod tally, assay, rig activities, rig lookups).*/var tl=TALLY.filter(function(x){return hk(x.hole)===k});delete hi.rem;
- return window.dgPkM({app:"DiGe-FN",kind:"shift-packet",schema:1,scope:IMP?"allimp":ALL?"all":"shift",ver:(window.DG_BUILD||"4.1.465"),exported:new Date().toISOString(),date:day,shift:n,logger:lg,hole:hole,from:lo,to:hi2,hi:hi,runs:runs,tally:tl,geotech:gt,rigact:raForHole(k),riglk:raLkCopy(),assay:pkAssay(k),asel:pkAsel(),lfrules:LFR,aydb:window.__ayPk?window.__ayPk(k):undefined,kbn:window.__kbPk?window.__kbPk():undefined,secs:window.__scPk?window.__scPk():undefined})}
+ return window.dgPkM({app:"DiGe-FN",kind:"shift-packet",schema:1,scope:IMP?"allimp":ALL?"all":"shift",ver:(window.DG_BUILD||"4.1.466"),exported:new Date().toISOString(),date:day,shift:n,logger:lg,hole:hole,from:lo,to:hi2,hi:hi,runs:runs,tally:tl,geotech:gt,rigact:raForHole(k),riglk:raLkCopy(),assay:pkAssay(k),asel:pkAsel(),lfrules:LFR,aydb:window.__ayPk?window.__ayPk(k):undefined,kbn:window.__kbPk?window.__kbPk():undefined,secs:window.__scPk?window.__scPk():undefined})}
 function pkAssay(k){try{return asFor(k).map(function(x){return JSON.parse(JSON.stringify(x))})}catch(e){return[]}}
 function pkAsel(){try{return JSON.parse(JSON.stringify(ASEL||[]))}catch(e){return[]}}
 /*ESCHK*/
@@ -10984,7 +10984,7 @@ function dkImpAsk(){var go=function(){var i=document.getElementById("dk-fpk");if
  var rows="";try{rows=((DK.data&&DK.data.holes)||[]).map(function(h){var c=Math.max(pkAftCut(h._h)||0,pkGtCut(h._h)||0);return c>0?'<tr><td style="padding:1px 14px 1px 0">'+dkE(h.hole)+'</td><td style="text-align:right">'+dkFmt(c)+' m</td></tr>':""}).join("")}catch(e){}
  var lb='display:flex;gap:8px;align-items:center;margin:9px 0;cursor:pointer';
  var d=window.dgm({title:"Import packets",sub:"Choose what to bring in from the file.",html:'<label style="'+lb+'"><input type="radio" name="pkm" value="new" checked> <span><b>Only new depths</b>: data after the last depth already saved here, so nothing overlaps or repeats</span></label><label style="'+lb+'"><input type="radio" name="pkm" value="at"> <span>Only data from this depth down: <input type="number" step="any" min="0" class="dgi" data-pkd style="width:90px"> m</span></label><label style="'+lb+'"><input type="radio" name="pkm" value="all"> <span>Everything in the file</span></label>'+(rows?'<div style="margin-top:10px;font-size:12px;opacity:.85"><b>Last depth saved here, per hole</b><table style="margin-top:4px">'+rows+'</table></div>':""),btns:[{t:"Cancel"},{t:"Choose file",p:1,keep:1,fn:function(){var m=(d.querySelector("input[name=pkm]:checked")||{}).value||"all";window.PKAFTD=null;if(m==="new")window.PKAFT=Date.now();else if(m==="at"){var v=parseFloat((d.querySelector("[data-pkd]")||{}).value);if(isNaN(v)||v<0){dkMsg("Type the depth in metres to import from.",1);return}window.PKAFT=Date.now();window.PKAFTD=v}d.close();d.remove();go()}}]})}
-/*PKASK 4.1.465: an import never removes or silently leaves out a row because of a delete marker: it asks first*/
+/*PKASK 4.1.466: an import never removes or silently leaves out a row because of a delete marker: it asks first*/
 var PKHELD=[],PKDELQ=[];
 function pkAsk(){var H=PKHELD,D=PKDELQ;PKHELD=[];PKDELQ=[];if(!H.length&&!D.length)return;
  var NM={runs:"geological log",tally:"rod tally",assay:"assay",ra:"rig activity",gl:"geotechnical"};
@@ -16865,7 +16865,7 @@ function schOpen(view){SCHOV=view==="ov"?1:0;var d=schEl();try{ccSchClose()}catc
 function schClose(){var d=document.getElementById("sch");if(!d||d.hidden)return;d.hidden=true;document.body.classList.remove("dvon","schon");var b=document.getElementById("m_sch");if(b)b.setAttribute("aria-selected","false");SCHMSG=null}
 window.schOpen=schOpen;window.schClose=schClose;window.schImportObj=schImportObj;
 /* ---- Home screen: my next shift ---- */
-/*SCHCARD 4.1.465: Home schedule card = colour header band. Colour comes from the shift start time (day 4 AM-noon amber, evening noon-7 PM orange-red, night indigo). Display only, reads the same schedule data as before.*/
+/*SCHCARD 4.1.466: Home schedule card = colour header band. Colour comes from the shift start time (day 4 AM-noon amber, evening noon-7 PM orange-red, night indigo). Display only, reads the same schedule data as before.*/
 function schTone(s){var m=schMin(s.tf),h=m==null?9:Math.floor(m/60);return h>=4&&h<12?[1,"DAY"]:h>=12&&h<19?[2,"EVENING"]:[3,"NIGHT"]}
 function schDur(ms){var m=Math.max(0,Math.round(ms/6e4)),h=Math.floor(m/60);return h?h+"h"+(m%60?" "+(m%60)+"m":""):(m%60)+"m"}
 function schT(t){return sch12(t).replace(/^(\d+) /,"$1:00 ")}
@@ -17179,18 +17179,18 @@ function daAuto(day){var C=daCfg(),D=DK.data,prev=daPrev(day),rigs={},order=[];
  var upto=function(r,d){var s=daSh(r);return r.date<d||(r.date===d&&s!==3)},ph={};
  (D.runs||[]).forEach(function(r){var k=hr[r._h];if(!k||!r.date||r.to==null||isNaN(r.to))return;var q=ph[r._h]||(ph[r._h]={k:k,to:null,from:null,mn:null,sh:{}});
   if(upto(r,day)){if(q.to==null||r.to>q.to)q.to=r.to}if(upto(r,prev)){if(q.from==null||r.to>q.from)q.from=r.to}if(daIn(r,day,prev)){q.sh[daSh(r)||1]=1;if(q.mn==null||r.from<q.mn)q.mn=r.from}});
- Object.keys(ph).forEach(function(h){var q=ph[h];if(!Object.keys(q.sh).length||q.to==null)return;var f=q.from!=null?q.from:(q.mn!=null?q.mn:0),adv=Math.max(0,q.to-f),o=rigs[q.k];o.m+=adv;Object.keys(q.sh).forEach(function(s){o.parts[s]=1});if(o.af==null||f<o.af)o.af=f;if(o.at==null||q.to>o.at)o.at=q.to});
+ Object.keys(ph).forEach(function(h){var q=ph[h];if(!Object.keys(q.sh).length||q.to==null)return;var f=q.from!=null?q.from:(q.mn!=null?q.mn:0),adv=Math.max(0,q.to-f),o=rigs[q.k];o.m+=adv;var h9=o.holes.filter(function(x){return x._h===h})[0];if(h9)o.hn=h9.hole;Object.keys(q.sh).forEach(function(s){o.parts[s]=1});if(o.af==null||f<o.af)o.af=f;if(o.at==null||q.to>o.at)o.at=q.to});
  return{C:C,prev:prev,rigs:rigs,order:order}}
 function daNum(v){var x=parseFloat(String(v==null?"":v).replace(",","."));return isNaN(x)?null:x}
 function daCalc(day){var A=daAuto(day),C=A.C,rigs=A.rigs,prev=A.prev,man=(C.man||{})[day]||{},pman=(C.man||{})[prev]||{},PA=null;
  var ord=(C.ord||[]).filter(function(k){return rigs[k]}).concat(A.order.filter(function(k){return(C.ord||[]).indexOf(k)<0}));
  var all=ord.map(function(k){var o=rigs[k],c=C.rigs[k]||{},mm=man[k]||{},mf=daNum(mm.f),mt=daNum(mm.t),f=null,t=null,src="auto",m=o.m,pt=daNum((pman[k]||{}).t),af=o.af,pv=0;/*DAPREV: From = the To typed for the previous day*/
-  if(mf!=null||mt!=null){var pf=null;if(mf==null){var pm=pman[k]||{};pf=daNum(pm.t);if(pf==null){if(!PA)PA=daAuto(prev);var po=PA.rigs[k];if(po&&po.at!=null)pf=po.at}}
+  if(mt==null&&daNum(mm.m)!=null){src="manual";m=daNum(mm.m);f=mf}else if(mf!=null||mt!=null){var pf=null;if(mf==null){var pm=pman[k]||{};pf=daNum(pm.t);if(pf==null){if(!PA)PA=daAuto(prev);var po=PA.rigs[k];if(po&&po.at!=null)pf=po.at}if(pf==null)pf=daLastTo(C,k,day)}
    f=mf!=null?mf:(pt!=null?pt:(o.af!=null?o.af:pf));t=mt!=null?mt:o.at;src="manual";m=(f!=null&&t!=null)?Math.max(0,t-f):0}
   else if(pt!=null){af=pt;pv=1;f=pt;t=o.at;m=t!=null?Math.max(0,t-f):0}
-  return{k:k,name:c.n||o.def,def:o.def,con:c.c!=null&&c.c!==""?c.c:o.con,on:c.off?false:true,del:!!c.del,custom:!!o.custom,m:m,src:src,mf:mm.f||"",mt:mm.t||"",f:f,t:t,af:af,pv:pv,at:o.at,holes:o.holes.map(function(h){return h.hole}),parts:o.parts}});
+  return{k:k,name:c.n||o.def,def:o.def,con:c.c!=null&&c.c!==""?c.c:o.con,on:c.off?false:true,del:!!c.del,custom:!!o.custom,m:m,src:src,mf:mm.f||"",mt:mm.t||"",f:f,t:t,af:af,pv:pv,at:o.at,holes:o.holes.map(function(h){return h.hole}),parts:o.parts}});all.forEach(function(o){var z=((C.st||{})[day]||{})[o.k];o.act=z?z==="a":o.m>0;o.hn=(rigs[o.k]||{}).hn;var q=daRem(C,o.k,day,o.act);o.rem=q.t;o.remD=q.d;o.base=daNum(o.mf);if(o.base==null)o.base=daNum((pman[o.k]||{}).t);if(o.base==null)o.base=o.af;if(o.base==null)o.base=daLastTo(C,o.k,day);o.warn=o.src==="manual"&&daNum(o.mt)!=null&&o.f!=null&&o.t<o.f-.001});
  var list=all.filter(function(o){return!o.del}),gone=all.filter(function(o){return o.del});
- var use=list.filter(function(o){return o.on}),per=+C.per>0?+C.per:20,plan=per*use.length,act=use.reduce(function(s,o){return s+o.m},0);
+ var use=list.filter(function(o){return o.on}),per=+C.per>0?+C.per:20,plan=per*(daFmt(C).pl==="act"?use.filter(function(o){return o.act}).length:use.length),act=use.reduce(function(s,o){return s+o.m},0);
  return{C:C,day:day,prev:prev,list:list,gone:gone,use:use,per:per,plan:plan,act:act,pct:plan>0?act/plan*100:0}}
 /*DAPASTE: paste a whole Report Update into a rig's From or To and keep only the current depth (Total Advance)*/
 function daPasteVal(txt,row){var T=String(txt||"");if(!/[A-Za-z]/.test(T)||!/\d/.test(T))return null;
@@ -17212,35 +17212,107 @@ if(!window.__daPaste){window.__daPaste=1;document.addEventListener("paste",funct
   var txt=(e.clipboardData&&e.clipboardData.getData("text"))||"";var r=daPasteVal(txt,row);if(r===null)return;e.preventDefault();e.stopPropagation();
   if(r.v==null){try{msg("No depth found in that text. Paste a Report Update with Total Advance, or type the number.",1)}catch(x){}return}
   t.value=daM(r.v);t.dispatchEvent(new Event("change",{bubbles:true}));try{msg("Pasted update read as "+r.why+": "+daM(r.v)+" m",0)}catch(x){}},true)}
-function daText(R){var L=[R.C.title+" as of "+daFmtD(R.day)+", 11pm-11pm,","","Planned Drilling Meters: "+daM(R.plan)+"m","Actual Drilled Meters: "+daM(R.act)+"m","Overall Daily Rig Performance: "+daPct(R.pct),"Rig Status: "+R.use.length+" active drilling rig","Rig/Contractor Advance:",""];
- R.use.forEach(function(o){L.push("• "+o.name+(o.con?" ("+o.con+")":"")+" - "+daM(o.m)+"m")});return L.join("\n")}
+/*DA466: the daily accomplishment, with a status and a remark for each rig, a format the user sets, and one-line input. Everything typed is kept on the device.*/
+var DAF={l1:"{title} as of {date}, 11pm-11pm",l2:"Planned Drilling Meters: {planned}",l3:"Actual Drilled Meters: {actual}",l4:"Overall Daily Rig Performance: {percent}",l5:"Rig Status: {active} active drilling rig",l6:"Rig/Contractor Advance:",hide:{},b:"•",s:" - ",c:"p",u:"m",rp:"below",rb:"●",rs:";",rn:"short",mk:"",pl:"all"};
+var DAPRE=[["Standard",{}],["Status marks",{l5:"Rig Status: {active} active, {inactive} not active",b:"",mk:"emo",rp:"in",rs:" -"}],["Short",{l2:"Planned: {planned}",l3:"Drilled: {actual}",l4:"Performance: {percent}",l5:"Active rigs: {active} of {total}",l6:"Advance:",b:"-",s:": ",rb:"-",rs:":"}]];
+var DARM=["advised to temporarily suspend drilling by geotech due to ground instability","terminated, waiting for next hole","pulling out rods","rods are stuck","rig breakdown, under repair","moving to the next hole","rig setup","waiting for water supply"];
+function daFmt(C){var f=Object.assign({},DAF,C.fmt||{});f.hide=Object.assign({},(C.fmt||{}).hide||{});return f}
+function daShort(n){n=String(n||"");var m=/\brig\s*[-#]?\s*(\w+)/i.exec(n);if(m)return"Rig "+m[1];var w=n.split(/[\s\-]+/)[0]||n;return w.length>3&&w===w.toUpperCase()?w.charAt(0)+w.slice(1).toLowerCase():w}
+function daBack(d,n){var x=new Date(d+"T12:00:00");x.setDate(x.getDate()-n);return dkIso(x)}
+/*the last depth typed for a rig, up to a month back*/
+function daLastTo(C,k,day){for(var i=1;i<=31;i++){var o=((C.man||{})[daBack(day,i)]||{})[k],t=o?daNum(o.t):null;if(t!=null)return t}return null}
+/*the remark of the day, or the last one while the rig is still not drilling*/
+function daRem(C,k,day,act){var L=(C.rm||{})[k]||{};if(L[day]!=null)return{t:L[day],d:""};if(act)return{t:"",d:""};var ds=Object.keys(L).filter(function(d){return d<day&&d>=daBack(day,60)}).sort(),d=ds[ds.length-1];return d&&L[d]?{t:L[d],d:d}:{t:"",d:""}}
+function daText(R){var F=daFmt(R.C),A=R.use.filter(function(o){return o.act}).length,v={title:R.C.title,date:daFmtD(R.day),planned:daM(R.plan)+F.u,actual:daM(R.act)+F.u,percent:daM(R.pct)+"%",active:A,inactive:R.use.length-A,total:R.use.length},
+ T=function(k){return F.hide[k]?null:String(F[k]).replace(/\{(\w+)\}/g,function(m,x){return v[x]!=null?v[x]:m})},L=[],p=function(b){return b?b+" ":""};
+ var h=T("l1");if(h!=null)L.push(h,"");["l2","l3","l4","l5","l6"].forEach(function(k){var t=T(k);if(t!=null)L.push(t)});if(L.length&&L[L.length-1]!=="")L.push("");
+ R.use.forEach(function(o){L.push(p(F.mk==="emo"?(o.act?"✅":"⛔"):F.b)+o.name+(o.con&&F.c!=="n"?(F.c==="d"?" - "+o.con:" ("+o.con+")"):"")+F.s+daM(o.m)+F.u+(F.mk==="txt"&&!o.act?" (not active)":"")+(F.rp==="in"&&o.rem?F.rs+" "+o.rem:""))});
+ if(F.rp==="below"){var Q=R.use.filter(function(o){return o.rem});if(Q.length)L.push("");Q.forEach(function(o){L.push(p(F.rb)+(F.rn==="full"?o.name:daShort(o.name))+F.rs+" "+o.rem)})}
+ return L.join("\n").trim()}
+/*metres typed on their own: the To depth is worked out when the From is known, so the next day starts from it*/
+function daSetM(c,day,o,txt){var D=(c.man=c.man||{})[day]=c.man[day]||{},q=D[o.k]=D[o.k]||{},v=daNum(txt);delete q.m;q.t="";if(v!=null){var f=daNum(q.f);if(f==null)f=o.base;if(f!=null)q.t=daM(f+Math.max(0,v));else q.m=daM(Math.max(0,v))}daTidy(c,day,o.k)}
+function daTidy(c,day,k){var D=(c.man||{})[day];if(!D||!D[k])return;var q=D[k];if(!q.f&&!q.t&&(q.m==null||q.m===""))delete D[k];if(!Object.keys(D).length)delete c.man[day]}
+function daSetR(c,day,k,t){var R=(c.rm=c.rm||{})[k]=c.rm[k]||{};R[day]=t;if(t&&t.length>3){c.rl=[t].concat((c.rl||[]).filter(function(x){return x.toLowerCase()!==t.toLowerCase()})).slice(0,14)}}
+/*read a whole update copied from the chat: metres and remarks of every rig*/
+function daRead(txt,list){var W=function(s){return String(s||"").toLowerCase().replace(/core?tech/g,"cortech").replace(/[^a-z0-9]+/g," ").trim()},key=function(n){var m=/\brig\s*[-#]?\s*(\w+)/i.exec(n);return m?"rig "+m[1].toLowerCase():W(n).split(" ")[0]},
+ find=function(n){var k=key(n),h=list.filter(function(o){return key(o.name)===k});if(h.length>1)h=h.filter(function(o){return W(n).indexOf(W(o.name).split(" ")[0])>=0});return h.length===1?h[0]:null},out={m:{},r:{},day:"",miss:[]};
+ var d=/as of\s+([A-Za-z]{3,9})\.?\s+(\d{1,2}),?\s+(\d{4})/i.exec(txt);if(d){var x=new Date(d[1].slice(0,3)+" "+d[2]+", "+d[3]+" 12:00");if(!isNaN(x))out.day=dkIso(x)}
+ var last=null;String(txt).split(/\r?\n/).forEach(function(l){var s=l.replace(/^[^A-Za-z0-9]+/,"").trim();if(!s){last=null;return}if(/^(planned|actual|overall|rig status|rig\/contractor|siana)|as of /i.test(s)){last=null;return}
+  var a=/^(.+?)\s*[-–—:=]\s*([\d,]+(?:\.\d+)?)\s*(?:m|meters?|metres?)?\.?\s*(?:\([^)]*\))?(?:\s*[-;:–]\s*(\D.*))?$/i.exec(s),o;
+  if(a&&(o=find(a[1]))){out.m[o.k]=parseFloat(a[2].replace(/,/g,""));if(a[3])out.r[o.k]=a[3].trim();last=null;return}
+  if(a&&/rig|\(/i.test(a[1])){out.miss.push(a[1].trim());last=null;return}
+  var r=/^([^;:]{2,40}?)\s*[;:]\s*(.+)$/.exec(s)||/^(rig\s*\w+)\s+[-–]\s+(.+)$/i.exec(s);if(r&&(o=find(r[1]))){out.r[o.k]=r[2].replace(/\s+/g," ").trim();last=o.k;return}
+  if(last&&!/^\W/.test(l))out.r[last]+=" "+s});return out}
+var DAUI={f:0,p:0,ed:{},pk:""};
 function daMount(box,build){if(!box)return;if(build){try{DK.data=dkBuild()}catch(e){}}if(!DK.data){box.innerHTML="<p class='da-n'>No data yet.</p>";return}
- var C=daCfg(),day=C.day&&/^\d{4}-\d\d-\d\d$/.test(C.day)?C.day:daDefDay(),R=daCalc(day);
- var h="<div class='da'><div class='da-day'><button type='button' data-da='step' data-v='-1' aria-label='Previous day'>◀</button><input type='date' class='da-d' value='"+dkE(day)+"' aria-label='Report day'><button type='button' data-da='step' data-v='1' aria-label='Next day'>▶</button><button type='button' data-da='latest'>Latest</button></div>"+
-  "<p class='da-n'>"+dkE(daFmtD(R.prev))+" 11:00 PM → "+dkE(daFmtD(day))+" 11:00 PM · 3rd shift of "+dkE(schDL(R.prev))+" + 1st and 2nd shift of "+dkE(schDL(day))+"</p>"+
-  "<div class='da-rigs'>"+(R.list.length?R.list.map(function(o,i){var fx=function(v){return v==null?"":daM(v)},ph=o.src==="manual"?{f:fx(o.f),t:fx(o.t)}:{f:fx(o.af),t:fx(o.at)},auto=o.af!=null;var pvt=o.pv&&o.src!=="manual";return"<div class='da-r"+(o.on?"":" off")+"'><label class='da-on'><input type='checkbox' data-da='on' data-k='"+dkE(o.k)+"'"+(o.on?" checked":"")+" aria-label='Include in report'></label><div class='da-f'><input data-da='n' data-k='"+dkE(o.k)+"' value='"+dkE(o.name)+"' placeholder='"+dkE(o.def)+"' aria-label='Rig name in report'><input data-da='c' data-k='"+dkE(o.k)+"' value='"+dkE(o.con)+"' placeholder='Contractor' aria-label='Contractor'>"+"<div class='da-ft'><label>From<input data-da='mf' data-k='"+dkE(o.k)+"' inputmode='decimal' value='"+dkE(o.mf)+"' placeholder='"+dkE(ph.f||"m")+"'></label><label>To<input data-da='mt' data-k='"+dkE(o.k)+"' inputmode='decimal' value='"+dkE(o.mt)+"' placeholder='"+dkE(ph.t||"m")+"'></label>"+(o.src==="manual"?"<button type='button' class='da-clr' data-da='clr' data-k='"+dkE(o.k)+"' title='Clear the typed depths and use the logged data again'>Use logged</button>":"")+"</div><small data-holes='"+dkE(o.holes.join("|"))+"'>"+(o.src==="manual"?"<b class='da-tag'>Typed</b> ":(pvt?(o.at!=null?"<b class='da-tag a'>From logs · From = previous To</b> ":"<b class='da-tag n'>From = previous To — type To</b> "):(auto?"<b class='da-tag a'>From logs</b> ":"<b class='da-tag n'>No logged runs — type From and To</b> ")))+dkE(o.holes.join(", "))+(o.src!=="manual"&&o.m>0&&Object.keys(o.parts).length<3?" · runs from "+Object.keys(o.parts).map(function(s){return["","1st","2nd","3rd"][s]}).join(", ")+" shift only":"")+"</small></div><b class='da-m'>"+daM(o.m)+" m</b><span class='da-mv'><button type='button' data-da='up' data-i='"+i+"' aria-label='Move up'"+(i?"":" disabled")+">▲</button><button type='button' data-da='dn' data-i='"+i+"' aria-label='Move down'"+(i<R.list.length-1?"":" disabled")+">▼</button><button type='button' class='da-del' data-da='del' data-k='"+dkE(o.k)+"' aria-label='Delete rig' title='Delete this rig from the report'>✕</button></span></div>"}).join(""):"<p class='da-n'>No rigs yet. Tap + Add rig, or add Rig no. / Drill type in Holes / collars.</p>")+"</div><div class='da-b'><button type='button' class='chip' data-da='add'><b>+ Add rig</b></button>"+(R.gone.length?"<button type='button' class='chip' data-da='undel'><b>Bring back deleted rigs ("+R.gone.length+")</b></button>":"")+"</div>"+
-  "<label class='da-per'>Planned metres per rig <input data-da='per' inputmode='decimal' value='"+dkE(String(R.per))+"'> m × "+R.use.length+" rig"+(R.use.length===1?"":"s")+" = "+daM(R.plan)+" m</label>"+
-  "<textarea class='da-t' rows='14' spellcheck='false'>"+dkE(daText(R))+"</textarea>"+
-  "<div class='da-b'><button type='button' class='chip' data-da='copy'><b>Copy Update</b></button><button type='button' class='chip' data-da='reset'><b>Rebuild text</b></button></div>"+
-  "<p class='da-n'>Depths come from the Geological logging intervals: To is the last logged depth by 11 PM of the report day, From is the last logged depth by 11 PM the day before, so import every rig’s packets before posting. Rig and contractor come from Holes / collars; the names you type here are kept on this device. Untick a rig that is demobilized, ✕ deletes it, + Add rig adds one. When the logs are missing, type the rig’s From and To depth for that day: the advance and the totals are worked out from them (a blank From uses the previous day’s To). Typed depths are kept for that day only. You can edit the text (e.g. add (partial)) before copying; it rebuilds when you change the day or rigs.</p></div>";
- box.innerHTML=h;
- var go=function(){daMount(box,build)},upd=function(fn){var c=daCfg();fn(c);daSave(c);go()};
- box.onclick=function(e){var b=e.target.closest&&e.target.closest("[data-da]");if(!b||b.tagName==="INPUT")return;var a=b.getAttribute("data-da");
-  if(a==="step")upd(function(c){var x=new Date(day+"T12:00:00");x.setDate(x.getDate()+(+b.getAttribute("data-v")));c.day=dkIso(x)});
+ var C=daCfg(),td=dkIso(new Date()),day=C.day&&C.dayAt===td&&/^\d{4}-\d\d-\d\d$/.test(C.day)?C.day:daDefDay(),R=daCalc(day),F=daFmt(C),E=dkE,U=DAUI;
+ var seg=function(o){return'<button type="button" class="da-st '+(!o.on?"h":o.act?"a":"n")+'" data-da="st" data-k="'+E(o.k)+'" data-v="'+(!o.on?"s":o.act?"n":"a")+'" title="Tap to change">'+(!o.on?"Hidden":o.act?"Active":"Not active")+'</button>'},
+ src=function(o){var L=o.hn||o.holes.slice().sort().slice(-1)[0],a=[];if(o.con)a.push(E(o.con));if(L)a.push(E(L)+(o.holes.length>1?" +"+(o.holes.length-1):""));if(o.src!=="manual"&&o.at!=null)a.push("from logs"+(o.m>0&&Object.keys(o.parts).length<3?", "+Object.keys(o.parts).map(function(s){return["","1st","2nd","3rd"][s]}).join(" and ")+" shift only":""));return a.join(" · ")+(o.src==="manual"&&o.at!=null?' <button type="button" class="da-lk" data-da="clr" data-k="'+E(o.k)+'">Use logged</button>':"")},
+ wrn=function(o){return o.warn?'To is above From. New hole? <button type="button" class="da-lk" data-da="zero" data-k="'+E(o.k)+'">Start From at 0</button>':o.remD&&o.rem?"Remark kept from "+E(daFmtD(o.remD).replace(/, \d+$/,"")):""},
+ fx=function(v){return v==null||v===""?"":daM(daNum(v))},
+ val=function(o,a){return a==="mf"?fx(o.mf):a==="mt"?fx(o.mt):o.src==="manual"?daM(o.m):""},
+ plh=function(o,a){return a==="mf"?(o.f!=null?daM(o.f):o.base!=null?daM(o.base):"m"):a==="mt"?(o.t!=null?daM(o.t):o.src!=="manual"&&o.at!=null?daM(o.at):"m"):daM(o.m)},
+ inp=function(o,a,l){return'<label><span>'+l+'</span><input data-da="'+a+'" data-k="'+E(o.k)+'" inputmode="decimal" enterkeyhint="next" autocomplete="off" value="'+E(val(o,a))+'" placeholder="'+E(plh(o,a))+'"></label>'},
+ picks=function(o){var L=(C.rl||[]).concat(DARM.filter(function(x){return!(C.rl||[]).some(function(y){return y.toLowerCase()===x.toLowerCase()})}));return'<div class="da-pk">'+L.map(function(x,i){var mine=i<(C.rl||[]).length;return'<span><button type="button" data-da="pick" data-k="'+E(o.k)+'" data-v="'+E(x)+'">'+E(x)+'</button>'+(mine?'<button type="button" class="x" data-da="unpk" data-v="'+E(x)+'" aria-label="Forget this remark">✕</button>':"")+'</span>'}).join("")+'</div>'},
+ card=function(o,i){return'<div class="da-r'+(o.on?"":" off")+'" data-row="'+E(o.k)+'"><div class="da-h"><div class="da-nm"><b>'+E(o.name||o.def)+'</b><small data-holes="'+E(o.holes.join("|"))+'">'+src(o)+'</small></div><span class="da-sg">'+seg(o)+'</span><b class="da-m">'+daM(o.m)+' m</b><button type="button" class="da-ic" data-da="ed" data-k="'+E(o.k)+'" aria-expanded="'+!!U.ed[o.k]+'" aria-label="Edit '+E(o.name)+'"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1-5L16 4l4 4L9 19z"/></svg></button></div>'+
+  '<div class="da-ed"'+(U.ed[o.k]?"":" hidden")+'><label>Rig name<input data-da="n" data-k="'+E(o.k)+'" value="'+E(o.name)+'" placeholder="'+E(o.def)+'"></label><label>Contractor<input data-da="c" data-k="'+E(o.k)+'" value="'+E(o.con)+'"></label><div class="da-eb"><button type="button" data-da="up" data-i="'+i+'"'+(i?"":" disabled")+' aria-label="Move up">▲</button><button type="button" data-da="dn" data-i="'+i+'"'+(i<R.list.length-1?"":" disabled")+' aria-label="Move down">▼</button><button type="button" data-da="hid" data-k="'+E(o.k)+'">'+(o.on?"Hide":"Show")+'</button><button type="button" class="da-del" data-da="del" data-k="'+E(o.k)+'">Delete</button></div></div>'+
+  (o.on?'<div class="da-ft">'+inp(o,"mf","From")+inp(o,"mt","To")+inp(o,"mm","Drilled")+'</div><div class="da-rm"><textarea data-da="rm" data-k="'+E(o.k)+'" rows="1" placeholder="Remark" aria-label="Remark for '+E(o.name)+'">'+E(o.rem)+'</textarea><button type="button" class="da-ic" data-da="pko" data-k="'+E(o.k)+'" aria-expanded="'+(U.pk===o.k)+'" aria-label="Choose a remark used before"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></div><em class="da-kp">'+wrn(o)+'</em>'+(U.pk===o.k?picks(o):""):"")+'</div>'},
+ per=function(){var n=F.pl==="act"?R.use.filter(function(o){return o.act}).length:R.use.length;return"m × "+n+" rig"+(n===1?"":"s")+" = "+daM(R.plan)+" m"},
+ ch=function(k,L){var cur=F[k],own=!L.some(function(x){return x[0]===cur});return'<div class="da-ch">'+L.map(function(x){return'<button type="button" data-da="fs" data-f="'+k+'" data-v="'+E(x[0])+'" aria-pressed="'+(cur===x[0])+'">'+E(x[1])+'</button>'}).join("")+(k==="b"||k==="rb"||k==="s"||k==="rs"?'<input data-da="fo" data-f="'+k+'" maxlength="6" value="'+(own?E(cur):"")+'" placeholder="Other" aria-label="Other symbol">':"")+'</div>'},
+ SY=[["•","•"],["●","●"],["-","-"],["▪","▪"],["➤","➤"],["","None"]],
+ fr=function(l,b){return'<div class="da-fr"><span>'+l+'</span>'+b+'</div>'},
+ ln=function(k,l){return'<div class="da-ln"><input type="checkbox" data-da="fh" data-f="'+k+'"'+(F.hide[k]?"":" checked")+' aria-label="Show '+l+'"><label>'+l+'<input data-da="ft" data-f="'+k+'" value="'+E(F[k])+'"></label></div>'},
+ fmt=function(){return'<div class="da-fm">'+fr("Ready styles",'<div class="da-ch">'+DAPRE.map(function(x,i){return'<button type="button" data-da="fpre" data-v="'+i+'">'+x[0]+'</button>'}).join("")+'</div>')+fr("Symbol before each rig",ch("b",SY))+fr("Between rig and metres",ch("s",[[" - ","-"],[" – ","–"],[": ",":"],[" = ","="]]))+fr("Metres",ch("u",[["m","30.00m"],[" m","30.00 m"],[" meters","30.00 meters"]]))+fr("Contractor",ch("c",[["p","(EDCO)"],["d","- EDCO"],["n","Hide"]]))+fr("Mark rigs that are not active",ch("mk",[["","No mark"],["txt","(not active)"],["emo","✅ / ⛔"]]))+fr("Remarks",ch("rp",[["below","Below list"],["in","Beside rig"],["off","None"]]))+(F.rp==="below"?fr("Symbol before each remark",ch("rb",SY))+fr("Rig name in remarks",ch("rn",[["short","Rig 87"],["full","Full name"]])):"")+(F.rp!=="off"?fr("Between rig and remark",ch("rs",[[";",";"],[":",":"],[" -","-"],[",",","]])):"")+fr("Planned metres count",ch("pl",[["all","All rigs shown"],["act","Active rigs only"]]))+
+  '<div class="da-fr"><span>Wording of each line</span><label class="da-tl">Title<input data-da="ttl" value="'+E(C.title)+'"></label>'+ln("l1","Heading")+ln("l2","Planned")+ln("l3","Actual")+ln("l4","Performance")+ln("l5","Rig status")+ln("l6","List heading")+'<p class="da-n">The app fills in the words in braces: {title} {date} {planned} {actual} {percent} {active} {inactive} {total}. Untick a line to leave it out.</p></div><button type="button" class="da-lk" data-da="frs">Reset the format</button></div>'},
+ txt=function(){return(C.txt||{})[day]&&C.txt[day].b===daText(R)?C.txt[day].t:daText(R)};
+ box.innerHTML='<div class="da da6"><div class="da-day"><button type="button" data-da="step" data-v="-1" aria-label="Previous day">◀</button><input type="date" class="da-d" value="'+E(day)+'" aria-label="Report day"><button type="button" data-da="step" data-v="1" aria-label="Next day">▶</button><button type="button" data-da="latest">Latest</button></div><p class="da-n">'+E(daFmtD(R.prev))+' 11 PM to '+E(daFmtD(day))+' 11 PM</p>'+
+  (U.p?'<div class="da-ps"><textarea rows="5" class="da-pt" placeholder="Paste the update from the chat. Metres and remarks go to the matching rigs." aria-label="Pasted update"></textarea><button type="button" class="da-bt" data-da="pgo">Fill the rigs</button></div>':"")+
+  '<div class="da-rigs">'+(R.list.length?R.list.map(card).join(""):'<p class="da-n">No rigs yet. Tap Add rig, or add Rig no. and Drill type in Holes / collars.</p>')+'</div><div class="da-bar"><button type="button" class="da-bt" data-da="add">+ Add rig</button><button type="button" class="da-bt" data-da="pst" aria-expanded="'+!!U.p+'">Paste update</button><button type="button" class="da-bt" data-da="fo9" aria-expanded="'+!!U.f+'">Format</button></div>'+(R.gone.length?'<button type="button" class="da-lk" data-da="undel">Bring back deleted rigs ('+R.gone.length+')</button>':"")+
+  '<label class="da-per">Planned per rig <input data-da="per" inputmode="decimal" value="'+E(String(R.per))+'"> <span class="da-pl">'+per()+'</span></label>'+
+  (U.f?fmt():"")+
+  '<textarea class="da-t" rows="14" spellcheck="false" aria-label="Update text">'+E(txt())+'</textarea><div class="da-bar two"><button type="button" class="da-bt main" data-da="copy">Copy Update</button><button type="button" class="da-bt" data-da="reset">Rebuild text</button></div><p class="da-n">Type the To depth or only the metres drilled. From starts at the last To. Tap Active or Not active to change it. A remark stays each day until the rig drills again.</p></div>';
+ var q=function(s){return box.querySelector(s)},grow=function(t){t.style.height="auto";t.style.height=Math.max(40,t.scrollHeight+2)+"px"},gt=function(){var t=q(".da-t");t.style.height="auto";t.style.height=t.scrollHeight+4+"px"};
+ [].forEach.call(box.querySelectorAll(".da-rm textarea"),grow);gt();
+ var go=function(){var y=[],p=box;while(p){if(p.scrollTop)y.push([p,p.scrollTop]);p=p.parentElement}daMount(box,false);y.forEach(function(x){x[0].scrollTop=x[1]})},
+ put=function(fn){var c=daCfg();fn(c);daSave(c)},upd=function(fn){put(fn);go()},rig=function(k){return R.list.filter(function(o){return o.k===k})[0]},
+ /*refresh the numbers without rebuilding the page, so the keyboard and the next box stay*/
+ soft=function(){C=daCfg();R=daCalc(day);F=daFmt(C);var ae=document.activeElement;R.list.forEach(function(o){var w=[].filter.call(box.querySelectorAll(".da-r"),function(x){return x.getAttribute("data-row")===o.k})[0];if(!w)return;w.querySelector(".da-m").textContent=daM(o.m)+" m";w.querySelector(".da-sg").innerHTML=seg(o);w.querySelector("small").innerHTML=src(o);["mf","mt","mm"].forEach(function(a){var i=w.querySelector("[data-da="+a+"]");if(!i)return;i.placeholder=plh(o,a);if(i!==ae)i.value=val(o,a)});var r=w.querySelector("[data-da=rm]");if(r&&r!==ae&&r.value!==o.rem){r.value=o.rem;grow(r)}var k=w.querySelector(".da-kp");if(k)k.innerHTML=wrn(o)});q(".da-pl").textContent=per();q(".da-t").value=txt();gt()},
+ num=function(t,a,k,end){var v=t.value.trim();if(v!==""&&daNum(v)==null)return;put(function(c){var o=rig(k);if(a==="mm"){if(v===""&&!end)return;daSetM(c,day,o,v);return}var D=(c.man=c.man||{})[day]=c.man[day]||{},x=D[k]=D[k]||{};x[a==="mf"?"f":"t"]=v;if(a==="mt")delete x.m;daTidy(c,day,k)});soft()};
+ box.onclick=function(e){var b=e.target.closest&&e.target.closest("[data-da]");if(!b||/^(INPUT|TEXTAREA)$/.test(b.tagName))return;var a=b.getAttribute("data-da"),k=b.getAttribute("data-k"),v=b.getAttribute("data-v"),f=b.getAttribute("data-f");
+  if(a==="step")upd(function(c){c.day=daBack(day,-v);c.dayAt=td});
   else if(a==="latest")upd(function(c){c.day=""});
+  else if(a==="ed"){U.ed[k]=U.ed[k]?0:1;go()}else if(a==="pko"){U.pk=U.pk===k?"":k;go()}else if(a==="fo9"){U.f=U.f?0:1;go()}else if(a==="pst"){U.p=U.p?0:1;go();if(U.p)box.querySelector(".da-pt").focus()}
+  else if(a==="st")upd(function(c){var o=c.rigs[k]=c.rigs[k]||{};if(v==="s"){delete o.off;return}var S=(c.st=c.st||{})[day]=c.st[day]||{};if((v==="a")===(rig(k).m>0))delete S[k];else S[k]=v});
+  else if(a==="hid")upd(function(c){var o=c.rigs[k]=c.rigs[k]||{};if(o.off)delete o.off;else{o.off=1;U.ed[k]=0}});
+  else if(a==="pick"){U.pk="";upd(function(c){daSetR(c,day,k,v)})}
+  else if(a==="unpk")upd(function(c){c.rl=(c.rl||[]).filter(function(x){return x!==v})});
+  else if(a==="zero"){put(function(c){var D=(c.man=c.man||{})[day]=c.man[day]||{},x=D[k]=D[k]||{};x.f="0"});soft()}
+  else if(a==="fs")upd(function(c){c.fmt=Object.assign({},c.fmt);c.fmt[f]=v});
+  else if(a==="fpre")upd(function(c){c.fmt=JSON.parse(JSON.stringify(DAPRE[+v][1]))});
+  else if(a==="frs")upd(function(c){delete c.fmt;delete c.title});
+  else if(a==="pgo"){var t=q(".da-pt").value,P=daRead(t,R.list),n=Object.keys(P.m).length,nr=Object.keys(P.r).length;if(!n&&!nr){msg("No rig in that text matches your list",1);return}
+   var d2=P.day||day,R2=d2===day?R:daCalc(d2);U.p=0;upd(function(c){c.day=d2;c.dayAt=td;R2.list.forEach(function(o){if(P.m[o.k]!=null&&Math.abs(P.m[o.k]-o.m)>.004)daSetM(c,d2,o,String(P.m[o.k]));if(P.r[o.k])daSetR(c,d2,o.k,P.r[o.k])})});msg("Filled "+n+" rig"+(n===1?"":"s")+" and "+nr+" remark"+(nr===1?"":"s")+" for "+daFmtD(d2)+(P.miss.length?". Not in your list: "+P.miss.join(", "):""),P.miss.length?1:0)}
   else if(a==="up"||a==="dn")upd(function(c){var ks=R.list.map(function(o){return o.k}),i=+b.getAttribute("data-i"),j=a==="up"?i-1:i+1;if(j<0||j>=ks.length)return;var t=ks[i];ks[i]=ks[j];ks[j]=t;c.ord=ks.concat(R.gone.map(function(o){return o.k}))});
-  else if(a==="add")upd(function(c){var k="x_"+Date.now().toString(36);c.extra=(c.extra||[]).concat([{k:k}]);c.rigs[k]={n:"",c:""}});
-  else if(a==="del"){var kd=b.getAttribute("data-k"),od=R.list.filter(function(o){return o.k===kd})[0];if(b.dataset.arm!=="1"){b.dataset.arm="1";b.textContent="Sure?";b.classList.add("arm");setTimeout(function(){b.dataset.arm="";b.textContent="✕";b.classList.remove("arm")},3000);return}upd(function(c){if(od&&od.custom){c.extra=(c.extra||[]).filter(function(x){return x.k!==kd});delete c.rigs[kd]}else{var o=c.rigs[kd]=c.rigs[kd]||{};o.del=1}})}
-  else if(a==="undel")upd(function(c){Object.keys(c.rigs).forEach(function(k){delete c.rigs[k].del})});
-  else if(a==="clr")upd(function(c){var k=b.getAttribute("data-k");if(c.man&&c.man[day]){delete c.man[day][k];if(!Object.keys(c.man[day]).length)delete c.man[day]}});
-  else if(a==="copy"){var ta=box.querySelector(".da-t");copyText(ta?ta.value:daText(R),"Daily accomplishment copied")}
-  else if(a==="reset")go()};
+  else if(a==="add"){var nk="x_"+Date.now().toString(36);U.ed[nk]=1;upd(function(c){c.extra=(c.extra||[]).concat([{k:nk}]);c.rigs[nk]={n:"",c:""}})}
+  else if(a==="del"){var od=rig(k);if(b.dataset.arm!=="1"){b.dataset.arm="1";b.textContent="Sure?";setTimeout(function(){b.dataset.arm="";b.textContent="Delete"},3000);return}upd(function(c){if(od&&od.custom){c.extra=(c.extra||[]).filter(function(x){return x.k!==k});delete c.rigs[k]}else{var o=c.rigs[k]=c.rigs[k]||{};o.del=1}})}
+  else if(a==="undel")upd(function(c){Object.keys(c.rigs).forEach(function(x){delete c.rigs[x].del})});
+  else if(a==="clr"){put(function(c){if(c.man&&c.man[day]){delete c.man[day][k];if(!Object.keys(c.man[day]).length)delete c.man[day]}});soft()}
+  else if(a==="copy")copyText(q(".da-t").value,"Daily accomplishment copied");
+  else if(a==="reset")upd(function(c){if(c.txt)delete c.txt[day]})};
+ box.oninput=function(e){var t=e.target,a=t.getAttribute("data-da"),k=t.getAttribute("data-k");if(a==="mf"||a==="mt"||a==="mm")num(t,a,k,0);
+  else if(a==="rm"){grow(t);put(function(c){(c.rm=c.rm||{})[k]=c.rm[k]||{};c.rm[k][day]=t.value.replace(/\s*\n\s*/g," ").trim()});soft()}
+  else if(a==="ft")put(function(c){c.fmt=Object.assign({},c.fmt);c.fmt[t.getAttribute("data-f")]=t.value}),soft();
+  else if(a==="ttl")put(function(c){c.title=t.value}),soft();
+  else if(a==="fo"&&t.value.trim())put(function(c){var f=t.getAttribute("data-f"),v=t.value.trim();c.fmt=Object.assign({},c.fmt);c.fmt[f]=f==="s"?" "+v+" ":f==="rs"&&!/^[;:,]/.test(v)?" "+v:v}),soft();
+  else if(t.classList.contains("da-t")){put(function(c){c.txt={};c.txt[day]={b:daText(R),t:t.value}});gt()}};
  box.onchange=function(e){var t=e.target,a=t.getAttribute("data-da"),k=t.getAttribute("data-k");
-  if(t.classList.contains("da-d")&&t.value)upd(function(c){c.day=t.value});
-  else if(a==="on")upd(function(c){var o=c.rigs[k]=c.rigs[k]||{};if(t.checked)delete o.off;else o.off=1});
-  else if(a==="n"||a==="c")upd(function(c){var o=c.rigs[k]=c.rigs[k]||{};o[a]=t.value.trim()});
-  else if(a==="per")upd(function(c){var v=parseFloat(t.value);c.per=v>0?v:20});
-  else if(a==="mf"||a==="mt")upd(function(c){c.man=c.man||{};var d=c.man[day]=c.man[day]||{},o=d[k]=d[k]||{},v=t.value.trim();if(v!==""&&daNum(v)==null)return;o[a==="mf"?"f":"t"]=v;if(!o.f&&!o.t)delete d[k];if(!Object.keys(d).length)delete c.man[day]})}}
+  if(t.classList.contains("da-d")&&t.value)upd(function(c){c.day=t.value;c.dayAt=td});
+  else if(a==="n"||a==="c"){put(function(c){var o=c.rigs[k]=c.rigs[k]||{};o[a]=t.value.trim()});soft();var o=rig(k),w=t.closest(".da-r").querySelector(".da-nm>b");w.textContent=o.name||o.def}
+  else if(a==="per"){put(function(c){var v=parseFloat(t.value);c.per=v>0?v:20});soft()}
+  else if(a==="mf"||a==="mt"||a==="mm"){if(t.value.trim()!==""&&daNum(t.value)==null)msg("Type a number, such as 295.40",1);num(t,a,k,1);var r=rig(k);if(r)t.value=val(r,a)}
+  else if(a==="rm"){put(function(c){daSetR(c,day,k,t.value.replace(/\s*\n\s*/g," ").trim())});soft()}
+  else if(a==="fh")upd(function(c){c.fmt=Object.assign({},c.fmt);c.fmt.hide=Object.assign({},c.fmt.hide);var f=t.getAttribute("data-f");if(t.checked)delete c.fmt.hide[f];else c.fmt.hide[f]=1})};
+ box.onkeydown=function(e){var a=e.target.getAttribute&&e.target.getAttribute("data-da");if(e.key!=="Enter")return;if(/^m[ftm]$/.test(a)){e.preventDefault();var L=[].slice.call(box.querySelectorAll("[data-da="+(a==="mf"?"mt":a)+"]")),i=a==="mf"?-1:L.indexOf(e.target),n=a==="mf"?e.target.closest(".da-ft").querySelector("[data-da=mt]"):L[i+1];if(n){n.focus();n.select()}else e.target.blur()}else if(a==="rm"){e.preventDefault();e.target.blur()}}}
 function dkSumData(){var hs=DK.data.holes.slice();return{hh:["Hole","Location","Target (m)","Drilled (m)","% of target","Logged (m)","Intervals","Rec %","RQD %","Loggers","Last log"],hr:hs.map(function(h){return[h.hole,h.loc,h.eoh,h.drilled,h.pct,h.logged,h.nruns,h.recp,h.rqdp,h.loggers,h.last]}),dh:["Date","Shift","Logger","Holes","Interval (m)","Metres","Intervals"],dr:dkDaily().map(function(o){return[o.date,o.shift,o.logger,o.holes,o.iv,o.m,o.n]})}}
 function dkSumCards(R,day){var cls={Ongoing:"on",Breakdown:"bd",Standby:"sb",Completed:"cp","No update":"nu","No data":"nd"};
  return R.per.length?R.per.map(function(o){var sc=o.st?cls[o.st]||"nd":"nd";
@@ -20245,7 +20317,7 @@ window.geotReset=function(){if(box){var f=box.querySelector("iframe");if(f)f.src
 var md=document.getElementById("mode");if(md)md.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest("button");if(!b)return;if(b.id==="m_geot")window.geotSet(true);else if(b.id==="m_field")window.geotSet(false)},true);
 var hm=document.getElementById("home");if(hm)hm.addEventListener("click",function(e){var x=e.target.closest&&e.target.closest("[data-open]");if(x)window.geotSet(x.getAttribute("data-open")==="geot")},true);
 
-/*DBSYNC0*/window.addEventListener("load",function(){setTimeout(function(){try{dgDbSync()}catch(e){}},1500)});/*UPDCHK*/(function(){var BUILD="4.1.465";window.DG_BUILD=BUILD;
+/*DBSYNC0*/window.addEventListener("load",function(){setTimeout(function(){try{dgDbSync()}catch(e){}},1500)});/*UPDCHK*/(function(){var BUILD="4.1.466";window.DG_BUILD=BUILD;
 var LSG=function(k){try{return localStorage.getItem(k)}catch(e){return null}},LSS=function(k,v){try{localStorage.setItem(k,v)}catch(e){}};
 function say(m){var b=document.querySelectorAll(".hm-updb");for(var i=0;i<b.length;i++){b[i].textContent=m}}
 function rst(){setTimeout(function(){var b=document.querySelectorAll(".hm-updb");for(var i=0;i<b.length;i++){b[i].textContent="Check for updates";b[i].disabled=false}},3000)}
@@ -22220,7 +22292,7 @@ function build(){cap();try{var p=document.getElementById("hm_palp");if(!p||!p.qu
 try{new MutationObserver(sync).observe(document.documentElement,{attributes:true,attributeFilter:["data-theme"]})}catch(e){}
 try{matchMedia("(prefers-color-scheme: dark)").addEventListener("change",sync)}catch(e){}
 setInterval(build,600);
-/*PALFLICK 4.1.465: the panel is rebuilt on every open without the switch row and the 600 ms timer added it later (panel opened short, then jumped taller). Add the row in the same frame the panel is rebuilt.*/
+/*PALFLICK 4.1.466: the panel is rebuilt on every open without the switch row and the 600 ms timer added it later (panel opened short, then jumped taller). Add the row in the same frame the panel is rebuilt.*/
 try{var pp0=document.getElementById("hm_palp");if(pp0)new MutationObserver(function(){build()}).observe(pp0,{childList:true})}catch(e){}
 })();
 
@@ -23130,7 +23202,7 @@ document.addEventListener("keydown",function(e){if(e.key==="Escape"&&!mp.hidden)
  function html(doc){return '<style>.shl-card{background:none!important;border:0!important;box-shadow:none!important;padding:0!important;gap:14px!important;width:min(340px,100%)!important;max-width:100%}.shl-bg{display:none!important}.shl-hero{position:relative;width:200px;height:200px;margin:0 auto 6px;display:flex;align-items:center;justify-content:center;flex:none}.shl-hero>svg:not(.shl-shd){width:170px!important;height:170px!important;max-width:none}.shl-shd{position:absolute;right:0;bottom:0;width:84px!important;height:84px!important;color:var(--ink);filter:none}.shl-hero .lg-f{fill:var(--hl,#D7DFE3);stroke:var(--acc,#718A9B);stroke-width:2;stroke-linejoin:round}.shl-hero .lg-s{fill:none;stroke:var(--acc,#718A9B);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}.shl-hero .lg-e{fill:var(--ink,#34434F)}.shl-hero .lg-h{fill:var(--card,#fff)}.shl-hero .lg-m{fill:none;stroke:var(--ink,#34434F);stroke-width:1.5;stroke-linecap:round}.shl-hero .lg-n{fill:none;stroke:var(--acc,#718A9B);stroke-width:1.2;stroke-linecap:round}#shl-main,#shl-gt{overflow:hidden}#sub.gtstep{display:none!important}</style><div class="shl-card" role="dialog" aria-label="Start shift first"><div class="shl-hero" aria-hidden="true">'+appIcon(doc)+'<svg class="shl-shd" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.5l8 3v5.5c0 4.7-3.2 8.6-8 10.5-4.8-1.9-8-5.8-8-10.5V5.5z" fill="var(--card)"/></svg></div><p class="shl-t">Start shift first</p><p class="shl-s">Logging is locked until a shift starts for this hole. Viewing and Visual still work.</p><button type="button" class="shl-go">Start shift</button></div>'}
  function curHole(){try{var c=window.dgHoleInfo&&window.dgHoleInfo();return c&&c.id?String(c.id):""}catch(e){return""}}
  function shiftOn(h){try{var d=window.dgLD&&window.dgLD.get(h);return !!(d&&d.on)}catch(e){return false}}
- /*LOCK 4.1.465: one rule for the shield and for Log run*/
+ /*LOCK 4.1.466: one rule for the shield and for Log run*/
  function lockOf(h){if(!h||!shiftOn(h))return{kind:"noshift"};try{return window.dgLD.lock(h)}catch(e){return null}}
  function geoFor(h){try{return window.dgLD.get(h).geo||window.dgLD.shGeo()}catch(e){return""}}
  function paint(o,h,lk){try{var t=o.querySelector(".shl-t"),s=o.querySelector(".shl-s"),b=o.querySelector(".shl-go"),al=o.querySelector(".shl-alt");if(!t||!s||!b)return;
@@ -23461,10 +23533,10 @@ function vbTab(){return document.querySelector('#bnav button[data-i="3"]')}
 function needField(){var c=document.body.classList;if(c.contains("geoton")||c.contains("schon")||c.contains("smon")||c.contains("pmon")||c.contains("dvon")||c.contains("ccschon"))return true;if(document.body.getAttribute("data-mode")!=="field")return true;var h=document.getElementById("home");if(h&&h.offsetParent!==null&&!h.hidden)return true;return false}
 var PEND=false;function act(){if(PEND)return"m_vb";var c=document.body.classList;if(c.contains("geoton"))return"m_geot";if(c.contains("schon")||c.contains("ccschon"))return"m_sch";if(c.contains("smon"))return"m_sm";if(c.contains("pmon"))return"m_pm";if(c.contains("dvon"))return"m_dsv";var t=vbTab();if(t&&t.classList.contains("on")&&document.body.getAttribute("data-mode")==="field")return"m_vb";return"m_field"}
 function mark(){trk();var a=act();IDS.forEach(function(id){var b=document.getElementById(id);if(!b)return;var on=id===a;if(on){if(!b.hasAttribute("data-act"))b.setAttribute("data-act","1")}else if(b.hasAttribute("data-act"))b.removeAttribute("data-act");if(id==="m_vb"&&b.getAttribute("aria-selected")!==String(on))b.setAttribute("aria-selected",String(on))})}
-var SYNC=false;function openVb(){var go=function(){var t=vbTab();if(t)t.click();PEND=false;later()};PEND=true;mark();if(needField()){var mf=document.getElementById("m_field");/*VBFLICK 4.1.465: from Geotechnical the overlay is gone as soon as Geological is clicked, so open Viber in the same tap instead of 120 ms later (Geological was painted in between)*/var geoOnly=document.body.classList.contains("geoton")&&!/\b(schon|smon|pmon|dvon|ccschon)\b/.test(document.body.className);SYNC=geoOnly;try{if(mf)mf.click()}finally{SYNC=false}if(geoOnly&&!document.body.classList.contains("geoton"))go();else setTimeout(go,120)}else go()}
+var SYNC=false;function openVb(){var go=function(){var t=vbTab();if(t)t.click();PEND=false;later()};PEND=true;mark();if(needField()){var mf=document.getElementById("m_field");/*VBFLICK 4.1.466: from Geotechnical the overlay is gone as soon as Geological is clicked, so open Viber in the same tap instead of 120 ms later (Geological was painted in between)*/var geoOnly=document.body.classList.contains("geoton")&&!/\b(schon|smon|pmon|dvon|ccschon)\b/.test(document.body.className);SYNC=geoOnly;try{if(mf)mf.click()}finally{SYNC=false}if(geoOnly&&!document.body.classList.contains("geoton"))go();else setTimeout(go,120)}else go()}
 vb.addEventListener("click",function(e){e.preventDefault();openVb()});
 var LAST="1";function trk(){var o=document.querySelector("#bnav button.on");if(o&&o.getAttribute("data-i")!=="3")LAST=o.getAttribute("data-i")}
-var mfb=document.getElementById("m_field");/*FLICKFIX 4.1.465: when Geological is tapped while the bottom nav still has Viber marked, go back to the previous tab first so Viber never flashes*/if(mfb)mfb.addEventListener("click",function(){try{if(PEND)return;var t3=vbTab();if(t3&&t3.classList.contains("on")){var tl=document.querySelector('#bnav button[data-i="'+LAST+'"]');if(tl&&LAST!=="3")tl.click()}}catch(x){}},true);if(mfb)mfb.addEventListener("click",function(){if(SYNC)return;setTimeout(function(){if(act()==="m_vb"){var t=document.querySelector('#bnav button[data-i="'+LAST+'"]');if(t)t.click();later()}},60)});
+var mfb=document.getElementById("m_field");/*FLICKFIX 4.1.466: when Geological is tapped while the bottom nav still has Viber marked, go back to the previous tab first so Viber never flashes*/if(mfb)mfb.addEventListener("click",function(){try{if(PEND)return;var t3=vbTab();if(t3&&t3.classList.contains("on")){var tl=document.querySelector('#bnav button[data-i="'+LAST+'"]');if(tl&&LAST!=="3")tl.click()}}catch(x){}},true);if(mfb)mfb.addEventListener("click",function(){if(SYNC)return;setTimeout(function(){if(act()==="m_vb"){var t=document.querySelector('#bnav button[data-i="'+LAST+'"]');if(t)t.click();later()}},60)});
 function fit(){mark();var s=document.getElementById(act());if(!s)return;var sc=document.getElementById("dg-strip")||m,p=sc.getBoundingClientRect(),r=s.getBoundingClientRect();
  if(r.left<p.left+4)sc.scrollLeft-=(p.left+4-r.left);else if(r.right>p.right-4)sc.scrollLeft+=(r.right-p.right+4)}
 function later(){mark();fit();setTimeout(fit,320)}
@@ -24336,7 +24408,7 @@ function fit(){try{var o=document.getElementById("fr-ov");if(!o||!o.getAttribute
 function closeIt(){var o=document.getElementById("fr-ov");if(!o)return;var bs=o.querySelectorAll(".fr-h button");var c=bs.length?bs[bs.length-1]:null;if(c)c.click();else{o.remove();document.documentElement.style.overflow=""}}
 document.addEventListener("click",function(ev){var t=ev.target;if(t&&t.closest&&t.closest("#navbar,#bnav")&&document.getElementById("fr-ov"))closeIt()},true);
 new MutationObserver(fit).observe(document.body,{childList:true});window.addEventListener("resize",fit);setInterval(fit,250)})();</script>
-<style id="tb2-css">/*TB2 4.1.465: phone top bar (under 900 px). Display only: same buttons, same ids, same handlers. One row: Home, 4 slots, More, Settings. More swaps the slots between the tab set and the tool set.*/
+<style id="tb2-css">/*TB2 4.1.466: phone top bar (under 900 px). Display only: same buttons, same ids, same handlers. One row: Home, 4 slots, More, Settings. More swaps the slots between the tab set and the tool set.*/
 #tb2-more{display:none}
 @media (max-width:899px){
 #navbar#navbar#navbar.tb2 {column-gap:2px!important;align-items:center;padding-left:4px!important;padding-right:4px!important}
@@ -24430,7 +24502,7 @@ setTimeout(fit,50);setTimeout(fit,600);setTimeout(fit,2500);try{if(window.Resize
 follow();paint();fit();
 }catch(e){try{console.error("tb2 top bar",e)}catch(x){}}})();
 </script>
-<style id="hmflat-css">/*HMFLAT 4.1.465: Home header shows ONE flat button (the theme and colour panel button). The mini dark switch and the capsule look are hidden, the four coloured squares are replaced by a one-colour icon. Display only: same button, same handlers, the panel still holds the dark/light switch and the palettes.*/
+<style id="hmflat-css">/*HMFLAT 4.1.466: Home header shows ONE flat button (the theme and colour panel button). The mini dark switch and the capsule look are hidden, the four coloured squares are replaced by a one-colour icon. Display only: same button, same handlers, the panel still holds the dark/light switch and the palettes.*/
 html:not([data-dev="desktop"]) #home .hm-cap{background:none!important;box-shadow:none!important;padding:0!important;gap:0!important;margin-right:8px!important;border-radius:0!important}
 html:not([data-dev="desktop"]) #home .hm-cap .hm-sw{display:none!important}
 html:not([data-dev="desktop"]) #home .hm-cap #hm_pal{width:40px!important;height:40px!important;border-radius:12px!important;border:1.5px solid var(--ink)!important;background:transparent!important;box-shadow:none!important;color:var(--ink)!important;position:relative}
@@ -24559,7 +24631,7 @@ html[data-dev="desktop"] #dk .dsov .ox-rs{padding-top:7px;padding-bottom:3px}
 @media (max-width:1100px){html[data-dev="desktop"] #dk .dsov .ov{grid-template-columns:minmax(0,1fr)}html[data-dev="desktop"] #dk .dsov .ov>*{grid-column:1!important;grid-row:auto!important}}
 </style>
 <style id="hmsch2-css">.hm-sbd.c0{--c:#6B7B8C}
-/*SCHCARD 4.1.465*/
+/*SCHCARD 4.1.466*/
 .hm-sch.v2,#home .hm-sch.v2{display:block!important;padding:0!important;overflow:hidden;border-radius:14px!important}
 .hm-sbd{display:block;--c:#D69A1F}.hm-sbd.c2{--c:#D2643C}.hm-sbd.c3{--c:#4F5BD0}
 .hm-sbh{display:flex;justify-content:space-between;align-items:center;background:var(--c);color:#fff;padding:9px 14px}
@@ -24576,7 +24648,7 @@ html[data-dev="desktop"] #dk .dsov .ox-rs{padding-top:7px;padding-bottom:3px}
 .hm-sbn{display:block;margin-top:8px;font:600 12px/1.2 system-ui,sans-serif;color:var(--mut)}
 </style>
 <style id="schrow-css">.sch-pr.st0{--c:#7B8794;box-shadow:inset 6px 0 0 var(--c);background-image:linear-gradient(color-mix(in srgb,var(--c) 10%,transparent),color-mix(in srgb,var(--c) 10%,transparent))}.sch-pr.rest .sch-ps>b{color:var(--mut)!important;font-weight:700}.sch-pr.rest .sch-pd>b{color:var(--mut)}
-/*SCHCARD 4.1.465: shift colours in the schedule lists (same colours as the Home card)*/
+/*SCHCARD 4.1.466: shift colours in the schedule lists (same colours as the Home card)*/
 .sch-pr.st1,.sch-dl.st1{--c:#D69A1F}.sch-pr.st2,.sch-dl.st2{--c:#D2643C}.sch-pr.st3,.sch-dl.st3{--c:#4F5BD0}
 .sch-pr.st1,.sch-pr.st2,.sch-pr.st3,.sch-dl.st1,.sch-dl.st2,.sch-dl.st3{box-shadow:inset 6px 0 0 var(--c);background-image:linear-gradient(color-mix(in srgb,var(--c) 14%,transparent),color-mix(in srgb,var(--c) 14%,transparent))}
 .sch-pr[class*=" st"] .sch-ps>b,.sch-dl[class*=" st"] .sch-ds>b{color:color-mix(in srgb,var(--c) 72%,var(--ink))}
@@ -24584,7 +24656,7 @@ html[data-dev="desktop"] #dk .dsov .ox-rs{padding-top:7px;padding-bottom:3px}
 .sch-rc.st1{--c:#D69A1F}.sch-rc.st2{--c:#D2643C}.sch-rc.st3{--c:#4F5BD0}
 .sch-rc[class*=" st"]>i{width:40px;box-sizing:border-box;padding:3px 0 3px 8px;border-radius:6px;font-weight:800;background:color-mix(in srgb,var(--c) 18%,transparent);color:color-mix(in srgb,var(--c) 72%,var(--ink));box-shadow:inset 4px 0 0 var(--c)}
 </style>
-<style id="geotbn-css">/*GEOTBN 4.1.465: the Geotechnical page stops above the bottom bar, so Add record is no longer hidden behind it*/
+<style id="geotbn-css">/*GEOTBN 4.1.466: the Geotechnical page stops above the bottom bar, so Add record is no longer hidden behind it*/
 body.geoton #geot{bottom:var(--dg-bnh,0px)!important}
 </style>
 <script id="geotbn-js">(function(){try{var d=document.documentElement,bn=document.getElementById("bnav");if(!bn)return;function f(){var h=0;try{var cs=getComputedStyle(bn);var r=bn.getBoundingClientRect();if(cs.display!=="none"&&cs.visibility!=="hidden"&&r.height>0&&r.bottom>=window.innerHeight-2)h=Math.round(r.height)}catch(e){}d.style.setProperty("--dg-bnh",h+"px")}f();try{new ResizeObserver(f).observe(bn)}catch(e){}try{new MutationObserver(f).observe(document.body,{attributes:true,attributeFilter:["class"]})}catch(e){}window.addEventListener("resize",f);window.addEventListener("orientationchange",function(){setTimeout(f,250)})}catch(e){}})();</script>
@@ -26050,5 +26122,28 @@ dialog.imx.imx-s,dialog.imx.imx-pk{width:min(620px,94vw)}dialog.imx.imx-s:has(.i
 .ay-vt :is(th,td):nth-child(4){min-width:240px;white-space:normal}.dk-pane[data-p=assay] .ay-chc .ay-ck{flex-direction:row;gap:6px;padding-bottom:6px;white-space:nowrap}
 #dk .dk-tree button[data-ds=assay]>span::before{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%238a5cf0' stroke-width='2'%3E%3Cpath d='M7 15h10l3 5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1z' fill='%238a5cf0' fill-opacity='.35' stroke='none'/%3E%3Cpath d='M9 3h6M10 3v6L4.500 19a1.500 1.500 0 0 0 1.400 2h12.200a1.500 1.500 0 0 0 1.400-2L14 9V3M7 15h10'/%3E%3C/svg%3E")}
 .ay-vt9{overflow:hidden}.ay-vt9 b{overflow:hidden;text-overflow:ellipsis}@container ayv (max-width:640px){.ay-ve summary{font-size:0!important}.dk-pane .ay-ve summary,.ay-vh .ay-fm{gap:0;font-size:0}}
+</style>
+<style>.da6{display:flex;flex-direction:column;gap:8px}.da6>*{margin:0!important}.da6 .da-n{font-size:12px;line-height:1.35}
+.da6 .da-day{display:grid;grid-template-columns:42px 1fr 42px auto;gap:6px}.da6 .da-day>*{min-height:40px!important;height:40px;margin:0!important;box-sizing:border-box;padding:0 10px}
+.da6 .da-r{display:flex;flex-direction:column;align-items:stretch;gap:6px;padding:8px}.da6 .da-r.off{opacity:1}.da6 .da-r.off :is(.da-nm,.da-m){opacity:.5}
+.da-h{display:flex;align-items:center;gap:6px}.da-nm{flex:1;min-width:0;line-height:1.25}.da-nm b{display:block;font-size:14px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.da-nm small{display:block;font-size:11.5px;color:var(--mut);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.da6 .da-m{font-size:15px;min-width:62px;text-align:right}
+.da-st{font:600 12px system-ui,sans-serif;height:32px;padding:0 9px;margin:0;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--mut);cursor:pointer;white-space:nowrap}.da-st.a{background:var(--okbg);color:var(--ok-ink);border-color:transparent}.da-st.n{background:var(--warnbg);color:var(--warn);border-color:transparent}
+.da-ic{width:36px;height:36px;flex:none;display:grid;place-items:center;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);padding:0;margin:0;cursor:pointer}.da-ic svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round}.da-ic[aria-expanded=true],.da-bt[aria-expanded=true]{background:var(--ink)!important;color:var(--card)!important}
+.da6 .da-ft{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}.da6 .da-ft label{position:relative;display:block;max-width:none;min-width:0;margin:0}.da6 .da-ft label span{position:absolute;left:9px;top:4px;font-size:11px;line-height:1;color:var(--mut);pointer-events:none}
+.da6 :is(.da-ft,.da-ed,.da-ln,.da-tl) input:not([type=checkbox]),.da6 .da-rm textarea,.da6 .da-pt{font:600 16px system-ui,sans-serif;min-height:40px;box-sizing:border-box;width:100%;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);padding:0 9px;margin:0}.da6 .da-ft input{height:44px;padding:14px 9px 0!important;font-variant-numeric:tabular-nums}
+.da6 .da-ft input::placeholder{color:var(--mut);opacity:.75;font-weight:400}.da6 .da-rm textarea,.da6 .da-pt{font-weight:400;font-size:14px;line-height:1.3;padding:10px 9px;resize:none;overflow:hidden;display:block}.da6 .da-pt{overflow:auto}
+.da-rm{display:flex;gap:6px;align-items:flex-start}.da-rm textarea{flex:1;min-width:0}.da-rm .da-ic{height:40px}.da-kp{font-style:normal;font-size:12px;color:var(--mut);line-height:1.3}.da-kp:empty{display:none}
+.da-lk{font:600 12px system-ui,sans-serif;background:none;border:0;padding:0 2px;margin:0;min-height:0;color:var(--acc-ink,var(--ink));text-decoration:underline;cursor:pointer;align-self:flex-start}.da6>.da-lk{padding:4px 2px}
+.da-pk{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:8px;overflow:hidden}.da-pk span{display:flex;border-top:1px solid var(--line)}.da-pk span:first-child{border-top:0}.da-pk button{flex:1;text-align:left;font:14px/1.3 system-ui,sans-serif;background:var(--card);color:var(--ink);border:0;padding:10px;margin:0;cursor:pointer}.da-pk .x{flex:none;width:44px;text-align:center;color:var(--mut)}
+.da-ed{display:grid;grid-template-columns:1fr 1fr;gap:6px}.da-ed[hidden]{display:none}.da-ed label,.da-ln label,.da-tl{display:flex;flex-direction:column;gap:2px;font-size:12px;color:var(--mut);min-width:0;margin:0}.da-eb{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr 1.4fr 1.4fr;gap:6px}
+.da-eb button,.da-bt{min-height:40px;font:600 13px system-ui,sans-serif;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);cursor:pointer;margin:0;padding:0 8px}.da-eb button:disabled{opacity:.35}.da6 .da-eb .da-del{font-size:13px!important;margin:0}
+.da-bar{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}.da-bar.two{grid-template-columns:2fr 1fr}.da-bt.main{background:var(--ink);color:var(--card);border-color:var(--ink)}.da6 .da-per{margin:0;gap:6px}
+.da-ps{display:grid;gap:6px}
+.da-fm{border:1px solid var(--line);border-radius:10px;padding:10px;display:grid;grid-template-columns:minmax(0,1fr);gap:10px}.da-fr{display:flex;flex-direction:column;gap:4px;min-width:0}.da-fr>span{font-size:12px;font-weight:600;color:var(--mut)}.da-ch{display:flex;flex-wrap:wrap;gap:5px}.da-ch button,.da-ch input{flex:1 0 auto;min-height:36px;min-width:36px;box-sizing:border-box;font:14px system-ui,sans-serif;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);padding:0 9px;margin:0}.da-ch button{cursor:pointer}.da-ch input{flex:1 1 46px;width:46px;min-width:46px;font-size:16px}.da-ch button[aria-pressed=true]{background:var(--ink);color:var(--card);border-color:var(--ink)}
+.da-ln{display:flex;gap:8px;align-items:flex-end}.da-ln label{flex:1}.da-ln input[type=checkbox]{width:22px;height:22px;margin:0 0 9px;flex:none}.da6 :is(.da-ln,.da-tl) input:not([type=checkbox]){font-weight:400;font-size:16px}
+.da6 .da-t{font:15px/1.4 system-ui,sans-serif;overflow:hidden;padding:10px}
+.da-fm .da-ch input{min-height:36px!important;height:36px!important}.da-fm .da-ch button{min-width:30px;padding:0 6px}
+.da-fm .da-ch input{padding:0 5px!important;font-size:16px!important;text-align:center}.da-fm .da-ch input::placeholder{font-size:13px}.da-rigs>.da-n{padding:8px}
+.da-r:not(.off) .da-m{display:none}.da6 .da-ft input::placeholder{opacity:.9}
 </style>
 </body></html>
