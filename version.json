@@ -1,5 +1,5 @@
 {
- "build": "4.1.473",
+ "build": "4.1.475",
  "date": "2026-12-26",
  "fn": [
   "FN: Setup main screen redesigned. The hole card shows status, rig, logged depth, EOH and progress with a Continue logging button. The sections are in two groups and show what is already filled in.",
@@ -326,6 +326,12 @@
   "All phones and Desktop Studio should update together, and keep the phone on automatic date and time."
  ],
  "ds": [
+  "Team Overview is now a rig board: one row per rig, with its geologist and its core checkers side by side. A geologist who covers two rigs shows on both, with the other rig named.",
+  "Every name has a check for present and an X for absent. Absent people turn red and are counted and listed. Mark all present fills in a whole shift. Marks are kept by day.",
+  "Switch between On duty now, Next shift and Whole day. Absent, On leave, Rest day, Double bookings and the core checker checklist are below the board.",
+  "Leave calendar: add your own type under More, with a name, a symbol and a colour, for example Core House Duty, CHD. The symbol is suggested from the name.",
+  "For each type you choose if the person can still take a rig shift that day. If not, auto-fill uses a reliever and the checks warn you.",
+  "Your types work in both team schedules, in uploaded leave files and in the saved leaves file. Changing a symbol updates the days already painted.",
   "Team schedule: full screen for the calendar. Click Full screen or press F, Esc to leave. The whole month fits without scrolling sideways.",
   "Schedule problems are now one line with a count for each kind. Click a kind to see only that one in the calendar.",
   "Each kind has its own colour and mark: double booked is red (2×), on leave is purple (L), no rest is orange (R), half day is blue (½). A slot with two problems shows both.",
