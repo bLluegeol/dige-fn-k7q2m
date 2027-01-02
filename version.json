@@ -1,5 +1,5 @@
 {
- "build": "4.1.481",
+ "build": "4.1.482",
  "date": "2026-12-26",
  "fn": [
   "FN: Setup main screen redesigned. The hole card shows status, rig, logged depth, EOH and progress with a Continue logging button. The sections are in two groups and show what is already filled in.",
@@ -326,6 +326,9 @@
   "All phones and Desktop Studio should update together, and keep the phone on automatic date and time."
  ],
  "ds": [
+  "Leapfrog simplified lithology: the built-in rules now come from lithology_UGP.csv (holes SPDH-26-017 to 035). HBX stays HBX, BX stays BX, SLT stays SLT, and new codes such as VC/MST, BLT/VC, MRO, OSW, ANP and ANY have rules.",
+  "When a rock was simplified in different ways over time, the newest hole decides. Train from CSV now works the same way.",
+  "Devices that still use the older built-in rules are updated by themselves. Rules you typed and Simplified values you typed stay.",
   "Safety copy: all logs are now also kept, packed small, in a separate storage box that the phone does not clear together with the app's database. It is updated within about a minute after a change and when you leave the app.",
   "If the phone clears the database, the app restores the logs from the safety copy by itself at the next start and tells you.",
   "Storage window: shows the time of the safety copy and has a Save backup file button. Emergency backups also lists the safety copy.",

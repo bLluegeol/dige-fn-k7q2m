@@ -4982,7 +4982,7 @@ return{DEF:DEF,KS:KS,DP:DP,X:X,STD:STD,RULES:RULES,RF:RF,ENE:ENE,rule:rule,setRu
  </div></div><aside class="hm-mods" aria-label="Modules"><div class="hm-modh">Modules</div><button type="button" class="hm-md" data-open="dk:table"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v12c0 1.7 3.1 3 7 3s7-1.3 7-3V6M5 12c0 1.7 3.1 3 7 3s7-1.3 7-3"/></svg><span><b>Database</b><small>Every table, filter and export</small></span></button><button type="button" class="hm-md" data-open="dk:map"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2z"/><path d="M9 4v14M15 6v14"/></svg><span><b>Plan map</b><small>Collars and hole status</small></span></button><button type="button" class="hm-md" data-open="dk:sec"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17l5-6 4 3 5-8 4 5"/><path d="M3 21h18"/></svg><span><b>Section map</b><small>Lithology, assay, callouts</small></span></button><button type="button" class="hm-md" data-open="dk:d3"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z"/><path d="M12 12l8-4.5M12 12L4 7.5M12 12v9"/></svg><span><b>3D view</b><small>Topography, slice, clip</small></span></button><button type="button" class="hm-md" data-open="dk:strip"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V4M4 20h16"/><path d="M8 16l4-5 3 3 5-7"/></svg><span><b>Logs and charts</b><small>Strip logs, plots, histograms</small></span></button><button type="button" class="hm-md" data-open="dk:qa"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12l3 3 5-6"/></svg><span><b>Data checks</b><small>Gaps, overlaps, coordinates</small></span></button></aside></div>
  <div class="hm-dbot">
   <div class="hm-dlinks"><button type="button" data-open="dk:table">Attribute table</button><button type="button" data-open="dk:map">Plan map</button><button type="button" data-open="dk:strip">Strip logs</button><button type="button" data-open="dk:cross">Cross plot</button><button type="button" data-open="dk:hist">Histogram</button></div>
-  <span class="hm-dver">v4.1.481</span>
+  <span class="hm-dver">v4.1.482</span>
   <button type="button" class="hm-updb" data-upd="1">Check for updates</button>
   <button type="button" class="hm-stob" data-sto="1">Storage</button>
   <button type="button" class="hm-ppcb" data-sheet="hm-s-ppc">Pre-release build by PPC</button>
@@ -5015,7 +5015,7 @@ return{DEF:DEF,KS:KS,DP:DP,X:X,STD:STD,RULES:RULES,RF:RF,ENE:ENE,rule:rule,setRu
 </main>
 
 <footer class="hm-foot"><b>Drill core logging and data capture tool</b><br><span>Data correlation: every log, survey and photo seen as one hole</span></footer>
-<div class="hm-ver" id="hm-ver"><div class="hm-vact"><button type="button" class="hm-updb" data-upd="1">Check for updates</button><button type="button" class="hm-stob hm-inst" data-inst="1" hidden>Install app</button><button type="button" class="hm-stob" data-sto="1">Storage</button></div><div class="hm-vmeta"><span>v4.1.481</span><i aria-hidden="true">·</i><button type="button" class="hm-ppcb" data-sheet="hm-s-ppc">beta</button></div></div>
+<div class="hm-ver" id="hm-ver"><div class="hm-vact"><button type="button" class="hm-updb" data-upd="1">Check for updates</button><button type="button" class="hm-stob hm-inst" data-inst="1" hidden>Install app</button><button type="button" class="hm-stob" data-sto="1">Storage</button></div><div class="hm-vmeta"><span>v4.1.482</span><i aria-hidden="true">·</i><button type="button" class="hm-ppcb" data-sheet="hm-s-ppc">beta</button></div></div>
 
 <style>
 #hm-s-ppc{background:transparent;border:0;padding:0;max-width:none;width:auto;overflow:visible;color:#241c14;box-shadow:none;inset:0;margin:auto;max-height:none;border-radius:0}
@@ -5129,7 +5129,7 @@ html[data-dev="desktop"] .hm-d9l .hm-dc h1::after{content:"";display:block;width
  <div class="ppc-r"><span>Off duty</span><p>Kailan?</p></div>
  <div class="ppc-r"><span>Motto</span><p>Be kind.</p></div>
   <div class="ppc-r"><span>Full name</span><p>Patrick Paul Odiamar Celso</p></div>
- <div class="ppc-ft"><span>#001</span><span>Pre-release build v4.1.481</span><span>DiGe-FN</span></div>
+ <div class="ppc-ft"><span>#001</span><span>Pre-release build v4.1.482</span><span>DiGe-FN</span></div>
  <div class="ppc-hint">Tap to flip back</div>
 </div></div>
 </div></div>
@@ -10818,7 +10818,7 @@ function pkOrdTxt(n){return["1st","2nd","3rd"][n-1]||"1st"}
  runs.forEach(function(r){sp(r.IN.from,r.IN.to)});Object.keys(gt.rows).forEach(function(t){gt.rows[t].forEach(function(r){if(r.from!==undefined)sp(r.from,r.to);else sp(r.depth,r.depth)})});
  if(hi2<0){pkStop(ALL?"Nothing logged yet":"Nothing in this shift",ALL?("No runs or geotechnical rows are saved for "+hole+" yet."):("No runs for "+hole+" match the date "+day+" and shift "+n+" set in Setup \u203a Log Details. Check the date and shift there, or use <b>Save shift packet (all interval)</b> instead."));return null}
  /*PKALLDATA: a packet carries every Desktop Studio browser table for the hole (runs incl. Leapfrog codes, hole details and survey, geotech, rod tally, assay, rig activities, rig lookups).*/var tl=TALLY.filter(function(x){return hk(x.hole)===k});delete hi.rem;
- return window.dgPkM({app:"DiGe-FN",kind:"shift-packet",schema:1,scope:IMP?"allimp":ALL?"all":"shift",ver:(window.DG_BUILD||"4.1.481"),exported:new Date().toISOString(),date:day,shift:n,logger:lg,hole:hole,from:lo,to:hi2,hi:hi,runs:runs,tally:tl,geotech:gt,rigact:raForHole(k),riglk:raLkCopy(),assay:pkAssay(k),asel:pkAsel(),lfrules:LFR,aydb:window.__ayPk?window.__ayPk(k):undefined,kbn:window.__kbPk?window.__kbPk():undefined,secs:window.__scPk?window.__scPk():undefined})}
+ return window.dgPkM({app:"DiGe-FN",kind:"shift-packet",schema:1,scope:IMP?"allimp":ALL?"all":"shift",ver:(window.DG_BUILD||"4.1.482"),exported:new Date().toISOString(),date:day,shift:n,logger:lg,hole:hole,from:lo,to:hi2,hi:hi,runs:runs,tally:tl,geotech:gt,rigact:raForHole(k),riglk:raLkCopy(),assay:pkAssay(k),asel:pkAsel(),lfrules:LFR,aydb:window.__ayPk?window.__ayPk(k):undefined,kbn:window.__kbPk?window.__kbPk():undefined,secs:window.__scPk?window.__scPk():undefined})}
 function pkAssay(k){try{return asFor(k).map(function(x){return JSON.parse(JSON.stringify(x))})}catch(e){return[]}}
 function pkAsel(){try{return JSON.parse(JSON.stringify(ASEL||[]))}catch(e){return[]}}
 /*ESCHK*/
@@ -11048,7 +11048,7 @@ function dkImpAsk(){var go=function(){var i=document.getElementById("dk-fpk");if
  var rows="";try{rows=((DK.data&&DK.data.holes)||[]).map(function(h){var c=Math.max(pkAftCut(h._h)||0,pkGtCut(h._h)||0);return c>0?'<tr><td style="padding:1px 14px 1px 0">'+dkE(h.hole)+'</td><td style="text-align:right">'+dkFmt(c)+' m</td></tr>':""}).join("")}catch(e){}
  var lb='display:flex;gap:8px;align-items:center;margin:9px 0;cursor:pointer';
  var d=window.dgm({title:"Import packets",sub:"Choose what to bring in from the file.",html:'<label style="'+lb+'"><input type="radio" name="pkm" value="new" checked> <span><b>Only new depths</b>: data after the last depth already saved here, so nothing overlaps or repeats</span></label><label style="'+lb+'"><input type="radio" name="pkm" value="at"> <span>Only data from this depth down: <input type="number" step="any" min="0" class="dgi" data-pkd style="width:90px"> m</span></label><label style="'+lb+'"><input type="radio" name="pkm" value="all"> <span>Everything in the file</span></label>'+(rows?'<div style="margin-top:10px;font-size:12px;opacity:.85"><b>Last depth saved here, per hole</b><table style="margin-top:4px">'+rows+'</table></div>':""),btns:[{t:"Cancel"},{t:"Choose file",p:1,keep:1,fn:function(){var m=(d.querySelector("input[name=pkm]:checked")||{}).value||"all";window.PKAFTD=null;if(m==="new")window.PKAFT=Date.now();else if(m==="at"){var v=parseFloat((d.querySelector("[data-pkd]")||{}).value);if(isNaN(v)||v<0){dkMsg("Type the depth in metres to import from.",1);return}window.PKAFT=Date.now();window.PKAFTD=v}d.close();d.remove();go()}}]})}
-/*PKASK 4.1.481: an import never removes or silently leaves out a row because of a delete marker: it asks first*/
+/*PKASK 4.1.482: an import never removes or silently leaves out a row because of a delete marker: it asks first*/
 var PKHELD=[],PKDELQ=[];
 function pkAsk(){var H=PKHELD,D=PKDELQ;PKHELD=[];PKDELQ=[];if(!H.length&&!D.length)return;
  var NM={runs:"geological log",tally:"rod tally",assay:"assay",ra:"rig activity",gl:"geotechnical"};
@@ -11091,11 +11091,11 @@ window.pkExport=pkExport;window.pkImport=pkImport;
 /*GTMODE*/window.GFORM=(function(){try{return localStorage.getItem("gt_lm")==="f"}catch(e){return false}})();window.GSV=function(f){return f?"<svg viewBox='0 0 24 24' width='20' height='20' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round' aria-hidden='true'><path d='M2 9l10-5 10 5-10 5z'/><path d='M6 11v5c2 2 10 2 12 0v-5M22 9v6'/></svg>":"<svg viewBox='0 0 24 24' width='20' height='20' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round' aria-hidden='true'><rect x='5' y='4' width='14' height='17' rx='2'/><path d='M9 4V3h6v1M8.5 10h7M8.5 14h7M8.5 18h4'/></svg>"};(function(){function sync(){var f=document.querySelector("#geot iframe");try{var w=f&&f.contentWindow;if(w&&typeof w.geoMode==="function"){var want=!window.GFORM;var _ae=w.document&&w.document.activeElement;if(w.GEO_TRAIN!==want&&!(_ae&&/^(INPUT|TEXTAREA|SELECT)$/.test(_ae.tagName)))w.geoMode(want)}}catch(e){}}
  setInterval(sync,400);sync()})();
 /*LFRULES*/
-/* Leapfrog › Simplified: learned rules Lithology1 (+ optional Lithology2) → Simplified. Built in from trainer.csv (holes SPDH-26-017 to 024);
+/* Leapfrog › Simplified: learned rules Lithology1 (+ optional Lithology2) → Simplified. Built in from lithology_UGP.csv (holes SPDH-26-017 to 035);
    retrain from any CSV with holeid/from/to/lithology1/lithology2/Simplified columns. A Simplified typed on an interval always wins over the rules. */
-var LFRDEF=[{"l1":"AND","l2":"","s":"VCA","n":1,"p":100},{"l1":"BLT","l2":"","s":"BLT","n":33,"p":100},{"l1":"BLT1","l2":"","s":"BLT","n":3,"p":100},{"l1":"BLT2","l2":"","s":"BLT","n":25,"p":96},{"l1":"BX","l2":"","s":"CGL","n":4,"p":100},{"l1":"BXL","l2":"","s":"CGL","n":1,"p":100},{"l1":"CGL","l2":"","s":"CGL","n":57,"p":98},{"l1":"CMS","l2":"","s":"MST","n":2,"p":100},{"l1":"FBX","l2":"","s":"FBX","n":9,"p":89},{"l1":"FLT","l2":"","s":"FLT","n":27,"p":100},{"l1":"FPY","l2":"","s":"FPY","n":4,"p":100},{"l1":"HBX","l2":"","s":"CGL","n":2,"p":50},{"l1":"LC","l2":"","s":"LC","n":3,"p":67},{"l1":"LST","l2":"","s":"LST","n":33,"p":100},{"l1":"LST2","l2":"","s":"LST","n":1,"p":100},{"l1":"MRO","l2":"","s":"LST","n":1,"p":100},{"l1":"MST","l2":"","s":"MST","n":102,"p":96},{"l1":"OBN","l2":"","s":"OBN","n":3,"p":100},{"l1":"SEDS","l2":"","s":"SEDS","n":25,"p":100},{"l1":"SHR","l2":"","s":"FLT","n":5,"p":80},{"l1":"SLT","l2":"","s":"SST","n":13,"p":69},{"l1":"SST","l2":"","s":"SST","n":39,"p":79},{"l1":"TUF","l2":"","s":"VCA","n":7,"p":43},{"l1":"VBX","l2":"","s":"CGL","n":2,"p":100},{"l1":"VC","l2":"","s":"VCA","n":84,"p":96},{"l1":"VCA","l2":"","s":"VCA","n":74,"p":95},{"l1":"VCB","l2":"","s":"VCA","n":3,"p":100},{"l1":"VC","l2":"CGL","s":"CGL","n":1,"p":100}];
-var LFRSRC0="trainer.csv (built in, 563 intervals)";
-var LFR=(function(){var o=null;try{o=JSON.parse(localStorage.getItem("gl_lfrules")||"null")}catch(e){}if(!o||!Array.isArray(o.rules))o={rules:JSON.parse(JSON.stringify(LFRDEF)),src:LFRSRC0};return o})();
+var LFRDEF=[{"l1":"AND","l2":"","s":"VCA","n":5,"p":80},{"l1":"ANP","l2":"","s":"ANP","n":2,"p":100},{"l1":"ANY","l2":"","s":"ANY","n":1,"p":100},{"l1":"BLT","l2":"","s":"BLT","n":282,"p":100},{"l1":"BLT/VC","l2":"","s":"BLT/VC","n":10,"p":70},{"l1":"BLT1","l2":"","s":"BLT","n":7,"p":100},{"l1":"BLT2","l2":"","s":"BLT","n":100,"p":100},{"l1":"BX","l2":"","s":"BX","n":17,"p":71},{"l1":"BXL","l2":"","s":"BX","n":4,"p":100},{"l1":"CGL","l2":"","s":"CGL","n":61,"p":100},{"l1":"CMS","l2":"","s":"MST","n":30,"p":100},{"l1":"COL","l2":"","s":"COL","n":1,"p":100},{"l1":"DAC","l2":"","s":"BLT","n":1,"p":100},{"l1":"FBX","l2":"","s":"FBX","n":70,"p":99},{"l1":"FLT","l2":"","s":"FLT","n":73,"p":100},{"l1":"FPY","l2":"","s":"FPY","n":61,"p":100},{"l1":"HBX","l2":"","s":"HBX","n":16,"p":88},{"l1":"LC","l2":"","s":"LC","n":22,"p":100},{"l1":"LST","l2":"","s":"LST","n":160,"p":100},{"l1":"LST/MST","l2":"","s":"SEDS","n":8,"p":88},{"l1":"LST2","l2":"","s":"LST","n":1,"p":100},{"l1":"MRO","l2":"","s":"MRO","n":8,"p":38},{"l1":"MST","l2":"","s":"MST","n":156,"p":98},{"l1":"MST/SLT","l2":"","s":"SEDS","n":7,"p":86},{"l1":"OBN","l2":"","s":"OBN","n":6,"p":100},{"l1":"OSW","l2":"","s":"OSW","n":10,"p":100},{"l1":"SED","l2":"","s":"SEDS","n":1,"p":100},{"l1":"SEDS","l2":"","s":"SEDS","n":1,"p":100},{"l1":"SHR","l2":"","s":"FLT","n":8,"p":100},{"l1":"SLT","l2":"","s":"SLT","n":39,"p":23},{"l1":"SLT/SST","l2":"","s":"SEDS","n":1,"p":100},{"l1":"SST","l2":"","s":"SST","n":31,"p":100},{"l1":"SST/MST","l2":"","s":"SEDS","n":2,"p":100},{"l1":"SST/SLT/MST","l2":"","s":"SEDS","n":7,"p":100},{"l1":"SWX","l2":"","s":"VCA","n":1,"p":100},{"l1":"TUF","l2":"","s":"TUF","n":10,"p":20},{"l1":"VBX","l2":"","s":"HBX","n":13,"p":46},{"l1":"VC","l2":"","s":"VCA","n":558,"p":99},{"l1":"VC/MST","l2":"","s":"SEDS","n":28,"p":18},{"l1":"VCA","l2":"","s":"VCA","n":20,"p":100},{"l1":"VCB","l2":"","s":"BX","n":8,"p":38},{"l1":"BXL","l2":"MST","s":"LST","n":2,"p":100},{"l1":"HBX","l2":"BLT2","s":"CGL","n":1,"p":100},{"l1":"VC","l2":"CGL","s":"CGL","n":1,"p":100},{"l1":"VC","l2":"MST","s":"SEDS","n":16,"p":50},{"l1":"VC","l2":"SLT","s":"SEDS","n":7,"p":57}];
+var LFRSRC0="lithology_UGP.csv (built in, 2113 intervals)";
+var LFR=(function(){var o=null;try{o=JSON.parse(localStorage.getItem("gl_lfrules")||"null")}catch(e){}if(!o||!Array.isArray(o.rules))o={rules:JSON.parse(JSON.stringify(LFRDEF)),src:LFRSRC0};else if(/\(built in,/.test(o.src||"")&&o.src!==LFRSRC0){/*the older built-in set is replaced; rules typed by the user stay*/var K=function(r){return String(r.l1||"").trim().toUpperCase()+"|"+String(r.l2||"").trim().toUpperCase()},mn=o.rules.filter(function(r){return r&&r.m}),h={};mn.forEach(function(r){h[K(r)]=1});o={rules:JSON.parse(JSON.stringify(LFRDEF)).filter(function(r){return!h[K(r)]}).concat(mn),src:LFRSRC0}}return o})();
 function lfSave(){try{localStorage.setItem("gl_lfrules",JSON.stringify(LFR))}catch(e){}}
 function lfN(s){return String(s==null?"":s).trim().toUpperCase()}
 /*LFSEDS: built-in rule. Two different sedimentary rocks (Lithology 1 and 2, for example MST with LST), or one interbedded entry like SLT/MST, simplify to SEDS. A rule you type for that exact pair still wins.*/
@@ -11107,15 +11107,24 @@ var LFC={MST:"#d3ec66",OBN:"#87640a",SEDS:"#fee59a",SHR:"#172fed",SLT:"#ffe896",
 function lfCode(r){var R=RUNS[r._ri],IN=(R&&R.IN)||{};return String(lfSimpOf(IN,r.rock,r.rock2)||"").trim()}
 function lfCol(c){return csCol(c)||LFC[c]||"#8d8d88"}
 /*LFAUTO: Leapfrog Lithology1 / Lithology2 / Simplified follow the geological log automatically. A value typed in the Leapfrog table is kept on that interval (IN.lf_l1, lf_l2, lf_simp); clearing the cell returns it to automatic*/function lfL1(IN,rock){return(IN&&IN.lf_l1!=null&&IN.lf_l1!=="")?IN.lf_l1:(rock||"")}function lfL2(IN,rock2){return(IN&&IN.lf_l2!=null&&IN.lf_l2!=="")?IN.lf_l2:(rock2||"")}function lfSimpOf(IN,rock,rock2){rock=lfL1(IN,rock);rock2=lfL2(IN,rock2);return(IN&&IN.lf_simp!=null&&IN.lf_simp!=="")?IN.lf_simp:(lfRule(rock,rock2)||rock||"")}
-function lfTrain(rows){var by={},pr={};rows.forEach(function(r){var l1=lfN(r.l1),l2=lfN(r.l2),s=lfN(r.s);if(!l1||!s)return;var L=Math.max(0,+r.len||0),a=by[l1]=by[l1]||{};a[s]=a[s]||[0,0];a[s][0]+=L;a[s][1]++;if(l2){var k=l1+"|"+l2,b=pr[k]=pr[k]||{};b[s]=b[s]||[0,0];b[s][0]+=L;b[s][1]++}});
- var best=function(d){var ks=Object.keys(d).sort(function(x,y){return(Math.round(d[y][0]*1e4)-Math.round(d[x][0]*1e4))||(d[y][1]-d[x][1])}),t=0;ks.forEach(function(k){t+=d[k][1]});return{s:ks[0],c:d[ks[0]][1],t:t}};
- var out=[];Object.keys(by).sort().forEach(function(k){var b=best(by[k]);out.push({l1:k,l2:"",s:b.s,n:b.t,p:Math.round(b.c/b.t*100)})});
- Object.keys(pr).sort().forEach(function(k){var q=k.split("|"),b=best(pr[k]);if(b.s!==best(by[q[0]]).s)out.push({l1:q[0],l2:q[1],s:b.s,n:b.t,p:Math.round(b.c/b.t*100)})});return out}
+/*LFNEW: when one rock has been simplified in more than one way over time, the newest hole decides (a tie goes to the hole before it). Without a hole column the longest total length decides, as before.*/
+function lfTrain(rows){var R=[];rows.forEach(function(r){var l1=lfN(r.l1),l2=lfN(r.l2),s=lfN(r.s);if(!l1||!s||/VERF|VERIF|^TBD$/.test(l1))return;R.push({l1:l1,l2:l2,s:s,h:lfN(r.h),len:Math.max(0,+r.len||0)})});
+ var grp=function(f){var o={};R.forEach(function(r){var k=f(r);if(k!=null)(o[k]=o[k]||[]).push(r)});return o};
+ var top=function(a,f){var d={};a.forEach(function(r){d[r.s]=(d[r.s]||0)+f(r)});var k=Object.keys(d).sort(function(x,y){return d[y]-d[x]});return k.length<2||d[k[0]]-d[k[1]]>1e-6?k[0]:null};
+ var best=function(a){var H={},s=null;a.forEach(function(r){if(r.h)H[r.h]=1});var hs=Object.keys(H).sort(function(x,y){return y.localeCompare(x,undefined,{numeric:true})});
+  for(var i=0;i<hs.length&&!s;i++)s=top(a.filter(function(r){return r.h===hs[i]}),function(){return 1});
+  s=s||top(a,function(r){return r.len})||top(a,function(){return 1})||a[0].s;var c=a.filter(function(r){return r.s===s}).length;return{s:s,t:a.length,p:Math.round(c/a.length*100),h:hs[0]||""}};
+ var all=grp(function(r){return r.l1}),one=grp(function(r){return r.l2?null:r.l1}),pr=grp(function(r){return r.l2?r.l1+"|"+r.l2:null}),B={},out=[];
+ Object.keys(all).sort().forEach(function(k){var b=B[k]=best(one[k]||all[k]);out.push({l1:k,l2:"",s:b.s,n:b.t,p:b.p})});
+ Object.keys(pr).sort().forEach(function(k){var q=k.split("|"),b=best(pr[k]);if(b.s===B[q[0]].s||b.s==="SEDS"&&lfSedMix(q[0],q[1]))return;
+  /*the pair only repeats what the single rock was called in that hole at that time: no rule of its own*/
+  var w=(one[q[0]]||[]).filter(function(r){return r.h&&r.h===b.h});if(w.length&&top(w,function(){return 1})===b.s)return;
+  out.push({l1:q[0],l2:q[1],s:b.s,n:b.t,p:b.p})});return out}
 function lfCSV(t){var out=[],row=[],f="",q=false;t=String(t||"").replace(/^﻿/,"");for(var i=0;i<t.length;i++){var c=t[i];if(q){if(c==='"'){if(t[i+1]==='"'){f+='"';i++}else q=false}else f+=c}else if(c==='"')q=true;else if(c===","){row.push(f);f=""}else if(c==="\n"||c==="\r"){if(c==="\r"&&t[i+1]==="\n")i++;row.push(f);f="";if(row.some(function(x){return x!==""}))out.push(row);row=[]}else f+=c}row.push(f);if(row.some(function(x){return x!==""}))out.push(row);return out}
 function lfTrainCSV(text,name){var R=lfCSV(text);if(R.length<2)return{err:"That file has no rows."};var h=R[0].map(function(x){return String(x).trim().toLowerCase().replace(/[\s_]/g,"")}),ix=function(){for(var i=0;i<arguments.length;i++){var j=h.indexOf(arguments[i]);if(j>=0)return j}return-1};
- var cF=ix("from"),cT=ix("to"),c1=ix("lithology1","lith1","rock1","rock"),c2=ix("lithology2","lith2","rock2"),cS=ix("simplified","simp","simplifiedlith","lithsimplified");
+ var cH=ix("holeid","hole","bhid","dhid"),cF=ix("from"),cT=ix("to"),c1=ix("lithology1","lith1","rock1","rock"),c2=ix("lithology2","lith2","rock2"),cS=ix("simplified","simp","simplifiedlith","lithsimplified");
  if(c1<0||cS<0)return{err:"Needs Lithology1 and Simplified columns (like holeid, from, to, lithology1, lithology2, k_ilr, k_clr, Simplified)."};
- var rows=[],skip=0;R.slice(1).forEach(function(r){var l1=lfN(r[c1]),s=lfN(r[cS]);if(!l1||!s){skip++;return}var L=cF>=0&&cT>=0?(parseFloat(r[cT])-parseFloat(r[cF])):1;rows.push({l1:l1,l2:c2>=0?r[c2]:"",s:s,len:isNaN(L)?0:L})});
+ var rows=[],skip=0;R.slice(1).forEach(function(r){var l1=lfN(r[c1]),s=lfN(r[cS]);if(!l1||!s){skip++;return}var L=cF>=0&&cT>=0?(parseFloat(r[cT])-parseFloat(r[cF])):1;rows.push({l1:l1,l2:c2>=0?r[c2]:"",s:s,h:cH>=0?r[cH]:"",len:isNaN(L)?0:L})});
  if(!rows.length)return{err:"No rows had both Lithology1 and Simplified."};
  var tr=lfTrain(rows),man=LFR.rules.filter(function(r){return r.m&&lfN(r.l1)}),key=function(r){return lfN(r.l1)+"|"+lfN(r.l2)},mk={};man.forEach(function(r){mk[key(r)]=1});
  LFR={rules:tr.filter(function(r){return!mk[key(r)]}).concat(man),src:(name||"CSV")+" ("+rows.length+" intervals, "+dkIso(new Date())+")"};lfSave();
@@ -17223,7 +17232,7 @@ function schOpen(view){SCHOV=view==="ov"?1:0;var d=schEl();try{ccSchClose()}catc
 function schClose(){var d=document.getElementById("sch");if(!d||d.hidden)return;d.hidden=true;document.body.classList.remove("dvon","schon");var b=document.getElementById("m_sch");if(b)b.setAttribute("aria-selected","false");SCHMSG=null}
 window.schOpen=schOpen;window.schClose=schClose;window.schImportObj=schImportObj;
 /* ---- Home screen: my next shift ---- */
-/*SCHCARD 4.1.481: Home schedule card = colour header band. Colour comes from the shift start time (day 4 AM-noon amber, evening noon-7 PM orange-red, night indigo). Display only, reads the same schedule data as before.*/
+/*SCHCARD 4.1.482: Home schedule card = colour header band. Colour comes from the shift start time (day 4 AM-noon amber, evening noon-7 PM orange-red, night indigo). Display only, reads the same schedule data as before.*/
 function schTone(s){var m=schMin(s.tf),h=m==null?9:Math.floor(m/60);return h>=4&&h<12?[1,"DAY"]:h>=12&&h<19?[2,"EVENING"]:[3,"NIGHT"]}
 function schDur(ms){var m=Math.max(0,Math.round(ms/6e4)),h=Math.floor(m/60);return h?h+"h"+(m%60?" "+(m%60)+"m":""):(m%60)+"m"}
 function schT(t){return sch12(t).replace(/^(\d+) /,"$1:00 ")}
@@ -20698,7 +20707,7 @@ window.geotReset=function(){if(box){var f=box.querySelector("iframe");if(f)f.src
 var md=document.getElementById("mode");if(md)md.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest("button");if(!b)return;if(b.id==="m_geot")window.geotSet(true);else if(b.id==="m_field")window.geotSet(false)},true);
 var hm=document.getElementById("home");if(hm)hm.addEventListener("click",function(e){var x=e.target.closest&&e.target.closest("[data-open]");if(x)window.geotSet(x.getAttribute("data-open")==="geot")},true);
 
-/*DBSYNC0*/window.addEventListener("load",function(){setTimeout(function(){try{dgDbSync()}catch(e){}},1500)});/*UPDCHK*/(function(){var BUILD="4.1.481";window.DG_BUILD=BUILD;
+/*DBSYNC0*/window.addEventListener("load",function(){setTimeout(function(){try{dgDbSync()}catch(e){}},1500)});/*UPDCHK*/(function(){var BUILD="4.1.482";window.DG_BUILD=BUILD;
 var LSG=function(k){try{return localStorage.getItem(k)}catch(e){return null}},LSS=function(k,v){try{localStorage.setItem(k,v)}catch(e){}};
 function say(m){var b=document.querySelectorAll(".hm-updb");for(var i=0;i<b.length;i++){b[i].textContent=m}}
 function rst(){setTimeout(function(){var b=document.querySelectorAll(".hm-updb");for(var i=0;i<b.length;i++){b[i].textContent="Check for updates";b[i].disabled=false}},3000)}
@@ -22733,7 +22742,7 @@ function build(){cap();try{var p=document.getElementById("hm_palp");if(!p||!p.qu
 try{new MutationObserver(sync).observe(document.documentElement,{attributes:true,attributeFilter:["data-theme"]})}catch(e){}
 try{matchMedia("(prefers-color-scheme: dark)").addEventListener("change",sync)}catch(e){}
 setInterval(build,600);
-/*PALFLICK 4.1.481: the panel is rebuilt on every open without the switch row and the 600 ms timer added it later (panel opened short, then jumped taller). Add the row in the same frame the panel is rebuilt.*/
+/*PALFLICK 4.1.482: the panel is rebuilt on every open without the switch row and the 600 ms timer added it later (panel opened short, then jumped taller). Add the row in the same frame the panel is rebuilt.*/
 try{var pp0=document.getElementById("hm_palp");if(pp0)new MutationObserver(function(){build()}).observe(pp0,{childList:true})}catch(e){}
 })();
 
@@ -23643,7 +23652,7 @@ document.addEventListener("keydown",function(e){if(e.key==="Escape"&&!mp.hidden)
  function html(doc){return '<style>.shl-card{background:none!important;border:0!important;box-shadow:none!important;padding:0!important;gap:14px!important;width:min(340px,100%)!important;max-width:100%}.shl-bg{display:none!important}.shl-hero{position:relative;width:200px;height:200px;margin:0 auto 6px;display:flex;align-items:center;justify-content:center;flex:none}.shl-hero>svg:not(.shl-shd){width:170px!important;height:170px!important;max-width:none}.shl-shd{position:absolute;right:0;bottom:0;width:84px!important;height:84px!important;color:var(--ink);filter:none}.shl-hero .lg-f{fill:var(--hl,#D7DFE3);stroke:var(--acc,#718A9B);stroke-width:2;stroke-linejoin:round}.shl-hero .lg-s{fill:none;stroke:var(--acc,#718A9B);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}.shl-hero .lg-e{fill:var(--ink,#34434F)}.shl-hero .lg-h{fill:var(--card,#fff)}.shl-hero .lg-m{fill:none;stroke:var(--ink,#34434F);stroke-width:1.5;stroke-linecap:round}.shl-hero .lg-n{fill:none;stroke:var(--acc,#718A9B);stroke-width:1.2;stroke-linecap:round}#shl-main,#shl-gt{overflow:hidden}#sub.gtstep{display:none!important}</style><div class="shl-card" role="dialog" aria-label="Start shift first"><div class="shl-hero" aria-hidden="true">'+appIcon(doc)+'<svg class="shl-shd" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.5l8 3v5.5c0 4.7-3.2 8.6-8 10.5-4.8-1.9-8-5.8-8-10.5V5.5z" fill="var(--card)"/></svg></div><p class="shl-t">Start shift first</p><p class="shl-s">Logging is locked until a shift starts for this hole. Viewing and Visual still work.</p><button type="button" class="shl-go">Start shift</button></div>'}
  function curHole(){try{var c=window.dgHoleInfo&&window.dgHoleInfo();return c&&c.id?String(c.id):""}catch(e){return""}}
  function shiftOn(h){try{var d=window.dgLD&&window.dgLD.get(h);return !!(d&&d.on)}catch(e){return false}}
- /*LOCK 4.1.481: one rule for the shield and for Log run*/
+ /*LOCK 4.1.482: one rule for the shield and for Log run*/
  function lockOf(h){if(!h||!shiftOn(h))return{kind:"noshift"};try{return window.dgLD.lock(h)}catch(e){return null}}
  function geoFor(h){try{return window.dgLD.get(h).geo||window.dgLD.shGeo()}catch(e){return""}}
  function paint(o,h,lk){try{var t=o.querySelector(".shl-t"),s=o.querySelector(".shl-s"),b=o.querySelector(".shl-go"),al=o.querySelector(".shl-alt");if(!t||!s||!b)return;
@@ -23974,10 +23983,10 @@ function vbTab(){return document.querySelector('#bnav button[data-i="3"]')}
 function needField(){var c=document.body.classList;if(c.contains("geoton")||c.contains("schon")||c.contains("smon")||c.contains("pmon")||c.contains("dvon")||c.contains("ccschon"))return true;if(document.body.getAttribute("data-mode")!=="field")return true;var h=document.getElementById("home");if(h&&h.offsetParent!==null&&!h.hidden)return true;return false}
 var PEND=false;function act(){if(PEND)return"m_vb";var c=document.body.classList;if(c.contains("geoton"))return"m_geot";if(c.contains("schon")||c.contains("ccschon"))return"m_sch";if(c.contains("smon"))return"m_sm";if(c.contains("pmon"))return"m_pm";if(c.contains("dvon"))return"m_dsv";var t=vbTab();if(t&&t.classList.contains("on")&&document.body.getAttribute("data-mode")==="field")return"m_vb";return"m_field"}
 function mark(){trk();var a=act();IDS.forEach(function(id){var b=document.getElementById(id);if(!b)return;var on=id===a;if(on){if(!b.hasAttribute("data-act"))b.setAttribute("data-act","1")}else if(b.hasAttribute("data-act"))b.removeAttribute("data-act");if(id==="m_vb"&&b.getAttribute("aria-selected")!==String(on))b.setAttribute("aria-selected",String(on))})}
-var SYNC=false;function openVb(){var go=function(){var t=vbTab();if(t)t.click();PEND=false;later()};PEND=true;mark();if(needField()){var mf=document.getElementById("m_field");/*VBFLICK 4.1.481: from Geotechnical the overlay is gone as soon as Geological is clicked, so open Viber in the same tap instead of 120 ms later (Geological was painted in between)*/var geoOnly=document.body.classList.contains("geoton")&&!/\b(schon|smon|pmon|dvon|ccschon)\b/.test(document.body.className);SYNC=geoOnly;try{if(mf)mf.click()}finally{SYNC=false}if(geoOnly&&!document.body.classList.contains("geoton"))go();else setTimeout(go,120)}else go()}
+var SYNC=false;function openVb(){var go=function(){var t=vbTab();if(t)t.click();PEND=false;later()};PEND=true;mark();if(needField()){var mf=document.getElementById("m_field");/*VBFLICK 4.1.482: from Geotechnical the overlay is gone as soon as Geological is clicked, so open Viber in the same tap instead of 120 ms later (Geological was painted in between)*/var geoOnly=document.body.classList.contains("geoton")&&!/\b(schon|smon|pmon|dvon|ccschon)\b/.test(document.body.className);SYNC=geoOnly;try{if(mf)mf.click()}finally{SYNC=false}if(geoOnly&&!document.body.classList.contains("geoton"))go();else setTimeout(go,120)}else go()}
 vb.addEventListener("click",function(e){e.preventDefault();openVb()});
 var LAST="1";function trk(){var o=document.querySelector("#bnav button.on");if(o&&o.getAttribute("data-i")!=="3")LAST=o.getAttribute("data-i")}
-var mfb=document.getElementById("m_field");/*FLICKFIX 4.1.481: when Geological is tapped while the bottom nav still has Viber marked, go back to the previous tab first so Viber never flashes*/if(mfb)mfb.addEventListener("click",function(){try{if(PEND)return;var t3=vbTab();if(t3&&t3.classList.contains("on")){var tl=document.querySelector('#bnav button[data-i="'+LAST+'"]');if(tl&&LAST!=="3")tl.click()}}catch(x){}},true);if(mfb)mfb.addEventListener("click",function(){if(SYNC)return;setTimeout(function(){if(act()==="m_vb"){var t=document.querySelector('#bnav button[data-i="'+LAST+'"]');if(t)t.click();later()}},60)});
+var mfb=document.getElementById("m_field");/*FLICKFIX 4.1.482: when Geological is tapped while the bottom nav still has Viber marked, go back to the previous tab first so Viber never flashes*/if(mfb)mfb.addEventListener("click",function(){try{if(PEND)return;var t3=vbTab();if(t3&&t3.classList.contains("on")){var tl=document.querySelector('#bnav button[data-i="'+LAST+'"]');if(tl&&LAST!=="3")tl.click()}}catch(x){}},true);if(mfb)mfb.addEventListener("click",function(){if(SYNC)return;setTimeout(function(){if(act()==="m_vb"){var t=document.querySelector('#bnav button[data-i="'+LAST+'"]');if(t)t.click();later()}},60)});
 function fit(){mark();var s=document.getElementById(act());if(!s)return;var sc=document.getElementById("dg-strip")||m,p=sc.getBoundingClientRect(),r=s.getBoundingClientRect();
  if(r.left<p.left+4)sc.scrollLeft-=(p.left+4-r.left);else if(r.right>p.right-4)sc.scrollLeft+=(r.right-p.right+4)}
 function later(){mark();fit();setTimeout(fit,320)}
@@ -24849,7 +24858,7 @@ function fit(){try{var o=document.getElementById("fr-ov");if(!o||!o.getAttribute
 function closeIt(){var o=document.getElementById("fr-ov");if(!o)return;var bs=o.querySelectorAll(".fr-h button");var c=bs.length?bs[bs.length-1]:null;if(c)c.click();else{o.remove();document.documentElement.style.overflow=""}}
 document.addEventListener("click",function(ev){var t=ev.target;if(t&&t.closest&&t.closest("#navbar,#bnav")&&document.getElementById("fr-ov"))closeIt()},true);
 new MutationObserver(fit).observe(document.body,{childList:true});window.addEventListener("resize",fit);setInterval(fit,250)})();</script>
-<style id="tb2-css">/*TB2 4.1.481: phone top bar (under 900 px). Display only: same buttons, same ids, same handlers. One row: Home, 4 slots, More, Settings. More swaps the slots between the tab set and the tool set.*/
+<style id="tb2-css">/*TB2 4.1.482: phone top bar (under 900 px). Display only: same buttons, same ids, same handlers. One row: Home, 4 slots, More, Settings. More swaps the slots between the tab set and the tool set.*/
 #tb2-more{display:none}
 @media (max-width:899px){
 #navbar#navbar#navbar.tb2 {column-gap:2px!important;align-items:center;padding-left:4px!important;padding-right:4px!important}
@@ -24943,7 +24952,7 @@ setTimeout(fit,50);setTimeout(fit,600);setTimeout(fit,2500);try{if(window.Resize
 follow();paint();fit();
 }catch(e){try{console.error("tb2 top bar",e)}catch(x){}}})();
 </script>
-<style id="hmflat-css">/*HMFLAT 4.1.481: Home header shows ONE flat button (the theme and colour panel button). The mini dark switch and the capsule look are hidden, the four coloured squares are replaced by a one-colour icon. Display only: same button, same handlers, the panel still holds the dark/light switch and the palettes.*/
+<style id="hmflat-css">/*HMFLAT 4.1.482: Home header shows ONE flat button (the theme and colour panel button). The mini dark switch and the capsule look are hidden, the four coloured squares are replaced by a one-colour icon. Display only: same button, same handlers, the panel still holds the dark/light switch and the palettes.*/
 html:not([data-dev="desktop"]) #home .hm-cap{background:none!important;box-shadow:none!important;padding:0!important;gap:0!important;margin-right:8px!important;border-radius:0!important}
 html:not([data-dev="desktop"]) #home .hm-cap .hm-sw{display:none!important}
 html:not([data-dev="desktop"]) #home .hm-cap #hm_pal{width:40px!important;height:40px!important;border-radius:12px!important;border:1.5px solid var(--ink)!important;background:transparent!important;box-shadow:none!important;color:var(--ink)!important;position:relative}
@@ -25072,7 +25081,7 @@ html[data-dev="desktop"] #dk .dsov .ox-rs{padding-top:7px;padding-bottom:3px}
 @media (max-width:1100px){html[data-dev="desktop"] #dk .dsov .ov{grid-template-columns:minmax(0,1fr)}html[data-dev="desktop"] #dk .dsov .ov>*{grid-column:1!important;grid-row:auto!important}}
 </style>
 <style id="hmsch2-css">.hm-sbd.c0{--c:#6B7B8C}
-/*SCHCARD 4.1.481*/
+/*SCHCARD 4.1.482*/
 .hm-sch.v2,#home .hm-sch.v2{display:block!important;padding:0!important;overflow:hidden;border-radius:14px!important}
 .hm-sbd{display:block;--c:#D69A1F}.hm-sbd.c2{--c:#D2643C}.hm-sbd.c3{--c:#4F5BD0}
 .hm-sbh{display:flex;justify-content:space-between;align-items:center;background:var(--c);color:#fff;padding:9px 14px}
@@ -25089,7 +25098,7 @@ html[data-dev="desktop"] #dk .dsov .ox-rs{padding-top:7px;padding-bottom:3px}
 .hm-sbn{display:block;margin-top:8px;font:600 12px/1.2 system-ui,sans-serif;color:var(--mut)}
 </style>
 <style id="schrow-css">.sch-pr.st0{--c:#7B8794;box-shadow:inset 6px 0 0 var(--c);background-image:linear-gradient(color-mix(in srgb,var(--c) 10%,transparent),color-mix(in srgb,var(--c) 10%,transparent))}.sch-pr.rest .sch-ps>b{color:var(--mut)!important;font-weight:700}.sch-pr.rest .sch-pd>b{color:var(--mut)}
-/*SCHCARD 4.1.481: shift colours in the schedule lists (same colours as the Home card)*/
+/*SCHCARD 4.1.482: shift colours in the schedule lists (same colours as the Home card)*/
 .sch-pr.st1,.sch-dl.st1{--c:#D69A1F}.sch-pr.st2,.sch-dl.st2{--c:#D2643C}.sch-pr.st3,.sch-dl.st3{--c:#4F5BD0}
 .sch-pr.st1,.sch-pr.st2,.sch-pr.st3,.sch-dl.st1,.sch-dl.st2,.sch-dl.st3{box-shadow:inset 6px 0 0 var(--c);background-image:linear-gradient(color-mix(in srgb,var(--c) 14%,transparent),color-mix(in srgb,var(--c) 14%,transparent))}
 .sch-pr[class*=" st"] .sch-ps>b,.sch-dl[class*=" st"] .sch-ds>b{color:color-mix(in srgb,var(--c) 72%,var(--ink))}
@@ -25097,7 +25106,7 @@ html[data-dev="desktop"] #dk .dsov .ox-rs{padding-top:7px;padding-bottom:3px}
 .sch-rc.st1{--c:#D69A1F}.sch-rc.st2{--c:#D2643C}.sch-rc.st3{--c:#4F5BD0}
 .sch-rc[class*=" st"]>i{width:40px;box-sizing:border-box;padding:3px 0 3px 8px;border-radius:6px;font-weight:800;background:color-mix(in srgb,var(--c) 18%,transparent);color:color-mix(in srgb,var(--c) 72%,var(--ink));box-shadow:inset 4px 0 0 var(--c)}
 </style>
-<style id="geotbn-css">/*GEOTBN 4.1.481: the Geotechnical page stops above the bottom bar, so Add record is no longer hidden behind it*/
+<style id="geotbn-css">/*GEOTBN 4.1.482: the Geotechnical page stops above the bottom bar, so Add record is no longer hidden behind it*/
 body.geoton #geot{bottom:var(--dg-bnh,0px)!important}
 </style>
 <script id="geotbn-js">(function(){try{var d=document.documentElement,bn=document.getElementById("bnav");if(!bn)return;function f(){var h=0;try{var cs=getComputedStyle(bn);var r=bn.getBoundingClientRect();if(cs.display!=="none"&&cs.visibility!=="hidden"&&r.height>0&&r.bottom>=window.innerHeight-2)h=Math.round(r.height)}catch(e){}d.style.setProperty("--dg-bnh",h+"px")}f();try{new ResizeObserver(f).observe(bn)}catch(e){}try{new MutationObserver(f).observe(document.body,{attributes:true,attributeFilter:["class"]})}catch(e){}window.addEventListener("resize",f);window.addEventListener("orientationchange",function(){setTimeout(f,250)})}catch(e){}})();</script>
